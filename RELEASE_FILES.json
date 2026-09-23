@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "package_bytes": 1667897354,
+  "package_bytes": 1667897650,
   "package_limit_bytes": 3000000000,
   "count": 9616,
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 339
+      "bytes": 352
     },
     {
       "path": ".gitignore",
@@ -14,7 +14,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 5533
+      "bytes": 5561
     },
     {
       "path": "SAM31_SETUP.md",
@@ -33286,7 +33286,7 @@
     },
     {
       "path": "docs/GITHUB_REPRODUCIBILITY.md",
-      "bytes": 5533
+      "bytes": 5561
     },
     {
       "path": "docs/WORKSPACE_README.md",
@@ -38386,7 +38386,7 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "bytes": 2572
+      "bytes": 2799
     },
     {
       "path": "scripts/verify_teacher_coco.py",

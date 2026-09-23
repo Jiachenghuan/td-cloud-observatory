@@ -18,7 +18,7 @@
 
 ```powershell
 git lfs install
-git clone <此仓库的 GitHub 地址> cloud-observatory
+git clone https://github.com/Jiachenghuan/td-cloud-observatory.git cloud-observatory
 cd cloud-observatory
 git lfs pull
 py -3.11 -m venv .venv
