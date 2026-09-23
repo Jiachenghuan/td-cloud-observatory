@@ -1,0 +1,50 @@
+{
+  "job_signature": "4e028cd12db2d6b110c07de59aeb1f0e8c4b2b3563fb361567e5c512a1fe3566",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oracle",
+  "split": "train",
+  "sample_id": "train/NWP1912_PODUL_0_2019082700_13_14.4_126.5.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1269,
+        1197,
+        1182,
+        1152,
+        1294,
+        1133,
+        723
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.0657069999724627,
+  "peak_reserved_gib": 6.255859375,
+  "effective_prompt_boxes": [
+    [
+      141.714286,
+      352.914286,
+      187.42857099999998,
+      398.628571
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

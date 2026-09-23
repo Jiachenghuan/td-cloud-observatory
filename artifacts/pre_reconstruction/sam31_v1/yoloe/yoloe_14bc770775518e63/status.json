@@ -1,0 +1,97 @@
+{
+  "job_signature": "3da97713c79f310284a2f05eb0306971e5dcb9a28108c504cec521c9ac08b971",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "yoloe",
+  "split": "test",
+  "sample_id": "test/NWP2511_PODUL_1_2025080706_13_18.6_147.7.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1609,
+        476,
+        380,
+        395,
+        18,
+        8,
+        1
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1223,
+        814,
+        652,
+        605,
+        624,
+        825,
+        819
+      ]
+    },
+    {
+      "proposal": 2,
+      "status": "predicted_candidate_mask",
+      "object_id": 3,
+      "areas": [
+        583,
+        1535,
+        1375,
+        1444,
+        1532,
+        284,
+        36
+      ]
+    },
+    {
+      "proposal": 3,
+      "status": "predicted_candidate_mask",
+      "object_id": 4,
+      "areas": [
+        651,
+        826,
+        597,
+        626,
+        974,
+        1954,
+        2014
+      ]
+    },
+    {
+      "proposal": 4,
+      "status": "predicted_candidate_mask",
+      "object_id": 5,
+      "areas": [
+        772,
+        1175,
+        1210,
+        1247,
+        1004,
+        1145,
+        1089
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 3.0369024999672547,
+  "peak_reserved_gib": 6.4921875
+}

@@ -1,0 +1,47 @@
+{
+  "splits": {
+    "train": {
+      "images": 862,
+      "targets": 911,
+      "events": 147,
+      "classes": {
+        "1": 537,
+        "0": 374
+      },
+      "zero_target_images": 0,
+      "max_png_T_error": 0.003921567462384701,
+      "clipped_boxes": 6
+    },
+    "val": {
+      "images": 98,
+      "targets": 104,
+      "events": 18,
+      "classes": {
+        "0": 43,
+        "1": 61
+      },
+      "zero_target_images": 0,
+      "max_png_T_error": 0.003921567462384701,
+      "clipped_boxes": 0
+    },
+    "test": {
+      "images": 121,
+      "targets": 124,
+      "events": 21,
+      "classes": {
+        "1": 79,
+        "0": 45
+      },
+      "zero_target_images": 0,
+      "max_png_T_error": 0.003921567462384701,
+      "clipped_boxes": 0
+    }
+  },
+  "warnings": [
+    "All provided images contain annotated targets; no-target full-scene false alarm evaluation is unavailable.",
+    "Masks are unavailable. This run is baseline A without segmentation.",
+    "Initial forecasting uses training GT crops with jitter, not event-wise out-of-fold detector crops.",
+    "NWP filename event IDs and exact PNG hashes checked. Full historical-image cross-split overlap audit is not yet implemented.",
+    "24h labels are consistency-checked against supplied COCO/manifest; independent best-track reconstruction remains pending."
+  ]
+}

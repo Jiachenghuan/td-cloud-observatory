@@ -1,0 +1,29 @@
+{
+  "signature": {
+    "kind": "detections",
+    "model": "C:\\Users\\Chenghuan Jia\\Desktop\\dinov3-vitb16-pretrain-lvd1689m",
+    "crop_size": 128,
+    "size": 224,
+    "train_views": 3,
+    "seed": 42,
+    "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+    "version": 1,
+    "normalization": "ImageNet mean/std, grayscale repeat",
+    "representation": "CLS concat mean patch tokens",
+    "history": "fixed geographical window; no motion compensation",
+    "model_files_sha256": {
+      "config.json": "3c9cc418f4622fd6d5587fd142b6f3cba0ba6a69f67ced907d8b7f26118451ec",
+      "model.safetensors": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b"
+    },
+    "detections": "28149342dbe4c2a96320812dcb488b1627ce14591130d1ab9c6f305fa8bc1466"
+  },
+  "views": 298,
+  "shape": [
+    298,
+    7,
+    1536
+  ],
+  "model_commit": "local-sha256:c37f5d3bb21ef2e0533599874ffac961d6f3cde6e040a599020c643032c26fcf",
+  "seconds": 4.797309875488281,
+  "peak_reserved_gib": 0.412109375
+}

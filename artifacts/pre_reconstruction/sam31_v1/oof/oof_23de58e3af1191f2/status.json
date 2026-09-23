@@ -1,0 +1,50 @@
+{
+  "job_signature": "35e686f4028f5339c0ffb7c45eb9a5b0a9a36631f8c3003cd03094b8b16b9725",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP1925_FENGSHEN_2_2019110918_13_12.6_173.4_NWP1926_KALMAEGI_1_2019110918_13_14.3_136.0.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1464,
+        1337,
+        1202,
+        1109,
+        1166,
+        1168,
+        1126
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.013288200017996,
+  "peak_reserved_gib": 6.255859375,
+  "effective_prompt_boxes": [
+    [
+      239.79551696777344,
+      351.2996826171875,
+      291.014892578125,
+      401.1888427734375
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

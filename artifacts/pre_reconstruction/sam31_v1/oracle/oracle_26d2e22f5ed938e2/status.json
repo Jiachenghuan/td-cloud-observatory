@@ -1,0 +1,50 @@
+{
+  "job_signature": "55761973036f114abdbc8cace0bc6f425eddffb3c926c4790f824293f26437ef",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oracle",
+  "split": "train",
+  "sample_id": "train/NWP1919_HAGIBIS_3_2019100512_13_15.2_159.4.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1114,
+        1003,
+        790,
+        812,
+        604,
+        500,
+        426
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.02735049999319,
+  "peak_reserved_gib": 6.255859375,
+  "effective_prompt_boxes": [
+    [
+      442.514286,
+      345.6,
+      488.22857100000004,
+      391.31428500000004
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "unchanged_images_and_sequences": 2162,
+  "all_original_hashes_unchanged": true,
+  "official_checkpoint": {
+    "repository": "facebook/sam3.1",
+    "revision": "daa63191845a41281374e725f4c9e51c7a824460",
+    "filename": "sam3.1_multiplex.pt",
+    "sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "official_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "size_bytes": 3502755717,
+    "integrity_verified": true,
+    "source": "official Hugging Face repository"
+  },
+  "sam_sequences": 1919,
+  "sam_candidate_histories": 2868,
+  "sam_frames": 20076,
+  "nonempty_frames": 18930,
+  "all_empty_histories": 0,
+  "max_torch_reserved_gib": 6.4921875,
+  "mean_sequence_segmentation_seconds": 2.1508331234485456,
+  "anonymous_runtime_checks": {
+    "A": {
+      "candidates": 5,
+      "max_probability_drift": 5.960464477539063e-08,
+      "annotations_supplied": false,
+      "forecast_uses_masks": false,
+      "total_seconds": 24.543467800016515,
+      "peak_reserved_gib": 6.59375
+    },
+    "B": {
+      "candidates": 5,
+      "max_probability_drift": 0.0,
+      "annotations_supplied": false,
+      "forecast_uses_masks": true,
+      "total_seconds": 23.321143099921755,
+      "peak_reserved_gib": 6.59375
+    }
+  },
+  "actual_runtime_edge_checks": [
+    {
+      "case": "empty_output",
+      "source_sample_for_external_verifier_only": "val/NWP2401_EWINIAR_1_2024052400_13_8.5_128.3.png",
+      "input_path": "runs\\pre_reconstruction\\inference\\edge_cases\\empty_output_pixels.npy",
+      "real_targets": 1,
+      "output_boxes": 0,
+      "max_probability_drift": 0.0,
+      "peak_reserved_gib": 0.40625,
+      "seconds": 5.635281800059602,
+      "status": "passed",
+      "note": "Empty output uses a validation-selected threshold on a positive scene; it is not an empty-scene false-alarm evaluation."
+    },
+    {
+      "case": "multiple_targets",
+      "source_sample_for_external_verifier_only": "val/NWP2407_AMPIL_2_2024081118_13_22.0_135.4_NWP2408_WUKONG_0_2024081118_13_23.9_146.7.png",
+      "input_path": "runs\\pre_reconstruction\\inference\\edge_cases\\multiple_targets_pixels.npy",
+      "real_targets": 2,
+      "output_boxes": 5,
+      "max_probability_drift": 0.0,
+      "peak_reserved_gib": 6.59375,
+      "seconds": 24.379019599989988,
+      "status": "passed",
+      "note": "Empty output uses a validation-selected threshold on a positive scene; it is not an empty-scene false-alarm evaluation."
+    }
+  ],
+  "independent_full_system_configurations": 8,
+  "oof_actual_training_artifacts": [
+    {
+      "fold": 0,
+      "counts": {
+        "train": 440,
+        "internal_val": 134,
+        "holdout": 288
+      },
+      "event_and_hour_overlap": false,
+      "actual_training_args_verified": true
+    },
+    {
+      "fold": 1,
+      "counts": {
+        "train": 470,
+        "internal_val": 105,
+        "holdout": 287
+      },
+      "event_and_hour_overlap": false,
+      "actual_training_args_verified": true
+    },
+    {
+      "fold": 2,
+      "counts": {
+        "train": 447,
+        "internal_val": 128,
+        "holdout": 287
+      },
+      "event_and_hour_overlap": false,
+      "actual_training_args_verified": true
+    }
+  ],
+  "original_annotation_audit": {
+    "targets_compared": 1139,
+    "source_boxes_labels_events_times_unchanged": true,
+    "current_source_hashes": {
+      "data\\single_frame\\ir\\train\\labels\\TD_bbox\\coco\\instances_train.json": "695cf25f7cef992a742e92b8d70d4540d2823d423179afa25dbc16fd6674eed8",
+      "data\\single_frame\\ir\\ir_two_class_labels\\train\\labels\\TD_bbox\\coco\\instances_train.json": "e0f170f48c0a8808754d3a9920925233a93b4865a34997cc4bda442cdcab26b9",
+      "data\\single_frame\\ir\\val\\labels\\TD_bbox\\coco\\instances_val.json": "b825ce599ad1779865007716e99ab5d415c24321f262e385b8bb205795a67b55",
+      "data\\single_frame\\ir\\ir_two_class_labels\\val\\labels\\TD_bbox\\coco\\instances_val.json": "ef688aad131c4dfa9c8c2a74ea31c40c9dd6dcd96191369901817e7631c2897b",
+      "data\\single_frame\\ir\\test\\labels\\TD_bbox\\coco\\instances_test.json": "212698291b9f08eecee7dc5e2da6136ae6560dda2afee690486de5328495bda5",
+      "data\\single_frame\\ir\\ir_two_class_labels\\test\\labels\\TD_bbox\\coco\\instances_test.json": "b07d9f7702d844c8d30d2a571fdb0c8e30c90ae179a1bea6dfd6049836a77a33",
+      "data\\single_frame\\ir\\ir_two_class_labels\\two_class_target_manifest.csv": "4fd78a18727945b247e35bed6fed7b08df0f22e147ef33afbfc6f4fbd9b1b7d7"
+    }
+  },
+  "warnings": [
+    "Model masks are not audited pixel ground truth",
+    "The existing test set has been viewed repeatedly",
+    "No empty-scene data; no deployment false-alarm claim"
+  ],
+  "truth_reconstruction": false
+}

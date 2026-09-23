@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sequence_sha256": "036fbc44d5f92e980e0d037436e4cb2df10617a52e3d7432f5925bde968fdf5b",
+  "recipe": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\pre_reconstruction\\locked_pipeline.json",
+  "recipe_sha256": "6ebc73085af71bdff771a678fdd9ca02b9b593995bd20b65f56c60fd7896939a",
+  "mode": "balanced",
+  "predictions": [],
+  "max_proposals": 5,
+  "detection_threshold": 0.13542234897613525,
+  "forecast_threshold": 0.4271097779273987,
+  "segmentation": {
+    "status": "completed_empty_candidates",
+    "actual_segmentation_verified": false,
+    "model": "SAM 3.1 multiplex",
+    "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "records": [],
+    "truth_reconstruction": false,
+    "ground_truth_masks": false,
+    "seconds": 0.0,
+    "peak_reserved_gib": 0.0,
+    "note": "No proposals: segmentation model was not loaded or executed.",
+    "artifact_directory": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\pre_reconstruction\\inference\\edge_cases\\empty_output_result_sam31"
+  },
+  "forecast_uses_masks": false,
+  "truth_reconstruction": false,
+  "annotations_supplied": false,
+  "timing": {
+    "total_seconds": 5.635281800059602,
+    "detection_seconds": 1.0280915000475943,
+    "forecast_seconds": 0.5888256001053378
+  },
+  "peak_reserved_gib": 0.40625,
+  "note": "Detection scores are not calibrated existence probabilities. Forecast scores are conditional on a candidate representing a TD."
+}

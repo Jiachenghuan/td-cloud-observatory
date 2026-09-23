@@ -1,0 +1,119 @@
+{
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "targets": 1139,
+  "coordinate_map": "x=(lon-108.5)*640/70; y=(55.5-lat)*640/70",
+  "bbox_size_median": [
+    45.714285000000004,
+    45.71428500000002
+  ],
+  "bbox_size_min": [
+    45.71428499999996,
+    45.71428499999999
+  ],
+  "bbox_size_max": [
+    45.71428500000002,
+    45.71428500000002
+  ],
+  "border_coordinate_issues": [
+    {
+      "target": "train/NWP1804_EWINIAR_0_2018060318_13_15.4_110.9_NWP1805_MALIKSI_0_2018060318_13_9.7_131.8.png#0",
+      "error_pixels": 0.914285357142802,
+      "expected_center": [
+        21.942857142857196,
+        366.62857142857143
+      ],
+      "raw_box": [
+        0.0,
+        343.771429,
+        45.714285,
+        389.48571400000003
+      ],
+      "explanation": "Original x0 clamped to zero while preserving fixed width at western border"
+    },
+    {
+      "target": "train/NWP1804_EWINIAR_0_2018060400_13_15.6_110.7_NWP1805_MALIKSI_0_2018060400_13_9.6_131.9.png#0",
+      "error_pixels": 2.7428567857142596,
+      "expected_center": [
+        20.11428571428574,
+        364.8
+      ],
+      "raw_box": [
+        0.0,
+        341.942857,
+        45.714285,
+        387.657142
+      ],
+      "explanation": "Original x0 clamped to zero while preserving fixed width at western border"
+    },
+    {
+      "target": "train/NWP1804_EWINIAR_0_2018060406_13_15.8_110.6_NWP1805_MALIKSI_0_2018060406_13_9.8_132.0.png#0",
+      "error_pixels": 3.657142500000049,
+      "expected_center": [
+        19.19999999999995,
+        362.9714285714286
+      ],
+      "raw_box": [
+        0.0,
+        340.114286,
+        45.714285,
+        385.828571
+      ],
+      "explanation": "Original x0 clamped to zero while preserving fixed width at western border"
+    },
+    {
+      "target": "train/NWP1804_EWINIAR_0_2018060412_13_16.2_110.7_NWP1805_MALIKSI_0_2018060412_13_9.9_132.0.png#0",
+      "error_pixels": 2.7428567857142596,
+      "expected_center": [
+        20.11428571428574,
+        359.3142857142857
+      ],
+      "raw_box": [
+        0.0,
+        336.457143,
+        45.714285,
+        382.171428
+      ],
+      "explanation": "Original x0 clamped to zero while preserving fixed width at western border"
+    },
+    {
+      "target": "train/NWP1901_PABUK_0_2019010100_13_6.6_110.7.png#0",
+      "error_pixels": 2.7428567857142596,
+      "expected_center": [
+        20.11428571428574,
+        447.0857142857143
+      ],
+      "raw_box": [
+        0.0,
+        424.228571,
+        45.714285,
+        469.942856
+      ],
+      "explanation": "Original x0 clamped to zero while preserving fixed width at western border"
+    }
+  ],
+  "best_track_missing": 0,
+  "best_track_coordinate_mismatches": [],
+  "history_timestamp_overlap": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  },
+  "cross_split_exact_history_duplicates": [],
+  "within_split_repeated_history_frames": 902,
+  "time_ranges": {
+    "train": [
+      "2016-07-22T12:00:00",
+      "2023-12-17T00:00:00"
+    ],
+    "val": [
+      "2024-05-23T12:00:00",
+      "2024-11-10T18:00:00"
+    ],
+    "test": [
+      "2025-06-10T06:00:00",
+      "2025-11-25T06:00:00"
+    ]
+  },
+  "changes": "No raw files changed. No difficult samples removed. Border issues documented; test labels unchanged.",
+  "limitations": "Temporal windows are disjoint across years; exact history hashes checked. This is not a perceptual near-duplicate proof. Metadata/coordinates are used only for label auditing, never inference."
+}

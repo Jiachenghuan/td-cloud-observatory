@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2407_AMPIL_2_2024081118_13_22.0_135.4_NWP2408_WUKONG_0_2024081118_13_23.9_146.7.png",
+  "variant": "right_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 34,
+  "agreement_sum": 21.62551862360702,
+  "mean_prediction_iou": 0.6360446654002065,
+  "nonempty_frames": 34,
+  "seconds": 3.051342900027521,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

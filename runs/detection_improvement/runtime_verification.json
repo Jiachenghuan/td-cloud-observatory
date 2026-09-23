@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "anonymous_pixel_input": true,
+  "annotation_free_inference": true,
+  "box_count": 5,
+  "same_boxes_as_validation": true,
+  "forecast_adapter_same_boxes": true,
+  "unit_tests_passed": 10,
+  "recipe_code_hashes_match": true,
+  "forecast_pipeline_metrics_not_re_evaluated": true
+}

@@ -1,0 +1,70 @@
+{
+  "job_signature": "5701f5f49f9b5737b3b5a33efef9379d7919941425974aa45c1da80f5dc46917",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP1707_ROKE_0_2017072106_13_18.6_124.3_NWP1708_SONCA_0_2017072106_13_17.8_113.7.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1184,
+        1180,
+        990,
+        721,
+        635,
+        575,
+        508
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        917,
+        1027,
+        966,
+        1020,
+        1120,
+        948,
+        920
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.3184874000726268,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      127.33544158935547,
+      317.8890380859375,
+      171.6527099609375,
+      360.96661376953125
+    ],
+    [
+      32.30088806152344,
+      329.35137939453125,
+      76.43212890625,
+      370.809326171875
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

@@ -1,0 +1,70 @@
+{
+  "job_signature": "bfd10e4abbc3ee5f0d6a094d6418802e4559b809a83dc8d2447296f28f299318",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP1707_ROKE_0_2017072112_13_19.3_123.0_NWP1708_SONCA_0_2017072112_13_18.0_113.1.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1204,
+        1164,
+        985,
+        941,
+        573,
+        683,
+        694
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1152,
+        1165,
+        1127,
+        1315,
+        1661,
+        1545,
+        1490
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.2970421999925748,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      116.66046142578125,
+      311.2958984375,
+      160.99087524414062,
+      354.07275390625
+    ],
+    [
+      21.123382568359375,
+      321.8230895996094,
+      64.91204833984375,
+      364.3041687011719
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

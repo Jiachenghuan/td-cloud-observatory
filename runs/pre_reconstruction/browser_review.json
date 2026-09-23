@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-09-22T17:43:53.793902+00:00",
+  "url": "http://127.0.0.1:8766/",
+  "checks": {
+    "paired_heads_enabled": true,
+    "three_head_scores_actually_change": true,
+    "current_frame_masks_and_boxes": true,
+    "historical_frame_image_and_masks_without_boxes": true,
+    "mask_toggle": true,
+    "ground_truth_toggle": true,
+    "balanced_empty_output": true,
+    "missed_filter_images": 64,
+    "wrong_forecast_filter_images": 37,
+    "multi_target_sample_index": 76,
+    "multi_target_boxes": 5,
+    "multi_target_true_targets": 2,
+    "autoplay_observed_frame": "T-4h",
+    "play_stopped_and_reset": true,
+    "javascript_errors": [],
+    "visual_layout": "Reviewed actual cloud viewer and metrics section at normal browser viewport",
+    "prompt_sensitivity_table_6_variants": true,
+    "paired_uncertainty_and_selected_representation_visible": true,
+    "constant_prediction_reference_visible": true
+  },
+  "pending": [],
+  "ui_source_hashes": {
+    "index.html": "8fae90d57d5565fa192f6951c08aca44fc49911a705f8ce3e8bfc8105597efbc",
+    "style.css": "5100471413f61cdc15248f637cf1126ad833cd2d4775c8900ce4dc2c24f764a2",
+    "app.js": "ba0e86eedd79eb98228a2dbb6f42071c8304a0a13517b2681989d02704b4e919"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "sample": "test/NWP2501_WUTIP_0_2025061012_13_15.0_114.2.png",
+  "selected_by_validation_AP": "explicit checkpoint selected by validation AP",
+  "detections": 3,
+  "max_box_difference_pixels": 0.027557373046875,
+  "max_probability_difference": 1.1920928955078125e-07,
+  "explanation": "Standalone inference loads only sequence and models; manifest used externally to choose verification sample."
+}

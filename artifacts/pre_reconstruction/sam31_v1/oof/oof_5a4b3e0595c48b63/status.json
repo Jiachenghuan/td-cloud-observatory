@@ -1,0 +1,70 @@
+{
+  "job_signature": "97cda03a83a60e6dae698f6a4fe45045057bb4f931d6adacb4ba42f77d1a4081",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP1925_FENGSHEN_2_2019111112_13_14.1_165.4_NWP1926_KALMAEGI_1_2019111112_13_12.6_133.3.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1151,
+        1148,
+        1092,
+        1099,
+        1017,
+        967,
+        1047
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1371,
+        1406,
+        1320,
+        1430,
+        1478,
+        1442,
+        1446
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.316065500024706,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      491.541748046875,
+      350.1456298828125,
+      539.91552734375,
+      397.42822265625
+    ],
+    [
+      205.31082153320312,
+      362.64862060546875,
+      252.96878051757812,
+      409.0870361328125
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

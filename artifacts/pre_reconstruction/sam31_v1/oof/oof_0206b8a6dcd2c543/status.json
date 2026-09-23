@@ -1,0 +1,70 @@
+{
+  "job_signature": "efd18f00be348e4c6e04d636fd458cdbd33d209392d8a87671575e1c1494ad25",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP2115_DIANMU_0_2021092212_13_12.7_113.5_NWP2116_MINDULLE_3_2021092212_13_11.2_148.6.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1304,
+        1205,
+        778,
+        837,
+        0,
+        0,
+        1802
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1157,
+        1000,
+        1070,
+        845,
+        701,
+        0,
+        0
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.3132983000250533,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      338.098876953125,
+      378.15887451171875,
+      384.8460693359375,
+      424.15216064453125
+    ],
+    [
+      19.611387252807617,
+      369.496826171875,
+      65.30020141601562,
+      414.7744140625
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

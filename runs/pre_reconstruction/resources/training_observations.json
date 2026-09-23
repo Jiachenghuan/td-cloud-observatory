@@ -1,0 +1,16 @@
+{
+  "oof_training": {
+    "log": "runs\\pre_reconstruction\\oof\\train.log",
+    "log_sha256": "22f0b058bf6741cd3022012c03bd87504536cd3a464154c9bf85303c4297ed7c",
+    "logged_reserved_gib_max": 9.27,
+    "progress_observations": 2119,
+    "measurement": "Ultralytics _get_memory() returns accelerator.memory_reserved()/2**30; rounded progress readings, not an independent high-frequency peak sampler"
+  },
+  "dinov3_last_two_blocks_finetune": {
+    "results": "runs/finetune_dinov3/transformer_seed42/results.json",
+    "peak_reserved_gib": 0.880859375,
+    "seconds": 556.8055622577667
+  },
+  "sam_training": false,
+  "paired_head_training_device": "CPU"
+}

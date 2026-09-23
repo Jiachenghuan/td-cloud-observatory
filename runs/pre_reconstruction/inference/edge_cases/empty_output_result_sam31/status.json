@@ -1,0 +1,12 @@
+{
+  "status": "completed_empty_candidates",
+  "actual_segmentation_verified": false,
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "records": [],
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "seconds": 0.0,
+  "peak_reserved_gib": 0.0,
+  "note": "No proposals: segmentation model was not loaded or executed."
+}

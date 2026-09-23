@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2406_SON-TINH_0_2024081012_13_26.5_154.1.png",
+  "variant": "down_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 31,
+  "agreement_sum": 12.57505015152346,
+  "mean_prediction_iou": 0.4056467790814019,
+  "nonempty_frames": 28,
+  "seconds": 3.052322500036098,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

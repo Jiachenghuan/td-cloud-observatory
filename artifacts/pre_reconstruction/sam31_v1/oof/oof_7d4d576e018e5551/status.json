@@ -1,0 +1,70 @@
+{
+  "job_signature": "73eaa8c72f3bb95a5c5aeb74a910f97c5645342e7067013bbe8defdab7a02ca1",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP2215_TALAS_0_2022092118_13_25.1_138.4_NWP2216_NORU_2_2022092118_13_17.7_134.2.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1673,
+        1401,
+        1271,
+        1163,
+        1456,
+        1350,
+        1225
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1359,
+        1259,
+        1086,
+        1123,
+        1127,
+        1067,
+        1052
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.3319707000628114,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      213.45037841796875,
+      319.2847900390625,
+      261.049072265625,
+      366.3665771484375
+    ],
+    [
+      256.2400817871094,
+      252.21786499023438,
+      304.2445373535156,
+      299.4988708496094
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

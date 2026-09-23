@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-09-23T02:01:13.913325+00:00",
+  "scope": "Original localhost dashboard, not the offline file",
+  "url": "http://127.0.0.1:8766/",
+  "current_frames_checked": 121,
+  "current_frames_passed": 121,
+  "history_frames_checked": 21,
+  "history_sample_indexes": [
+    0,
+    76,
+    120
+  ],
+  "history_frames_passed": 21,
+  "mode_and_forecast_head_switching": "passed",
+  "visual_review": [
+    "overview",
+    "detection winners",
+    "forecast comparison",
+    "two-target sample image and overlays"
+  ],
+  "new_console_errors": 0,
+  "historical_console_error": "01:52:19 stale cached app; resolved with content-hashed asset URLs",
+  "final_page_checks": {
+    "detection_rows": 5,
+    "forecast_rows": 6,
+    "initial_image_loaded": true
+  },
+  "source_sha256": {
+    "index.html": "107dd4ff67e0e1cb121224a3f3808b0fe62ee4d1b946f026c5624092fe6c85b7",
+    "style.css": "948b33fb38594e16e875aad9cfd39b3709389a335013859ca36c9419b072899f",
+    "app.js": "f518f6241111f50bbff8f88ff75f38d5f1c13caacca2133a9a5c380fff2c6f74",
+    "frames.js": "1756e05b90794739abf4e67697d202d0f9630236d8d2db17503f25c08e0e3820",
+    "data.js": "2b292127cf4a04b891738e461f534db14a10b65ecc692adb2eb3707f12656fb4"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2409_JONGDARI_0_2024081800_13_23.5_126.8.png",
+  "variant": "up_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 10.94152386518699,
+  "mean_prediction_iou": 0.31261496757677115,
+  "nonempty_frames": 35,
+  "seconds": 3.043986100004986,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

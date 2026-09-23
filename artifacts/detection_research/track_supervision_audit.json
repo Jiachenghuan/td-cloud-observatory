@@ -1,0 +1,3437 @@
+{
+  "target_grades": {
+    "2": 911
+  },
+  "extra_train_track_centers_by_grade": {
+    "4": 88,
+    "3": 227,
+    "2": 44,
+    "5": 130
+  },
+  "records": [
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080712_13_18.8_163.0.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 31.3,
+      "lon": 146.3
+    },
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080718_13_18.0_162.0.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 32.5,
+      "lon": 145.3
+    },
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080800_13_17.4_161.7.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 33.5,
+      "lon": 144.5
+    },
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080806_13_17.1_161.4.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 34.5,
+      "lon": 144.3
+    },
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080812_13_17.0_160.8.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 35.7,
+      "lon": 144.5
+    },
+    {
+      "sample_id": "train/NWP1606_CONSON_0_2016080818_13_17.0_160.1.png",
+      "storm": "NWP1605",
+      "grade": 4,
+      "lat": 36.8,
+      "lon": 145.1
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081200_13_16.0_137.6.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 25.2,
+      "lon": 155.5
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081206_13_16.3_138.0.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 26.2,
+      "lon": 155.7
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081212_13_16.8_138.6.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 28.0,
+      "lon": 156.4
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081218_13_17.2_139.4.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 28.9,
+      "lon": 156.6
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081300_13_17.7_139.9.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 29.9,
+      "lon": 155.5
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081306_13_18.8_140.7.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 31.6,
+      "lon": 154.3
+    },
+    {
+      "sample_id": "train/NWP1607_CHANTHU_0_2016081312_13_19.8_141.9.png",
+      "storm": "NWP1606",
+      "grade": 3,
+      "lat": 32.6,
+      "lon": 153.1
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081506_13_21.7_117.0.png",
+      "storm": "NWP1607",
+      "grade": 4,
+      "lat": 28.1,
+      "lon": 144.5
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081512_13_21.7_116.3.png",
+      "storm": "NWP1607",
+      "grade": 3,
+      "lat": 29.4,
+      "lon": 143.8
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081518_13_21.7_115.4.png",
+      "storm": "NWP1607",
+      "grade": 3,
+      "lat": 30.5,
+      "lon": 143.0
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081600_13_21.8_114.7.png",
+      "storm": "NWP1607",
+      "grade": 4,
+      "lat": 31.6,
+      "lon": 142.5
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081606_13_21.7_114.0.png",
+      "storm": "NWP1607",
+      "grade": 4,
+      "lat": 33.4,
+      "lon": 141.4
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081612_13_21.6_113.5.png",
+      "storm": "NWP1607",
+      "grade": 4,
+      "lat": 34.4,
+      "lon": 141.0
+    },
+    {
+      "sample_id": "train/NWP1608_DIANMU_0_2016081618_13_21.5_113.3.png",
+      "storm": "NWP1607",
+      "grade": 4,
+      "lat": 35.8,
+      "lon": 141.2
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016081906_13_33.1_142.8_NWP1611_KOMPASU_0_2016081906_13_27.4_152.2.png",
+      "storm": "NWP1609",
+      "grade": 3,
+      "lat": 17.8,
+      "lon": 141.8
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016081912_13_33.1_141.3_NWP1611_KOMPASU_0_2016081912_13_29.5_151.5.png",
+      "storm": "NWP1609",
+      "grade": 3,
+      "lat": 18.7,
+      "lon": 140.9
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016081918_13_32.3_139.7_NWP1611_KOMPASU_0_2016081918_13_31.8_149.3.png",
+      "storm": "NWP1609",
+      "grade": 3,
+      "lat": 19.4,
+      "lon": 140.6
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082000_13_31.5_138.5.png",
+      "storm": "NWP1609",
+      "grade": 3,
+      "lat": 20.4,
+      "lon": 140.8
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082000_13_31.5_138.5.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 32.9,
+      "lon": 147.3
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082006_13_31.0_137.6.png",
+      "storm": "NWP1609",
+      "grade": 3,
+      "lat": 22.1,
+      "lon": 141.0
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082006_13_31.0_137.6.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 34.3,
+      "lon": 145.7
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082012_13_30.5_136.7.png",
+      "storm": "NWP1609",
+      "grade": 4,
+      "lat": 24.4,
+      "lon": 141.1
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082012_13_30.5_136.7.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 36.3,
+      "lon": 143.7
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082018_13_30.1_135.5.png",
+      "storm": "NWP1609",
+      "grade": 4,
+      "lat": 26.2,
+      "lon": 140.8
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082018_13_30.1_135.5.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 37.8,
+      "lon": 142.8
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082100_13_29.8_134.3.png",
+      "storm": "NWP1609",
+      "grade": 4,
+      "lat": 28.0,
+      "lon": 140.6
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082100_13_29.8_134.3.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 38.8,
+      "lon": 142.9
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082106_13_29.5_133.7.png",
+      "storm": "NWP1609",
+      "grade": 4,
+      "lat": 29.8,
+      "lon": 139.9
+    },
+    {
+      "sample_id": "train/NWP1610_LIONROCK_2_2016082106_13_29.5_133.7.png",
+      "storm": "NWP1611",
+      "grade": 3,
+      "lat": 40.6,
+      "lon": 142.9
+    },
+    {
+      "sample_id": "train/NWP1613_MALOU_0_2016090512_13_24.8_124.8.png",
+      "storm": "NWP1612",
+      "grade": 2,
+      "lat": 35.9,
+      "lon": 132.3
+    },
+    {
+      "sample_id": "train/NWP1615_RAI_0_2016091106_13_12.3_114.3.png",
+      "storm": "NWP1614",
+      "grade": 5,
+      "lat": 16.7,
+      "lon": 134.5
+    },
+    {
+      "sample_id": "train/NWP1615_RAI_0_2016091112_13_12.7_113.9.png",
+      "storm": "NWP1614",
+      "grade": 5,
+      "lat": 17.4,
+      "lon": 133.2
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092418_13_14.9_164.6.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 19.0,
+      "lon": 132.9
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092500_13_14.5_163.4.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 19.5,
+      "lon": 131.6
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092506_13_14.7_162.2.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 19.9,
+      "lon": 130.3
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092512_13_15.1_161.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 20.2,
+      "lon": 129.3
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092518_13_15.6_160.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 20.6,
+      "lon": 128.2
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092600_13_15.9_159.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 20.8,
+      "lon": 127.3
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092606_13_15.9_158.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 21.4,
+      "lon": 126.2
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092612_13_15.8_156.2.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 21.9,
+      "lon": 125.3
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092618_13_15.3_154.5.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 22.5,
+      "lon": 124.4
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092700_13_14.6_153.3.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 23.3,
+      "lon": 123.3
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092706_13_14.4_152.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 24.1,
+      "lon": 121.6
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092712_13_14.3_151.0.png",
+      "storm": "NWP1617",
+      "grade": 5,
+      "lat": 23.9,
+      "lon": 120.6
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092718_13_14.3_149.8.png",
+      "storm": "NWP1617",
+      "grade": 4,
+      "lat": 24.4,
+      "lon": 119.6
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092800_13_14.4_148.1.png",
+      "storm": "NWP1617",
+      "grade": 3,
+      "lat": 25.0,
+      "lon": 118.1
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092806_13_14.4_146.5.png",
+      "storm": "NWP1617",
+      "grade": 3,
+      "lat": 25.3,
+      "lon": 117.0
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092812_13_14.5_145.5.png",
+      "storm": "NWP1617",
+      "grade": 2,
+      "lat": 25.4,
+      "lon": 116.7
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092818_13_14.4_144.4.png",
+      "storm": "NWP1617",
+      "grade": 2,
+      "lat": 25.6,
+      "lon": 116.6
+    },
+    {
+      "sample_id": "train/NWP1618_CHABA_4_2016092900_13_14.3_143.4.png",
+      "storm": "NWP1617",
+      "grade": 2,
+      "lat": 25.9,
+      "lon": 116.5
+    },
+    {
+      "sample_id": "train/NWP1619_AERE_0_2016100412_13_19.2_130.0_NWP1620_SONGDA_3_2016100412_13_16.6_176.7.png",
+      "storm": "NWP1618",
+      "grade": 5,
+      "lat": 31.0,
+      "lon": 126.0
+    },
+    {
+      "sample_id": "train/NWP1619_AERE_0_2016100418_13_19.2_127.8_NWP1620_SONGDA_3_2016100418_13_17.3_175.9.png",
+      "storm": "NWP1618",
+      "grade": 5,
+      "lat": 32.7,
+      "lon": 126.6
+    },
+    {
+      "sample_id": "train/NWP1619_AERE_0_2016100500_13_19.0_126.5_NWP1620_SONGDA_3_2016100500_13_18.0_174.7.png",
+      "storm": "NWP1618",
+      "grade": 5,
+      "lat": 34.4,
+      "lon": 128.1
+    },
+    {
+      "sample_id": "train/NWP1619_AERE_0_2016100506_13_18.9_125.5_NWP1620_SONGDA_3_2016100506_13_18.1_173.1.png",
+      "storm": "NWP1618",
+      "grade": 4,
+      "lat": 36.1,
+      "lon": 131.1
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100400_13_16.5_178.8.png",
+      "storm": "NWP1618",
+      "grade": 5,
+      "lat": 27.9,
+      "lon": 126.2
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100406_13_16.4_177.6.png",
+      "storm": "NWP1618",
+      "grade": 5,
+      "lat": 29.4,
+      "lon": 126.0
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100518_13_17.9_170.3.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.1,
+      "lon": 122.1
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100600_13_17.9_168.7.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.6,
+      "lon": 120.5
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100606_13_18.0_167.0.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 119.0
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100612_13_18.0_165.5.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.6,
+      "lon": 117.8
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100618_13_18.1_164.4.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.6,
+      "lon": 117.2
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100700_13_18.2_163.4.png",
+      "storm": "NWP1619",
+      "grade": 3,
+      "lat": 20.4,
+      "lon": 116.4
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100706_13_18.6_161.8.png",
+      "storm": "NWP1619",
+      "grade": 4,
+      "lat": 20.7,
+      "lon": 116.0
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100712_13_18.9_160.4.png",
+      "storm": "NWP1619",
+      "grade": 4,
+      "lat": 21.0,
+      "lon": 115.9
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100718_13_19.2_158.7.png",
+      "storm": "NWP1619",
+      "grade": 4,
+      "lat": 21.2,
+      "lon": 115.9
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100800_13_19.3_157.3.png",
+      "storm": "NWP1619",
+      "grade": 4,
+      "lat": 21.3,
+      "lon": 116.1
+    },
+    {
+      "sample_id": "train/NWP1620_SONGDA_3_2016100806_13_19.5_155.8.png",
+      "storm": "NWP1619",
+      "grade": 4,
+      "lat": 21.3,
+      "lon": 116.3
+    },
+    {
+      "sample_id": "train/NWP1621_SARIKA_2_2016101300_13_12.9_129.4.png",
+      "storm": "NWP1620",
+      "grade": 5,
+      "lat": 38.1,
+      "lon": 166.3
+    },
+    {
+      "sample_id": "train/NWP1706_KULAP_0_2017072012_13_24.0_177.4.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 27.4,
+      "lon": 159.0
+    },
+    {
+      "sample_id": "train/NWP1706_KULAP_0_2017072018_13_24.6_177.2.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 27.6,
+      "lon": 158.4
+    },
+    {
+      "sample_id": "train/NWP1706_KULAP_0_2017072100_13_25.2_177.1_NWP1708_SONCA_0_2017072100_13_17.5_114.7.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.0,
+      "lon": 157.5
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072106_13_18.6_124.3_NWP1708_SONCA_0_2017072106_13_17.8_113.7.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.2,
+      "lon": 156.6
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072106_13_18.6_124.3_NWP1708_SONCA_0_2017072106_13_17.8_113.7.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 26.4,
+      "lon": 177.3
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072112_13_19.3_123.0_NWP1708_SONCA_0_2017072112_13_18.0_113.1.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.3,
+      "lon": 155.5
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072112_13_19.3_123.0_NWP1708_SONCA_0_2017072112_13_18.0_113.1.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 28.2,
+      "lon": 176.8
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072118_13_20.1_122.0_NWP1708_SONCA_0_2017072118_13_18.0_112.7.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.5,
+      "lon": 154.3
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072118_13_20.1_122.0_NWP1708_SONCA_0_2017072118_13_18.0_112.7.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 30.3,
+      "lon": 175.1
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072200_13_20.7_120.5_NWP1708_SONCA_0_2017072200_13_17.9_112.4.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.6,
+      "lon": 153.7
+    },
+    {
+      "sample_id": "train/NWP1707_ROKE_0_2017072200_13_20.7_120.5_NWP1708_SONCA_0_2017072200_13_17.9_112.4.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 30.5,
+      "lon": 172.2
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072206_13_17.9_112.1.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.7,
+      "lon": 153.2
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072206_13_17.9_112.1.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 30.0,
+      "lon": 170.6
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072206_13_17.9_112.1.png",
+      "storm": "NWP1707",
+      "grade": 3,
+      "lat": 21.2,
+      "lon": 119.0
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072212_13_17.8_111.9.png",
+      "storm": "NWP1705",
+      "grade": 3,
+      "lat": 28.7,
+      "lon": 152.5
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072212_13_17.8_111.9.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 30.0,
+      "lon": 169.6
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072212_13_17.8_111.9.png",
+      "storm": "NWP1707",
+      "grade": 3,
+      "lat": 21.6,
+      "lon": 117.9
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072218_13_17.7_111.7.png",
+      "storm": "NWP1705",
+      "grade": 4,
+      "lat": 28.6,
+      "lon": 151.9
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072218_13_17.7_111.7.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 30.4,
+      "lon": 168.3
+    },
+    {
+      "sample_id": "train/NWP1708_SONCA_0_2017072218_13_17.7_111.7.png",
+      "storm": "NWP1707",
+      "grade": 3,
+      "lat": 21.9,
+      "lon": 116.0
+    },
+    {
+      "sample_id": "train/NWP1709_NESAT_1_2017072506_13_12.8_129.2.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 25.9,
+      "lon": 157.6
+    },
+    {
+      "sample_id": "train/NWP1709_NESAT_1_2017072506_13_12.8_129.2.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 32.8,
+      "lon": 155.0
+    },
+    {
+      "sample_id": "train/NWP1709_NESAT_1_2017072512_13_14.0_129.3.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 26.2,
+      "lon": 158.2
+    },
+    {
+      "sample_id": "train/NWP1709_NESAT_1_2017072512_13_14.0_129.3.png",
+      "storm": "NWP1706",
+      "grade": 3,
+      "lat": 32.3,
+      "lon": 153.7
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072712_13_19.2_117.8.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 30.7,
+      "lon": 148.5
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072712_13_19.2_117.8.png",
+      "storm": "NWP1706",
+      "grade": 2,
+      "lat": 25.9,
+      "lon": 148.5
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072712_13_19.2_117.8.png",
+      "storm": "NWP1709",
+      "grade": 4,
+      "lat": 18.6,
+      "lon": 127.2
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072718_13_19.4_117.2.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 30.4,
+      "lon": 146.8
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072718_13_19.4_117.2.png",
+      "storm": "NWP1706",
+      "grade": 2,
+      "lat": 26.3,
+      "lon": 149.0
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072718_13_19.4_117.2.png",
+      "storm": "NWP1709",
+      "grade": 4,
+      "lat": 19.3,
+      "lon": 126.7
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072800_13_19.3_116.6.png",
+      "storm": "NWP1705",
+      "grade": 4,
+      "lat": 29.6,
+      "lon": 145.2
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072800_13_19.3_116.6.png",
+      "storm": "NWP1706",
+      "grade": 2,
+      "lat": 27.1,
+      "lon": 149.2
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072800_13_19.3_116.6.png",
+      "storm": "NWP1709",
+      "grade": 4,
+      "lat": 20.0,
+      "lon": 125.8
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072806_13_19.2_116.1.png",
+      "storm": "NWP1705",
+      "grade": 4,
+      "lat": 28.9,
+      "lon": 144.5
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072806_13_19.2_116.1.png",
+      "storm": "NWP1709",
+      "grade": 5,
+      "lat": 20.6,
+      "lon": 125.2
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072812_13_18.5_115.8.png",
+      "storm": "NWP1705",
+      "grade": 4,
+      "lat": 28.3,
+      "lon": 143.8
+    },
+    {
+      "sample_id": "train/NWP1710_HAITANG_0_2017072812_13_18.5_115.8.png",
+      "storm": "NWP1709",
+      "grade": 5,
+      "lat": 21.1,
+      "lon": 124.4
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073106_13_26.3_158.3.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 22.9,
+      "lon": 139.9
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073106_13_26.3_158.3.png",
+      "storm": "NWP1710",
+      "grade": 2,
+      "lat": 27.2,
+      "lon": 117.6
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073112_13_26.5_159.5.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 23.0,
+      "lon": 139.3
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073112_13_26.5_159.5.png",
+      "storm": "NWP1710",
+      "grade": 2,
+      "lat": 28.2,
+      "lon": 117.1
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073118_13_26.5_160.8.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 23.3,
+      "lon": 138.8
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017073118_13_26.5_160.8.png",
+      "storm": "NWP1710",
+      "grade": 2,
+      "lat": 29.2,
+      "lon": 116.6
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017080100_13_26.4_162.3.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 23.7,
+      "lon": 138.2
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017080100_13_26.4_162.3.png",
+      "storm": "NWP1710",
+      "grade": 2,
+      "lat": 29.8,
+      "lon": 116.3
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017080106_13_26.2_163.1.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 24.1,
+      "lon": 137.7
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017080112_13_26.0_163.9.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 24.4,
+      "lon": 137.3
+    },
+    {
+      "sample_id": "train/NWP1711_NALGAE_0_2017080118_13_25.7_164.6.png",
+      "storm": "NWP1705",
+      "grade": 5,
+      "lat": 25.0,
+      "lon": 136.7
+    },
+    {
+      "sample_id": "train/NWP1715_SANVU_1_2017082618_13_17.8_147.0.png",
+      "storm": "NWP1714",
+      "grade": 4,
+      "lat": 20.6,
+      "lon": 114.8
+    },
+    {
+      "sample_id": "train/NWP1715_SANVU_1_2017082700_13_18.2_147.0.png",
+      "storm": "NWP1714",
+      "grade": 4,
+      "lat": 21.8,
+      "lon": 113.4
+    },
+    {
+      "sample_id": "train/NWP1715_SANVU_1_2017082706_13_18.6_147.0.png",
+      "storm": "NWP1714",
+      "grade": 3,
+      "lat": 23.6,
+      "lon": 111.3
+    },
+    {
+      "sample_id": "train/NWP1715_SANVU_1_2017082712_13_18.9_147.1.png",
+      "storm": "NWP1714",
+      "grade": 3,
+      "lat": 24.3,
+      "lon": 110.0
+    },
+    {
+      "sample_id": "train/NWP1715_SANVU_1_2017082718_13_19.1_147.2.png",
+      "storm": "NWP1714",
+      "grade": 2,
+      "lat": 24.7,
+      "lon": 108.8
+    },
+    {
+      "sample_id": "train/NWP1717_GUCHOL_0_2017090312_13_16.1_131.8.png",
+      "storm": "NWP1716",
+      "grade": 3,
+      "lat": 22.6,
+      "lon": 116.1
+    },
+    {
+      "sample_id": "train/NWP1717_GUCHOL_0_2017090318_13_16.3_129.8.png",
+      "storm": "NWP1716",
+      "grade": 3,
+      "lat": 23.1,
+      "lon": 115.4
+    },
+    {
+      "sample_id": "train/NWP1717_GUCHOL_0_2017090400_13_16.1_128.1.png",
+      "storm": "NWP1716",
+      "grade": 2,
+      "lat": 23.5,
+      "lon": 114.6
+    },
+    {
+      "sample_id": "train/NWP1717_GUCHOL_0_2017090406_13_16.4_127.4.png",
+      "storm": "NWP1716",
+      "grade": 2,
+      "lat": 23.5,
+      "lon": 113.2
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091000_13_14.3_130.0.png",
+      "storm": "NWP1718",
+      "grade": 3,
+      "lat": 15.7,
+      "lon": 140.4
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091006_13_14.4_129.1.png",
+      "storm": "NWP1718",
+      "grade": 3,
+      "lat": 16.6,
+      "lon": 139.6
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091012_13_14.4_128.0.png",
+      "storm": "NWP1718",
+      "grade": 3,
+      "lat": 16.9,
+      "lon": 138.5
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091018_13_14.4_127.1.png",
+      "storm": "NWP1718",
+      "grade": 4,
+      "lat": 17.3,
+      "lon": 137.3
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091100_13_14.7_126.2.png",
+      "storm": "NWP1718",
+      "grade": 4,
+      "lat": 17.9,
+      "lon": 136.1
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091106_13_14.7_124.9.png",
+      "storm": "NWP1718",
+      "grade": 4,
+      "lat": 18.6,
+      "lon": 134.7
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091112_13_14.7_123.9.png",
+      "storm": "NWP1718",
+      "grade": 4,
+      "lat": 19.3,
+      "lon": 133.8
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091118_13_14.6_123.0.png",
+      "storm": "NWP1718",
+      "grade": 5,
+      "lat": 20.2,
+      "lon": 132.2
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091200_13_14.4_122.1.png",
+      "storm": "NWP1718",
+      "grade": 5,
+      "lat": 21.1,
+      "lon": 130.7
+    },
+    {
+      "sample_id": "train/NWP1719_DOKSURI_1_2017091206_13_14.6_120.7.png",
+      "storm": "NWP1718",
+      "grade": 5,
+      "lat": 22.1,
+      "lon": 128.7
+    },
+    {
+      "sample_id": "train/NWP1721_LAN_3_2017101506_13_8.8_137.3.png",
+      "storm": "NWP1720",
+      "grade": 5,
+      "lat": 20.6,
+      "lon": 113.2
+    },
+    {
+      "sample_id": "train/NWP1721_LAN_3_2017101512_13_9.3_136.8.png",
+      "storm": "NWP1720",
+      "grade": 4,
+      "lat": 20.9,
+      "lon": 111.7
+    },
+    {
+      "sample_id": "train/NWP1722_SAOLA_0_2017102206_13_9.1_148.3.png",
+      "storm": "NWP1721",
+      "grade": 5,
+      "lat": 29.9,
+      "lon": 134.7
+    },
+    {
+      "sample_id": "train/NWP1722_SAOLA_0_2017102212_13_9.0_148.3.png",
+      "storm": "NWP1721",
+      "grade": 5,
+      "lat": 32.2,
+      "lon": 136.3
+    },
+    {
+      "sample_id": "train/NWP1722_SAOLA_0_2017102218_13_9.1_148.0.png",
+      "storm": "NWP1721",
+      "grade": 5,
+      "lat": 34.7,
+      "lon": 138.1
+    },
+    {
+      "sample_id": "train/NWP1727_TEMBIN_1_2017122000_13_8.1_134.2.png",
+      "storm": "NWP1726",
+      "grade": 3,
+      "lat": 7.8,
+      "lon": 113.1
+    },
+    {
+      "sample_id": "train/NWP1727_TEMBIN_1_2017122006_13_8.5_133.0.png",
+      "storm": "NWP1726",
+      "grade": 3,
+      "lat": 7.6,
+      "lon": 112.6
+    },
+    {
+      "sample_id": "train/NWP1727_TEMBIN_1_2017122012_13_8.7_131.9.png",
+      "storm": "NWP1726",
+      "grade": 3,
+      "lat": 7.3,
+      "lon": 111.7
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060500_13_10.1_132.0.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 17.5,
+      "lon": 111.4
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060506_13_10.6_132.1.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 18.5,
+      "lon": 111.5
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060512_13_11.0_132.2.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 19.7,
+      "lon": 111.4
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060518_13_12.1_131.7.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.5,
+      "lon": 111.0
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060600_13_13.0_131.3.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 110.7
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060606_13_13.8_130.7.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.1,
+      "lon": 110.4
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060612_13_14.7_130.0.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.2,
+      "lon": 111.0
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060618_13_15.4_129.2.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.4,
+      "lon": 111.3
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060700_13_16.0_128.5.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 111.3
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060706_13_16.2_128.4.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 21.0,
+      "lon": 111.4
+    },
+    {
+      "sample_id": "train/NWP1805_MALIKSI_0_2018060712_13_16.8_128.0.png",
+      "storm": "NWP1804",
+      "grade": 3,
+      "lat": 21.4,
+      "lon": 111.7
+    },
+    {
+      "sample_id": "train/NWP1808_MARIA_3_2018070300_13_10.1_147.8.png",
+      "storm": "NWP1807",
+      "grade": 4,
+      "lat": 32.0,
+      "lon": 128.2
+    },
+    {
+      "sample_id": "train/NWP1808_MARIA_3_2018070306_13_10.6_147.6.png",
+      "storm": "NWP1807",
+      "grade": 4,
+      "lat": 33.2,
+      "lon": 128.9
+    },
+    {
+      "sample_id": "train/NWP1808_MARIA_3_2018070312_13_11.3_147.1.png",
+      "storm": "NWP1807",
+      "grade": 4,
+      "lat": 34.4,
+      "lon": 129.6
+    },
+    {
+      "sample_id": "train/NWP1808_MARIA_3_2018070318_13_11.4_146.7.png",
+      "storm": "NWP1807",
+      "grade": 4,
+      "lat": 35.6,
+      "lon": 130.8
+    },
+    {
+      "sample_id": "train/NWP1808_MARIA_3_2018070400_13_11.6_146.5.png",
+      "storm": "NWP1807",
+      "grade": 3,
+      "lat": 37.3,
+      "lon": 132.5
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072200_13_22.0_159.6.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 30.7,
+      "lon": 123.2
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072206_13_22.8_159.7.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 31.8,
+      "lon": 121.9
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072212_13_23.7_159.5.png",
+      "storm": "NWP1809",
+      "grade": 2,
+      "lat": 19.1,
+      "lon": 109.0
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072212_13_23.7_159.5.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 32.7,
+      "lon": 120.7
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072218_13_24.5_159.2.png",
+      "storm": "NWP1809",
+      "grade": 2,
+      "lat": 19.5,
+      "lon": 109.5
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072218_13_24.5_159.2.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 33.4,
+      "lon": 119.8
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072300_13_25.3_159.8.png",
+      "storm": "NWP1809",
+      "grade": 2,
+      "lat": 19.9,
+      "lon": 109.9
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072300_13_25.3_159.8.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 34.5,
+      "lon": 119.2
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072306_13_26.3_159.6.png",
+      "storm": "NWP1809",
+      "grade": 2,
+      "lat": 20.4,
+      "lon": 110.4
+    },
+    {
+      "sample_id": "train/NWP1811_WUKONG_0_2018072306_13_26.3_159.6.png",
+      "storm": "NWP1810",
+      "grade": 3,
+      "lat": 35.1,
+      "lon": 118.7
+    },
+    {
+      "sample_id": "train/NWP1813_SHANSHAN_1_2018080206_13_18.1_152.0.png",
+      "storm": "NWP1812",
+      "grade": 3,
+      "lat": 29.4,
+      "lon": 126.7
+    },
+    {
+      "sample_id": "train/NWP1813_SHANSHAN_1_2018080212_13_17.7_151.8.png",
+      "storm": "NWP1812",
+      "grade": 3,
+      "lat": 30.4,
+      "lon": 125.2
+    },
+    {
+      "sample_id": "train/NWP1813_SHANSHAN_1_2018080218_13_17.7_151.3.png",
+      "storm": "NWP1812",
+      "grade": 3,
+      "lat": 30.7,
+      "lon": 122.5
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080600_13_18.2_134.1.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 26.5,
+      "lon": 146.2
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080606_13_18.5_134.0.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 27.5,
+      "lon": 146.0
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080612_13_18.7_133.9.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 28.5,
+      "lon": 145.7
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080618_13_19.0_133.6.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 29.7,
+      "lon": 145.0
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080700_13_19.1_133.3.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 30.5,
+      "lon": 144.3
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080706_13_19.1_132.8.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 31.3,
+      "lon": 143.9
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080712_13_19.1_132.6.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 32.0,
+      "lon": 143.1
+    },
+    {
+      "sample_id": "train/NWP1814_YAGI_0_2018080718_13_19.1_132.5.png",
+      "storm": "NWP1813",
+      "grade": 5,
+      "lat": 32.5,
+      "lon": 142.2
+    },
+    {
+      "sample_id": "train/NWP1815_LEEPI_0_2018081012_13_17.5_145.0_NWP1816_BEBINCA_0_2018081012_13_20.9_112.1.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 23.3,
+      "lon": 132.0
+    },
+    {
+      "sample_id": "train/NWP1815_LEEPI_0_2018081018_13_18.2_144.4_NWP1816_BEBINCA_0_2018081018_13_21.0_112.2.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 24.2,
+      "lon": 130.9
+    },
+    {
+      "sample_id": "train/NWP1815_LEEPI_0_2018081100_13_18.6_144.0_NWP1816_BEBINCA_0_2018081100_13_21.2_112.3.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 25.0,
+      "lon": 129.6
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018080918_13_19.9_111.6.png",
+      "storm": "NWP1813",
+      "grade": 3,
+      "lat": 39.1,
+      "lon": 144.1
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018080918_13_19.9_111.6.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 22.2,
+      "lon": 133.0
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081000_13_20.3_111.7.png",
+      "storm": "NWP1813",
+      "grade": 3,
+      "lat": 40.0,
+      "lon": 147.2
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081000_13_20.3_111.7.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 22.8,
+      "lon": 132.3
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081006_13_20.7_111.9.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 22.7,
+      "lon": 131.9
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081112_13_21.5_112.3.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 25.0,
+      "lon": 126.8
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081112_13_21.5_112.3.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 19.7,
+      "lon": 143.4
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081118_13_21.2_112.1.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 25.2,
+      "lon": 125.5
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081118_13_21.2_112.1.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 143.0
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081200_13_21.0_112.1.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 25.6,
+      "lon": 124.8
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081200_13_21.0_112.1.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 21.4,
+      "lon": 142.7
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081206_13_20.9_112.2.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 26.5,
+      "lon": 123.6
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081206_13_20.9_112.2.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 22.5,
+      "lon": 142.0
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081212_13_20.6_112.3.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 27.6,
+      "lon": 122.3
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081212_13_20.6_112.3.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 23.4,
+      "lon": 141.2
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081218_13_20.6_112.7.png",
+      "storm": "NWP1814",
+      "grade": 3,
+      "lat": 29.0,
+      "lon": 120.7
+    },
+    {
+      "sample_id": "train/NWP1816_BEBINCA_0_2018081218_13_20.6_112.7.png",
+      "storm": "NWP1815",
+      "grade": 3,
+      "lat": 24.4,
+      "lon": 140.5
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081506_13_11.7_144.7.png",
+      "storm": "NWP1815",
+      "grade": 2,
+      "lat": 34.9,
+      "lon": 129.4
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081506_13_11.7_144.7.png",
+      "storm": "NWP1816",
+      "grade": 3,
+      "lat": 21.0,
+      "lon": 111.4
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081506_13_11.7_144.7.png",
+      "storm": "NWP1817",
+      "grade": 3,
+      "lat": 29.3,
+      "lon": 168.9
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081506_13_11.7_144.7.png",
+      "storm": "NWP1818",
+      "grade": 3,
+      "lat": 28.2,
+      "lon": 126.9
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081512_13_12.8_144.1.png",
+      "storm": "NWP1815",
+      "grade": 2,
+      "lat": 35.7,
+      "lon": 129.3
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081512_13_12.8_144.1.png",
+      "storm": "NWP1816",
+      "grade": 3,
+      "lat": 20.8,
+      "lon": 110.7
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081512_13_12.8_144.1.png",
+      "storm": "NWP1817",
+      "grade": 2,
+      "lat": 29.9,
+      "lon": 167.9
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081512_13_12.8_144.1.png",
+      "storm": "NWP1818",
+      "grade": 3,
+      "lat": 29.1,
+      "lon": 126.0
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081518_13_14.1_143.5.png",
+      "storm": "NWP1816",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 109.6
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081518_13_14.1_143.5.png",
+      "storm": "NWP1817",
+      "grade": 2,
+      "lat": 30.7,
+      "lon": 167.1
+    },
+    {
+      "sample_id": "train/NWP1819_SOULIK_2_2018081518_13_14.1_143.5.png",
+      "storm": "NWP1818",
+      "grade": 3,
+      "lat": 29.6,
+      "lon": 125.3
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090806_13_20.5_121.8.png",
+      "storm": "NWP1822",
+      "grade": 3,
+      "lat": 14.3,
+      "lon": 160.6
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090812_13_20.9_122.3.png",
+      "storm": "NWP1822",
+      "grade": 3,
+      "lat": 14.5,
+      "lon": 159.2
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090818_13_21.1_122.5.png",
+      "storm": "NWP1822",
+      "grade": 4,
+      "lat": 14.6,
+      "lon": 157.4
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090900_13_21.3_122.8.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.8,
+      "lon": 155.2
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090906_13_21.4_123.0.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 15.3,
+      "lon": 152.9
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090912_13_21.7_122.6.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 15.1,
+      "lon": 151.4
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018090918_13_21.7_122.2.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.6,
+      "lon": 149.1
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018091000_13_21.5_121.8.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.6,
+      "lon": 147.5
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018091006_13_21.3_121.0.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.4,
+      "lon": 145.6
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018091012_13_21.2_120.2.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.2,
+      "lon": 144.2
+    },
+    {
+      "sample_id": "train/NWP1823_BARIJAT_0_2018091018_13_21.1_119.5.png",
+      "storm": "NWP1822",
+      "grade": 5,
+      "lat": 14.0,
+      "lon": 142.6
+    },
+    {
+      "sample_id": "train/NWP1825_KONG-REY_4_2018092800_13_7.4_150.9.png",
+      "storm": "NWP1824",
+      "grade": 5,
+      "lat": 22.5,
+      "lon": 128.0
+    },
+    {
+      "sample_id": "train/NWP1825_KONG-REY_4_2018092806_13_8.5_149.5.png",
+      "storm": "NWP1824",
+      "grade": 5,
+      "lat": 23.1,
+      "lon": 127.3
+    },
+    {
+      "sample_id": "train/NWP1825_KONG-REY_4_2018092812_13_9.6_148.0.png",
+      "storm": "NWP1824",
+      "grade": 5,
+      "lat": 23.8,
+      "lon": 126.9
+    },
+    {
+      "sample_id": "train/NWP1825_KONG-REY_4_2018092818_13_11.0_146.5.png",
+      "storm": "NWP1824",
+      "grade": 5,
+      "lat": 24.5,
+      "lon": 126.8
+    },
+    {
+      "sample_id": "train/NWP1825_KONG-REY_4_2018092900_13_12.0_144.2.png",
+      "storm": "NWP1824",
+      "grade": 5,
+      "lat": 25.4,
+      "lon": 126.9
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018111706_13_7.3_139.5.png",
+      "storm": "NWP1827",
+      "grade": 3,
+      "lat": 10.9,
+      "lon": 111.3
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018111712_13_7.0_137.9.png",
+      "storm": "NWP1827",
+      "grade": 3,
+      "lat": 11.2,
+      "lon": 110.7
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018111718_13_6.8_136.8.png",
+      "storm": "NWP1827",
+      "grade": 3,
+      "lat": 11.4,
+      "lon": 110.1
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018111800_13_6.6_135.5.png",
+      "storm": "NWP1827",
+      "grade": 2,
+      "lat": 11.6,
+      "lon": 109.5
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018111806_13_6.4_134.4.png",
+      "storm": "NWP1827",
+      "grade": 2,
+      "lat": 11.7,
+      "lon": 108.9
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018112100_13_11.0_123.5.png",
+      "storm": "NWP1828",
+      "grade": 3,
+      "lat": 6.4,
+      "lon": 150.8
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018112106_13_10.7_121.6.png",
+      "storm": "NWP1828",
+      "grade": 3,
+      "lat": 7.7,
+      "lon": 149.5
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018112112_13_10.5_120.1.png",
+      "storm": "NWP1828",
+      "grade": 3,
+      "lat": 8.6,
+      "lon": 146.5
+    },
+    {
+      "sample_id": "train/NWP1829_USAGI_0_2018112118_13_10.8_118.4.png",
+      "storm": "NWP1828",
+      "grade": 3,
+      "lat": 9.4,
+      "lon": 143.8
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080212_13_14.4_133.8.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 22.3,
+      "lon": 151.2
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080218_13_14.3_133.3.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 23.3,
+      "lon": 150.0
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080300_13_14.3_132.8.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 24.3,
+      "lon": 148.6
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080306_13_14.5_132.3.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 25.1,
+      "lon": 147.4
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080312_13_15.0_131.9.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 25.9,
+      "lon": 146.1
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080318_13_15.7_131.5.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 26.7,
+      "lon": 144.6
+    },
+    {
+      "sample_id": "train/NWP1909_LEKIMA_3_2019080400_13_16.3_131.0.png",
+      "storm": "NWP1908",
+      "grade": 4,
+      "lat": 27.6,
+      "lon": 143.1
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080500_13_15.6_147.7.png",
+      "storm": "NWP1908",
+      "grade": 4,
+      "lat": 30.4,
+      "lon": 136.2
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080500_13_15.6_147.7.png",
+      "storm": "NWP1909",
+      "grade": 3,
+      "lat": 17.9,
+      "lon": 130.0
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080506_13_16.1_146.5.png",
+      "storm": "NWP1908",
+      "grade": 4,
+      "lat": 30.8,
+      "lon": 134.6
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080506_13_16.1_146.5.png",
+      "storm": "NWP1909",
+      "grade": 3,
+      "lat": 18.0,
+      "lon": 129.9
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080512_13_16.8_145.2.png",
+      "storm": "NWP1908",
+      "grade": 5,
+      "lat": 31.2,
+      "lon": 133.0
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080512_13_16.8_145.2.png",
+      "storm": "NWP1909",
+      "grade": 3,
+      "lat": 18.2,
+      "lon": 129.8
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080518_13_17.5_144.0.png",
+      "storm": "NWP1908",
+      "grade": 5,
+      "lat": 31.8,
+      "lon": 131.9
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080518_13_17.5_144.0.png",
+      "storm": "NWP1909",
+      "grade": 4,
+      "lat": 18.5,
+      "lon": 129.5
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080600_13_18.0_143.4.png",
+      "storm": "NWP1908",
+      "grade": 3,
+      "lat": 32.8,
+      "lon": 130.6
+    },
+    {
+      "sample_id": "train/NWP1910_KROSA_1_2019080600_13_18.0_143.4.png",
+      "storm": "NWP1909",
+      "grade": 4,
+      "lat": 18.8,
+      "lon": 129.3
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082406_13_8.4_142.5.png",
+      "storm": "NWP1911",
+      "grade": 4,
+      "lat": 22.4,
+      "lon": 120.7
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082412_13_8.1_140.0.png",
+      "storm": "NWP1911",
+      "grade": 4,
+      "lat": 22.4,
+      "lon": 119.3
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082418_13_8.3_138.6.png",
+      "storm": "NWP1911",
+      "grade": 3,
+      "lat": 22.7,
+      "lon": 118.0
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082500_13_11.0_137.7.png",
+      "storm": "NWP1911",
+      "grade": 3,
+      "lat": 24.1,
+      "lon": 117.1
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082506_13_12.0_136.9.png",
+      "storm": "NWP1911",
+      "grade": 3,
+      "lat": 24.6,
+      "lon": 115.7
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082512_13_12.4_135.5.png",
+      "storm": "NWP1911",
+      "grade": 3,
+      "lat": 24.7,
+      "lon": 114.2
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082518_13_12.5_133.6.png",
+      "storm": "NWP1911",
+      "grade": 2,
+      "lat": 24.8,
+      "lon": 113.0
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082600_13_12.8_132.2.png",
+      "storm": "NWP1911",
+      "grade": 2,
+      "lat": 25.3,
+      "lon": 112.1
+    },
+    {
+      "sample_id": "train/NWP1912_PODUL_0_2019082606_13_13.1_130.8.png",
+      "storm": "NWP1911",
+      "grade": 2,
+      "lat": 25.7,
+      "lon": 111.1
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090212_13_16.5_165.4.png",
+      "storm": "NWP1913",
+      "grade": 3,
+      "lat": 18.0,
+      "lon": 124.3
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090218_13_16.8_164.3.png",
+      "storm": "NWP1913",
+      "grade": 3,
+      "lat": 18.9,
+      "lon": 124.0
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090300_13_17.0_163.0.png",
+      "storm": "NWP1913",
+      "grade": 4,
+      "lat": 19.7,
+      "lon": 123.9
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090306_13_17.1_161.8.png",
+      "storm": "NWP1913",
+      "grade": 4,
+      "lat": 20.6,
+      "lon": 124.0
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090312_13_17.2_161.0.png",
+      "storm": "NWP1913",
+      "grade": 4,
+      "lat": 21.3,
+      "lon": 124.2
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090312_13_17.2_161.0.png",
+      "storm": "NWP1914",
+      "grade": 2,
+      "lat": 16.4,
+      "lon": 108.5
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090318_13_17.5_160.2.png",
+      "storm": "NWP1913",
+      "grade": 5,
+      "lat": 21.7,
+      "lon": 124.4
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090400_13_17.8_159.4.png",
+      "storm": "NWP1913",
+      "grade": 5,
+      "lat": 22.0,
+      "lon": 124.6
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090406_13_18.0_158.5.png",
+      "storm": "NWP1913",
+      "grade": 5,
+      "lat": 22.4,
+      "lon": 124.9
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090412_13_18.3_157.5.png",
+      "storm": "NWP1913",
+      "grade": 5,
+      "lat": 22.9,
+      "lon": 125.3
+    },
+    {
+      "sample_id": "train/NWP1915_FAXAI_2_2019090412_13_18.3_157.5.png",
+      "storm": "NWP1914",
+      "grade": 2,
+      "lat": 16.6,
+      "lon": 108.8
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019110918_13_12.6_173.4_NWP1926_KALMAEGI_1_2019110918_13_14.3_136.0.png",
+      "storm": "NWP1924",
+      "grade": 4,
+      "lat": 12.4,
+      "lon": 112.4
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019111000_13_13.0_171.9_NWP1926_KALMAEGI_1_2019111000_13_14.1_135.7.png",
+      "storm": "NWP1924",
+      "grade": 4,
+      "lat": 12.3,
+      "lon": 111.5
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019111006_13_13.3_170.5_NWP1926_KALMAEGI_1_2019111006_13_13.9_135.5.png",
+      "storm": "NWP1924",
+      "grade": 4,
+      "lat": 12.5,
+      "lon": 110.8
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019111012_13_13.3_169.5_NWP1926_KALMAEGI_1_2019111012_13_13.7_135.2.png",
+      "storm": "NWP1924",
+      "grade": 4,
+      "lat": 12.6,
+      "lon": 110.1
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019111018_13_13.3_168.9_NWP1926_KALMAEGI_1_2019111018_13_13.5_134.9.png",
+      "storm": "NWP1924",
+      "grade": 3,
+      "lat": 12.8,
+      "lon": 109.5
+    },
+    {
+      "sample_id": "train/NWP1925_FENGSHEN_2_2019111100_13_13.5_168.2_NWP1926_KALMAEGI_1_2019111100_13_13.4_134.5.png",
+      "storm": "NWP1924",
+      "grade": 2,
+      "lat": 13.0,
+      "lon": 109.0
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111200_13_11.6_132.6.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 14.8,
+      "lon": 162.5
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111206_13_11.7_132.0.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 15.4,
+      "lon": 161.1
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111212_13_12.0_131.1.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 16.2,
+      "lon": 159.6
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111218_13_12.3_130.1.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 16.8,
+      "lon": 158.0
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111300_13_12.6_129.2.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 17.2,
+      "lon": 156.0
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111306_13_12.8_128.4.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 16.9,
+      "lon": 154.5
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111312_13_13.0_128.5.png",
+      "storm": "NWP1925",
+      "grade": 3,
+      "lat": 16.7,
+      "lon": 153.2
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111318_13_13.2_128.6.png",
+      "storm": "NWP1925",
+      "grade": 4,
+      "lat": 16.7,
+      "lon": 151.8
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111400_13_14.6_128.7.png",
+      "storm": "NWP1925",
+      "grade": 4,
+      "lat": 16.8,
+      "lon": 149.9
+    },
+    {
+      "sample_id": "train/NWP1926_KALMAEGI_1_2019111406_13_15.8_127.6.png",
+      "storm": "NWP1925",
+      "grade": 4,
+      "lat": 16.9,
+      "lon": 148.2
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111712_13_10.6_143.6.png",
+      "storm": "NWP1926",
+      "grade": 3,
+      "lat": 17.0,
+      "lon": 124.0
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111718_13_11.0_142.0.png",
+      "storm": "NWP1926",
+      "grade": 3,
+      "lat": 17.3,
+      "lon": 123.6
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111800_13_11.5_140.5.png",
+      "storm": "NWP1926",
+      "grade": 4,
+      "lat": 17.6,
+      "lon": 123.3
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111806_13_12.0_138.8.png",
+      "storm": "NWP1926",
+      "grade": 4,
+      "lat": 18.1,
+      "lon": 123.1
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111812_13_12.3_137.0.png",
+      "storm": "NWP1926",
+      "grade": 5,
+      "lat": 18.8,
+      "lon": 122.9
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111818_13_12.4_134.9.png",
+      "storm": "NWP1926",
+      "grade": 5,
+      "lat": 19.1,
+      "lon": 122.7
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111900_13_13.1_132.9.png",
+      "storm": "NWP1926",
+      "grade": 5,
+      "lat": 19.2,
+      "lon": 122.6
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111906_13_14.0_131.1.png",
+      "storm": "NWP1926",
+      "grade": 5,
+      "lat": 19.5,
+      "lon": 122.6
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111912_13_14.7_130.0.png",
+      "storm": "NWP1926",
+      "grade": 5,
+      "lat": 19.4,
+      "lon": 122.3
+    },
+    {
+      "sample_id": "train/NWP1927_FUNG-WONG_0_2019111918_13_15.3_128.8.png",
+      "storm": "NWP1926",
+      "grade": 3,
+      "lat": 18.4,
+      "lon": 122.1
+    },
+    {
+      "sample_id": "train/NWP2004_HAGUPIT_1_2020073100_13_16.2_130.8.png",
+      "storm": "NWP2003",
+      "grade": 2,
+      "lat": 16.6,
+      "lon": 114.0
+    },
+    {
+      "sample_id": "train/NWP2004_HAGUPIT_1_2020073106_13_17.2_130.2.png",
+      "storm": "NWP2003",
+      "grade": 2,
+      "lat": 17.0,
+      "lon": 113.1
+    },
+    {
+      "sample_id": "train/NWP2004_HAGUPIT_1_2020073112_13_17.7_129.7.png",
+      "storm": "NWP2003",
+      "grade": 2,
+      "lat": 17.5,
+      "lon": 111.8
+    },
+    {
+      "sample_id": "train/NWP2004_HAGUPIT_1_2020073118_13_18.9_129.4.png",
+      "storm": "NWP2003",
+      "grade": 2,
+      "lat": 17.7,
+      "lon": 111.1
+    },
+    {
+      "sample_id": "train/NWP2004_HAGUPIT_1_2020080100_13_20.2_128.8.png",
+      "storm": "NWP2003",
+      "grade": 3,
+      "lat": 17.8,
+      "lon": 110.7
+    },
+    {
+      "sample_id": "train/NWP2006_MEKKHALA_0_2020080900_13_15.1_118.2.png",
+      "storm": "NWP2005",
+      "grade": 3,
+      "lat": 23.0,
+      "lon": 126.4
+    },
+    {
+      "sample_id": "train/NWP2006_MEKKHALA_0_2020080906_13_16.0_118.3.png",
+      "storm": "NWP2005",
+      "grade": 3,
+      "lat": 25.3,
+      "lon": 126.2
+    },
+    {
+      "sample_id": "train/NWP2006_MEKKHALA_0_2020080912_13_17.0_118.4.png",
+      "storm": "NWP2005",
+      "grade": 3,
+      "lat": 27.8,
+      "lon": 126.3
+    },
+    {
+      "sample_id": "train/NWP2006_MEKKHALA_0_2020080918_13_18.1_118.5.png",
+      "storm": "NWP2005",
+      "grade": 3,
+      "lat": 29.5,
+      "lon": 126.8
+    },
+    {
+      "sample_id": "train/NWP2009_MAYSAK_2_2020082700_13_14.8_132.3.png",
+      "storm": "NWP2008",
+      "grade": 4,
+      "lat": 39.1,
+      "lon": 125.3
+    },
+    {
+      "sample_id": "train/NWP2010_HAISHEN_3_2020083012_13_24.9_145.5.png",
+      "storm": "NWP2009",
+      "grade": 5,
+      "lat": 19.3,
+      "lon": 129.0
+    },
+    {
+      "sample_id": "train/NWP2010_HAISHEN_3_2020083018_13_24.5_145.9.png",
+      "storm": "NWP2009",
+      "grade": 5,
+      "lat": 20.7,
+      "lon": 128.9
+    },
+    {
+      "sample_id": "train/NWP2010_HAISHEN_3_2020083100_13_23.9_146.1.png",
+      "storm": "NWP2009",
+      "grade": 5,
+      "lat": 22.4,
+      "lon": 128.4
+    },
+    {
+      "sample_id": "train/NWP2010_HAISHEN_3_2020083106_13_23.2_146.1.png",
+      "storm": "NWP2009",
+      "grade": 5,
+      "lat": 24.2,
+      "lon": 127.6
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100618_13_13.8_125.9.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 24.7,
+      "lon": 136.9
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100700_13_13.8_125.4.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 25.2,
+      "lon": 135.8
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100706_13_13.8_124.8.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 25.7,
+      "lon": 134.7
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100718_13_13.7_123.9.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 27.3,
+      "lon": 133.0
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100812_13_12.8_119.1.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 29.4,
+      "lon": 133.3
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100818_13_12.7_118.0.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 30.0,
+      "lon": 133.4
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100900_13_12.8_116.8.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 30.2,
+      "lon": 133.3
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100906_13_13.2_115.7.png",
+      "storm": "NWP2014",
+      "grade": 5,
+      "lat": 30.5,
+      "lon": 133.4
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100912_13_13.4_115.2.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 31.0,
+      "lon": 134.0
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020100918_13_13.5_114.7.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 31.4,
+      "lon": 134.8
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020101000_13_13.7_114.2.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 32.0,
+      "lon": 135.7
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020101006_13_14.3_113.1.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 32.3,
+      "lon": 136.8
+    },
+    {
+      "sample_id": "train/NWP2015_LINFA_0_2020101012_13_14.5_111.7.png",
+      "storm": "NWP2014",
+      "grade": 4,
+      "lat": 32.2,
+      "lon": 138.2
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101100_13_16.7_119.9.png",
+      "storm": "NWP2014",
+      "grade": 3,
+      "lat": 32.1,
+      "lon": 140.6
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101100_13_16.7_119.9.png",
+      "storm": "NWP2015",
+      "grade": 3,
+      "lat": 14.9,
+      "lon": 109.4
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101106_13_16.8_119.4.png",
+      "storm": "NWP2014",
+      "grade": 3,
+      "lat": 31.8,
+      "lon": 141.3
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101106_13_16.8_119.4.png",
+      "storm": "NWP2015",
+      "grade": 3,
+      "lat": 15.2,
+      "lon": 108.5
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101112_13_17.0_118.7.png",
+      "storm": "NWP2014",
+      "grade": 3,
+      "lat": 31.4,
+      "lon": 142.0
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101118_13_17.2_118.0.png",
+      "storm": "NWP2014",
+      "grade": 2,
+      "lat": 30.8,
+      "lon": 142.2
+    },
+    {
+      "sample_id": "train/NWP2016_NANGKA_0_2020101200_13_17.6_117.2.png",
+      "storm": "NWP2014",
+      "grade": 2,
+      "lat": 30.3,
+      "lon": 142.3
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102200_13_9.4_137.5.png",
+      "storm": "NWP2017",
+      "grade": 4,
+      "lat": 16.8,
+      "lon": 116.3
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102206_13_9.6_137.1.png",
+      "storm": "NWP2017",
+      "grade": 4,
+      "lat": 16.9,
+      "lon": 115.8
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102212_13_9.8_136.5.png",
+      "storm": "NWP2017",
+      "grade": 5,
+      "lat": 17.1,
+      "lon": 115.9
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102218_13_10.0_135.5.png",
+      "storm": "NWP2017",
+      "grade": 5,
+      "lat": 17.5,
+      "lon": 115.7
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102300_13_10.0_134.8.png",
+      "storm": "NWP2017",
+      "grade": 5,
+      "lat": 17.5,
+      "lon": 115.3
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102306_13_10.5_134.2.png",
+      "storm": "NWP2017",
+      "grade": 5,
+      "lat": 17.7,
+      "lon": 114.7
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102312_13_11.1_133.6.png",
+      "storm": "NWP2017",
+      "grade": 4,
+      "lat": 17.9,
+      "lon": 114.2
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102318_13_12.0_132.3.png",
+      "storm": "NWP2017",
+      "grade": 4,
+      "lat": 18.1,
+      "lon": 113.6
+    },
+    {
+      "sample_id": "train/NWP2018_MOLAVE_2_2020102400_13_12.6_131.1.png",
+      "storm": "NWP2017",
+      "grade": 4,
+      "lat": 18.2,
+      "lon": 113.1
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102612_13_14.1_141.7.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 13.4,
+      "lon": 117.5
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102618_13_14.6_141.7.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 13.4,
+      "lon": 116.0
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102700_13_15.1_141.6.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 13.4,
+      "lon": 114.4
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102706_13_15.7_141.5.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 13.5,
+      "lon": 113.2
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102712_13_16.0_141.1.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 13.8,
+      "lon": 112.1
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102718_13_16.2_140.7.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 14.2,
+      "lon": 110.9
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102800_13_16.4_140.0.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 14.6,
+      "lon": 109.8
+    },
+    {
+      "sample_id": "train/NWP2019_GONI_4_2020102806_13_16.4_139.3.png",
+      "storm": "NWP2018",
+      "grade": 5,
+      "lat": 15.2,
+      "lon": 108.7
+    },
+    {
+      "sample_id": "train/NWP2021_ETAU_0_2020110612_13_10.0_130.7.png",
+      "storm": "NWP2020",
+      "grade": 4,
+      "lat": 21.7,
+      "lon": 120.2
+    },
+    {
+      "sample_id": "train/NWP2021_ETAU_0_2020110618_13_10.7_129.3.png",
+      "storm": "NWP2020",
+      "grade": 3,
+      "lat": 22.3,
+      "lon": 119.7
+    },
+    {
+      "sample_id": "train/NWP2021_ETAU_0_2020110700_13_11.3_127.8.png",
+      "storm": "NWP2020",
+      "grade": 3,
+      "lat": 22.6,
+      "lon": 119.5
+    },
+    {
+      "sample_id": "train/NWP2021_ETAU_0_2020110706_13_12.2_125.9.png",
+      "storm": "NWP2020",
+      "grade": 2,
+      "lat": 22.7,
+      "lon": 119.2
+    },
+    {
+      "sample_id": "train/NWP2022_VAMCO_2_2020110818_13_10.0_132.6.png",
+      "storm": "NWP2021",
+      "grade": 3,
+      "lat": 12.9,
+      "lon": 115.4
+    },
+    {
+      "sample_id": "train/NWP2022_VAMCO_2_2020110900_13_10.9_131.6.png",
+      "storm": "NWP2021",
+      "grade": 3,
+      "lat": 12.8,
+      "lon": 113.0
+    },
+    {
+      "sample_id": "train/NWP2022_VAMCO_2_2020110906_13_11.5_130.9.png",
+      "storm": "NWP2021",
+      "grade": 3,
+      "lat": 12.5,
+      "lon": 112.0
+    },
+    {
+      "sample_id": "train/NWP2107_CEMPAKA_1_2021071712_13_19.7_116.3.png",
+      "storm": "NWP2106",
+      "grade": 3,
+      "lat": 21.6,
+      "lon": 133.5
+    },
+    {
+      "sample_id": "train/NWP2107_CEMPAKA_1_2021071718_13_19.9_115.8.png",
+      "storm": "NWP2106",
+      "grade": 3,
+      "lat": 22.1,
+      "lon": 133.0
+    },
+    {
+      "sample_id": "train/NWP2107_CEMPAKA_1_2021071800_13_20.3_115.4.png",
+      "storm": "NWP2106",
+      "grade": 3,
+      "lat": 22.6,
+      "lon": 132.5
+    },
+    {
+      "sample_id": "train/NWP2107_CEMPAKA_1_2021071806_13_20.7_114.8.png",
+      "storm": "NWP2106",
+      "grade": 3,
+      "lat": 22.9,
+      "lon": 132.2
+    },
+    {
+      "sample_id": "train/NWP2107_CEMPAKA_1_2021071812_13_20.9_114.1.png",
+      "storm": "NWP2106",
+      "grade": 3,
+      "lat": 23.4,
+      "lon": 132.1
+    },
+    {
+      "sample_id": "train/NWP2108_NEPARTAK_0_2021072212_13_21.5_146.1.png",
+      "storm": "NWP2106",
+      "grade": 5,
+      "lat": 23.6,
+      "lon": 125.8
+    },
+    {
+      "sample_id": "train/NWP2108_NEPARTAK_0_2021072218_13_21.8_147.0.png",
+      "storm": "NWP2106",
+      "grade": 5,
+      "lat": 23.7,
+      "lon": 125.5
+    },
+    {
+      "sample_id": "train/NWP2108_NEPARTAK_0_2021072300_13_22.4_147.9.png",
+      "storm": "NWP2106",
+      "grade": 5,
+      "lat": 24.3,
+      "lon": 125.4
+    },
+    {
+      "sample_id": "train/NWP2108_NEPARTAK_0_2021072306_13_23.4_148.5.png",
+      "storm": "NWP2106",
+      "grade": 5,
+      "lat": 24.6,
+      "lon": 125.1
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080400_13_24.4_125.6.png",
+      "storm": "NWP2109",
+      "grade": 3,
+      "lat": 21.2,
+      "lon": 115.4
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080400_13_24.4_125.6.png",
+      "storm": "NWP2111",
+      "grade": 3,
+      "lat": 25.1,
+      "lon": 146.6
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080406_13_25.2_125.5.png",
+      "storm": "NWP2109",
+      "grade": 3,
+      "lat": 21.5,
+      "lon": 115.5
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080406_13_25.2_125.5.png",
+      "storm": "NWP2111",
+      "grade": 3,
+      "lat": 27.1,
+      "lon": 147.2
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080412_13_25.5_126.9.png",
+      "storm": "NWP2109",
+      "grade": 3,
+      "lat": 21.7,
+      "lon": 116.1
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080412_13_25.5_126.9.png",
+      "storm": "NWP2111",
+      "grade": 3,
+      "lat": 28.8,
+      "lon": 147.1
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080418_13_25.9_127.4.png",
+      "storm": "NWP2109",
+      "grade": 3,
+      "lat": 22.3,
+      "lon": 116.6
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080418_13_25.9_127.4.png",
+      "storm": "NWP2111",
+      "grade": 3,
+      "lat": 30.3,
+      "lon": 147.4
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080500_13_26.0_127.4.png",
+      "storm": "NWP2109",
+      "grade": 3,
+      "lat": 23.3,
+      "lon": 117.0
+    },
+    {
+      "sample_id": "train/NWP2110_MIRINAE_0_2021080500_13_26.0_127.4.png",
+      "storm": "NWP2111",
+      "grade": 3,
+      "lat": 31.5,
+      "lon": 147.6
+    },
+    {
+      "sample_id": "train/NWP2114_CHANTHU_4_2021090600_13_13.5_139.0.png",
+      "storm": "NWP2113",
+      "grade": 3,
+      "lat": 10.3,
+      "lon": 127.8
+    },
+    {
+      "sample_id": "train/NWP2114_CHANTHU_4_2021090606_13_13.9_138.6.png",
+      "storm": "NWP2113",
+      "grade": 3,
+      "lat": 10.8,
+      "lon": 126.8
+    },
+    {
+      "sample_id": "train/NWP2116_MINDULLE_3_2021092306_13_13.3_144.5.png",
+      "storm": "NWP2115",
+      "grade": 3,
+      "lat": 14.8,
+      "lon": 110.5
+    },
+    {
+      "sample_id": "train/NWP2118_KOMPASU_0_2021100718_13_14.0_134.2.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 17.3,
+      "lon": 110.9
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100818_13_16.6_166.0.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 19.4,
+      "lon": 110.2
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100818_13_16.6_166.0.png",
+      "storm": "NWP2118",
+      "grade": 3,
+      "lat": 15.2,
+      "lon": 131.7
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100900_13_16.8_164.6.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 19.7,
+      "lon": 110.1
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100900_13_16.8_164.6.png",
+      "storm": "NWP2118",
+      "grade": 3,
+      "lat": 15.5,
+      "lon": 131.1
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100906_13_16.7_163.4.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 20.0,
+      "lon": 109.9
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100906_13_16.7_163.4.png",
+      "storm": "NWP2118",
+      "grade": 3,
+      "lat": 15.9,
+      "lon": 130.5
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100912_13_16.9_162.1.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 20.3,
+      "lon": 109.6
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100912_13_16.9_162.1.png",
+      "storm": "NWP2118",
+      "grade": 3,
+      "lat": 16.2,
+      "lon": 130.1
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100918_13_16.9_161.0.png",
+      "storm": "NWP2117",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 108.7
+    },
+    {
+      "sample_id": "train/NWP2119_NAMTHEUN_0_2021100918_13_16.9_161.0.png",
+      "storm": "NWP2118",
+      "grade": 3,
+      "lat": 16.7,
+      "lon": 129.4
+    },
+    {
+      "sample_id": "train/NWP2202_MEGI_0_2022040818_13_10.3_127.4.png",
+      "storm": "NWP2201",
+      "grade": 3,
+      "lat": 6.7,
+      "lon": 144.9
+    },
+    {
+      "sample_id": "train/NWP2202_MEGI_0_2022040900_13_10.8_127.4.png",
+      "storm": "NWP2201",
+      "grade": 3,
+      "lat": 7.1,
+      "lon": 144.6
+    },
+    {
+      "sample_id": "train/NWP2202_MEGI_0_2022040906_13_10.9_126.9.png",
+      "storm": "NWP2201",
+      "grade": 3,
+      "lat": 7.5,
+      "lon": 143.6
+    },
+    {
+      "sample_id": "train/NWP2202_MEGI_0_2022040912_13_11.2_126.3.png",
+      "storm": "NWP2201",
+      "grade": 3,
+      "lat": 8.2,
+      "lon": 142.4
+    },
+    {
+      "sample_id": "train/NWP2204_AERE_0_2022063012_13_19.1_131.0.png",
+      "storm": "NWP2203",
+      "grade": 3,
+      "lat": 17.0,
+      "lon": 115.2
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022072912_13_20.3_128.7.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 30.1,
+      "lon": 129.9
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022072918_13_20.6_127.9.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 30.7,
+      "lon": 128.5
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022073000_13_21.1_127.2.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 31.4,
+      "lon": 126.2
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022073006_13_21.7_127.2.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 32.0,
+      "lon": 124.9
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022073012_13_22.6_127.7.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 32.8,
+      "lon": 124.2
+    },
+    {
+      "sample_id": "train/NWP2206_TRASES_0_2022073018_13_23.7_127.9.png",
+      "storm": "NWP2205",
+      "grade": 3,
+      "lat": 33.4,
+      "lon": 123.3
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022080906_13_24.6_144.5.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 17.3,
+      "lon": 113.5
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022080912_13_24.9_142.8.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 18.3,
+      "lon": 112.8
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022080918_13_25.1_141.6.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 19.0,
+      "lon": 112.1
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022081000_13_26.0_140.3.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 19.8,
+      "lon": 111.2
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022081006_13_26.9_139.5.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 20.5,
+      "lon": 110.0
+    },
+    {
+      "sample_id": "train/NWP2208_MEARI_0_2022081012_13_27.6_138.5.png",
+      "storm": "NWP2207",
+      "grade": 3,
+      "lat": 20.7,
+      "lon": 109.2
+    },
+    {
+      "sample_id": "train/NWP2210_TOKAGE_1_2022082118_13_22.9_151.5.png",
+      "storm": "NWP2209",
+      "grade": 3,
+      "lat": 16.4,
+      "lon": 125.3
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091212_13_22.3_138.7.png",
+      "storm": "NWP2212",
+      "grade": 5,
+      "lat": 24.9,
+      "lon": 124.0
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091212_13_22.3_138.7.png",
+      "storm": "NWP2213",
+      "grade": 4,
+      "lat": 22.6,
+      "lon": 162.7
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091218_13_22.4_138.2.png",
+      "storm": "NWP2212",
+      "grade": 5,
+      "lat": 25.2,
+      "lon": 124.2
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091218_13_22.4_138.2.png",
+      "storm": "NWP2213",
+      "grade": 4,
+      "lat": 23.2,
+      "lon": 163.2
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091300_13_22.0_138.3.png",
+      "storm": "NWP2212",
+      "grade": 5,
+      "lat": 25.7,
+      "lon": 124.2
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091300_13_22.0_138.3.png",
+      "storm": "NWP2213",
+      "grade": 4,
+      "lat": 23.9,
+      "lon": 163.3
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091306_13_22.0_138.9.png",
+      "storm": "NWP2212",
+      "grade": 5,
+      "lat": 26.1,
+      "lon": 123.9
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091306_13_22.0_138.9.png",
+      "storm": "NWP2213",
+      "grade": 4,
+      "lat": 24.8,
+      "lon": 163.2
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091312_13_22.2_139.6.png",
+      "storm": "NWP2212",
+      "grade": 5,
+      "lat": 26.7,
+      "lon": 123.9
+    },
+    {
+      "sample_id": "train/NWP2214_NANMADOL_3_2022091312_13_22.2_139.6.png",
+      "storm": "NWP2213",
+      "grade": 4,
+      "lat": 25.9,
+      "lon": 163.0
+    },
+    {
+      "sample_id": "train/NWP2216_NORU_2_2022092200_13_17.7_134.4.png",
+      "storm": "NWP2215",
+      "grade": 3,
+      "lat": 25.9,
+      "lon": 137.4
+    },
+    {
+      "sample_id": "train/NWP2216_NORU_2_2022092206_13_17.9_134.4.png",
+      "storm": "NWP2215",
+      "grade": 3,
+      "lat": 26.9,
+      "lon": 136.5
+    },
+    {
+      "sample_id": "train/NWP2216_NORU_2_2022092212_13_18.0_134.1.png",
+      "storm": "NWP2215",
+      "grade": 3,
+      "lat": 28.1,
+      "lon": 135.6
+    },
+    {
+      "sample_id": "train/NWP2217_KULAP_0_2022092500_13_19.9_147.3.png",
+      "storm": "NWP2216",
+      "grade": 5,
+      "lat": 15.0,
+      "lon": 123.6
+    },
+    {
+      "sample_id": "train/NWP2217_KULAP_0_2022092506_13_20.6_146.0.png",
+      "storm": "NWP2216",
+      "grade": 5,
+      "lat": 15.0,
+      "lon": 122.5
+    },
+    {
+      "sample_id": "train/NWP2217_KULAP_0_2022092512_13_21.0_145.2.png",
+      "storm": "NWP2216",
+      "grade": 5,
+      "lat": 15.2,
+      "lon": 121.4
+    },
+    {
+      "sample_id": "train/NWP2217_KULAP_0_2022092518_13_22.1_144.8.png",
+      "storm": "NWP2216",
+      "grade": 5,
+      "lat": 15.5,
+      "lon": 119.7
+    },
+    {
+      "sample_id": "train/NWP2220_NESAT_1_2022101412_13_18.9_128.2.png",
+      "storm": "NWP2219",
+      "grade": 3,
+      "lat": 14.8,
+      "lon": 110.2
+    },
+    {
+      "sample_id": "train/NWP2220_NESAT_1_2022101418_13_19.0_126.4.png",
+      "storm": "NWP2219",
+      "grade": 3,
+      "lat": 15.3,
+      "lon": 109.4
+    },
+    {
+      "sample_id": "train/NWP2221_HAITANG_0_2022101700_13_27.0_156.4.png",
+      "storm": "NWP2220",
+      "grade": 5,
+      "lat": 19.7,
+      "lon": 116.9
+    },
+    {
+      "sample_id": "train/NWP2221_HAITANG_0_2022101706_13_26.8_157.7.png",
+      "storm": "NWP2220",
+      "grade": 5,
+      "lat": 19.4,
+      "lon": 116.2
+    },
+    {
+      "sample_id": "train/NWP2221_HAITANG_0_2022101712_13_27.8_158.0.png",
+      "storm": "NWP2220",
+      "grade": 5,
+      "lat": 19.0,
+      "lon": 115.5
+    },
+    {
+      "sample_id": "train/NWP2221_HAITANG_0_2022101718_13_28.2_158.2.png",
+      "storm": "NWP2220",
+      "grade": 5,
+      "lat": 18.6,
+      "lon": 114.6
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102806_13_6.8_140.4.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 12.1,
+      "lon": 126.8
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102812_13_7.7_140.3.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 13.3,
+      "lon": 125.5
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102818_13_8.2_140.0.png",
+      "storm": "NWP2222",
+      "grade": 4,
+      "lat": 13.5,
+      "lon": 123.7
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102900_13_8.3_139.8.png",
+      "storm": "NWP2222",
+      "grade": 4,
+      "lat": 13.5,
+      "lon": 122.3
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102906_13_8.5_139.8.png",
+      "storm": "NWP2222",
+      "grade": 4,
+      "lat": 14.0,
+      "lon": 121.5
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102912_13_8.8_139.3.png",
+      "storm": "NWP2222",
+      "grade": 4,
+      "lat": 14.7,
+      "lon": 121.1
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022102918_13_9.0_138.7.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 15.6,
+      "lon": 120.0
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022103000_13_9.0_138.2.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 15.6,
+      "lon": 118.7
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022103006_13_9.1_136.9.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 15.6,
+      "lon": 117.9
+    },
+    {
+      "sample_id": "train/NWP2223_BANYAN_0_2022103012_13_8.6_136.0.png",
+      "storm": "NWP2222",
+      "grade": 3,
+      "lat": 15.9,
+      "lon": 117.3
+    },
+    {
+      "sample_id": "train/NWP2306_KHANUN_2_2023072618_13_10.5_138.1.png",
+      "storm": "NWP2305",
+      "grade": 5,
+      "lat": 20.0,
+      "lon": 120.0
+    },
+    {
+      "sample_id": "train/NWP2306_KHANUN_2_2023072700_13_10.9_137.7.png",
+      "storm": "NWP2305",
+      "grade": 5,
+      "lat": 20.7,
+      "lon": 119.8
+    },
+    {
+      "sample_id": "train/NWP2306_KHANUN_2_2023072706_13_11.2_137.2.png",
+      "storm": "NWP2305",
+      "grade": 5,
+      "lat": 21.1,
+      "lon": 119.3
+    },
+    {
+      "sample_id": "train/NWP2306_KHANUN_2_2023072712_13_11.6_136.9.png",
+      "storm": "NWP2305",
+      "grade": 5,
+      "lat": 21.8,
+      "lon": 119.1
+    },
+    {
+      "sample_id": "train/NWP2306_KHANUN_2_2023072718_13_12.2_136.6.png",
+      "storm": "NWP2305",
+      "grade": 5,
+      "lat": 22.8,
+      "lon": 118.9
+    },
+    {
+      "sample_id": "train/NWP2307_LAN_2_2023080700_13_22.5_149.0.png",
+      "storm": "NWP2306",
+      "grade": 4,
+      "lat": 27.8,
+      "lon": 131.2
+    },
+    {
+      "sample_id": "train/NWP2307_LAN_2_2023080706_13_22.8_149.4.png",
+      "storm": "NWP2306",
+      "grade": 4,
+      "lat": 27.9,
+      "lon": 131.1
+    },
+    {
+      "sample_id": "train/NWP2307_LAN_2_2023080712_13_23.1_149.8.png",
+      "storm": "NWP2306",
+      "grade": 3,
+      "lat": 28.2,
+      "lon": 131.1
+    },
+    {
+      "sample_id": "train/NWP2307_LAN_2_2023080718_13_23.6_149.9.png",
+      "storm": "NWP2306",
+      "grade": 3,
+      "lat": 28.4,
+      "lon": 131.1
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082706_13_18.3_144.3.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 16.5,
+      "lon": 123.0
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082706_13_18.3_144.3.png",
+      "storm": "NWP2310",
+      "grade": 4,
+      "lat": 33.9,
+      "lon": 145.7
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082712_13_18.4_144.0.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 16.2,
+      "lon": 123.2
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082712_13_18.4_144.0.png",
+      "storm": "NWP2310",
+      "grade": 4,
+      "lat": 35.6,
+      "lon": 144.6
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082718_13_18.3_143.4.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 16.0,
+      "lon": 123.7
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082718_13_18.3_143.4.png",
+      "storm": "NWP2310",
+      "grade": 3,
+      "lat": 37.1,
+      "lon": 144.2
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082800_13_18.6_142.4.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 16.8,
+      "lon": 124.4
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082800_13_18.6_142.4.png",
+      "storm": "NWP2310",
+      "grade": 3,
+      "lat": 38.5,
+      "lon": 144.6
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082806_13_18.7_141.3.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 17.5,
+      "lon": 124.2
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082806_13_18.7_141.3.png",
+      "storm": "NWP2310",
+      "grade": 3,
+      "lat": 39.6,
+      "lon": 145.4
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082812_13_18.7_140.4.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 17.9,
+      "lon": 124.0
+    },
+    {
+      "sample_id": "train/NWP2311_HAIKUI_2_2023082812_13_18.7_140.4.png",
+      "storm": "NWP2310",
+      "grade": 4,
+      "lat": 40.6,
+      "lon": 147.2
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023082918_13_11.3_154.7.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 19.9,
+      "lon": 121.9
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023082918_13_11.3_154.7.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 19.5,
+      "lon": 136.5
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023083000_13_12.2_154.5.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 20.1,
+      "lon": 121.0
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023083000_13_12.2_154.5.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 20.1,
+      "lon": 136.2
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023083006_13_12.8_154.4.png",
+      "storm": "NWP2309",
+      "grade": 5,
+      "lat": 20.4,
+      "lon": 120.3
+    },
+    {
+      "sample_id": "train/NWP2312_KIROGI_0_2023083006_13_12.8_154.4.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 20.5,
+      "lon": 135.6
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090406_13_20.0_129.4.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 23.2,
+      "lon": 119.2
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090406_13_20.0_129.4.png",
+      "storm": "NWP2312",
+      "grade": 2,
+      "lat": 31.8,
+      "lon": 135.7
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090412_13_20.5_130.3.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 23.9,
+      "lon": 118.6
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090412_13_20.5_130.3.png",
+      "storm": "NWP2312",
+      "grade": 2,
+      "lat": 31.6,
+      "lon": 134.5
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090418_13_20.9_130.7.png",
+      "storm": "NWP2311",
+      "grade": 3,
+      "lat": 23.5,
+      "lon": 117.3
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090418_13_20.9_130.7.png",
+      "storm": "NWP2312",
+      "grade": 2,
+      "lat": 31.5,
+      "lon": 133.3
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090500_13_21.3_131.0.png",
+      "storm": "NWP2311",
+      "grade": 2,
+      "lat": 23.4,
+      "lon": 116.8
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090500_13_21.3_131.0.png",
+      "storm": "NWP2312",
+      "grade": 2,
+      "lat": 31.1,
+      "lon": 131.8
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090506_13_21.9_131.5.png",
+      "storm": "NWP2311",
+      "grade": 2,
+      "lat": 23.5,
+      "lon": 116.5
+    },
+    {
+      "sample_id": "train/NWP2313_YUN-YEUNG_0_2023090506_13_21.9_131.5.png",
+      "storm": "NWP2312",
+      "grade": 2,
+      "lat": 31.0,
+      "lon": 132.0
+    },
+    {
+      "sample_id": "train/NWP2315_BOLAVEN_4_2023100606_13_9.4_155.3.png",
+      "storm": "NWP2314",
+      "grade": 5,
+      "lat": 21.7,
+      "lon": 116.9
+    },
+    {
+      "sample_id": "train/NWP2315_BOLAVEN_4_2023100612_13_9.7_155.0.png",
+      "storm": "NWP2314",
+      "grade": 5,
+      "lat": 21.5,
+      "lon": 116.3
+    },
+    {
+      "sample_id": "train/NWP2315_BOLAVEN_4_2023100618_13_9.8_154.8.png",
+      "storm": "NWP2314",
+      "grade": 5,
+      "lat": 21.2,
+      "lon": 115.7
+    },
+    {
+      "sample_id": "train/NWP2315_BOLAVEN_4_2023100700_13_9.9_154.5.png",
+      "storm": "NWP2314",
+      "grade": 5,
+      "lat": 21.2,
+      "lon": 115.4
+    },
+    {
+      "sample_id": "train/NWP2315_BOLAVEN_4_2023100706_13_9.9_154.1.png",
+      "storm": "NWP2314",
+      "grade": 5,
+      "lat": 21.2,
+      "lon": 115.2
+    }
+  ],
+  "note": "Training-only audit. Additional centers are not added to val/test annotations or used at inference."
+}

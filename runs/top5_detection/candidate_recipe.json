@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "max_proposals": 5,
+  "iou_threshold": 0.5,
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "sources": [
+    {
+      "kind": "dense",
+      "weights": "runs/dense_center_translate/best.pt",
+      "sha256": "234b44b3e649c640479c9f2dbacac5273699e7f350901b0a6a6d602d9cb004c9"
+    },
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 0,
+      "conf": 1e-05,
+      "iou": 0.5,
+      "max_det": 100,
+      "sha256": "ac8a12eb4800f0e9a6ea5f15387e0483b887f6099f6a5582284f6eab208b9827"
+    },
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 3,
+      "conf": 1e-05,
+      "iou": 0.5,
+      "max_det": 100,
+      "sha256": "c1da46172d09ead5d9c33b838da4f0c79b8d3b48a444f9fe49d73703ccb63a94"
+    }
+  ],
+  "weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "fixed_size": null,
+  "rank_score": true,
+  "validation_selection": {
+    "recall": 0.8653846153846154,
+    "hits": 90,
+    "targets": 104,
+    "images": 98,
+    "image_all_targets_covered": 0.8571428571428571,
+    "image_any_target_covered": 0.8775510204081632,
+    "mean_proposals": 5.0,
+    "proposal_precision": 0.1836734693877551,
+    "k": 5,
+    "iou": 0.5
+  },
+  "selection": "Validation only: 320 detector fusion recipes, three dense training runs, 84 fusion recipes per dense run. Ties favor fewer sources and equal weights."
+}

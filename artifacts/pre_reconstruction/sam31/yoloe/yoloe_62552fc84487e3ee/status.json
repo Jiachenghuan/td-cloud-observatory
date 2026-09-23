@@ -1,0 +1,96 @@
+{
+  "job_signature": "41cc57a08ffff9ded831d0429d17d93972f4d432b09cebc0c2c04965b4e35760",
+  "plan_signature": "82641397e9805b51e885e5e1ee66e79aa49d2918a75bdd213acb5f00215d01ed",
+  "actual_segmentation_verified": true,
+  "source": "yoloe",
+  "split": "val",
+  "sample_id": "val/NWP2401_EWINIAR_1_2024052500_13_12.3_123.8.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "object_id": 1,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "proposal": 1,
+      "object_id": 2,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1197,
+        1259,
+        1056,
+        871,
+        810,
+        896,
+        1150
+      ]
+    },
+    {
+      "proposal": 2,
+      "object_id": 3,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1676,
+        1558,
+        1526,
+        1409,
+        1276,
+        1179,
+        1513
+      ]
+    },
+    {
+      "proposal": 3,
+      "object_id": 4,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1450,
+        1433,
+        1430,
+        1617,
+        1646,
+        1235,
+        1299
+      ]
+    },
+    {
+      "proposal": 4,
+      "object_id": 5,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        169,
+        294,
+        262,
+        182,
+        278,
+        305,
+        482
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init"
+  ],
+  "mode": "framewise",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.1721139999572188,
+  "peak_reserved_gib": 6.05078125
+}

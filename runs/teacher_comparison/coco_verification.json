@@ -1,0 +1,327 @@
+{
+  "pycocotools_version": "2.0.11",
+  "all_passed": true,
+  "checks": [
+    {
+      "method": "current_yoloe",
+      "split": "val",
+      "iou": 0.5,
+      "ap101": 0.3387227707665483,
+      "curve_points_verified": 486,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "val",
+      "iou": 0.4,
+      "ap101": 0.4167889758344159,
+      "curve_points_verified": 486,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "val",
+      "iou": 0.3,
+      "ap101": 0.42417825863472514,
+      "curve_points_verified": 486,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "val",
+      "iou": 0.2,
+      "ap101": 0.42417825863472514,
+      "curve_points_verified": 486,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "test",
+      "iou": 0.5,
+      "ap101": 0.401000117756379,
+      "curve_points_verified": 604,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "test",
+      "iou": 0.4,
+      "ap101": 0.5108540702824389,
+      "curve_points_verified": 604,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "test",
+      "iou": 0.3,
+      "ap101": 0.5620816937305418,
+      "curve_points_verified": 604,
+      "passed": true
+    },
+    {
+      "method": "current_yoloe",
+      "split": "test",
+      "iou": 0.2,
+      "ap101": 0.5830254245987565,
+      "curve_points_verified": 604,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "val",
+      "iou": 0.5,
+      "ap101": 0.5049315195659347,
+      "curve_points_verified": 108,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "val",
+      "iou": 0.4,
+      "ap101": 0.5376226048056331,
+      "curve_points_verified": 108,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "val",
+      "iou": 0.3,
+      "ap101": 0.538319473473818,
+      "curve_points_verified": 108,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "val",
+      "iou": 0.2,
+      "ap101": 0.5485223177026024,
+      "curve_points_verified": 108,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "test",
+      "iou": 0.5,
+      "ap101": 0.5137255745755862,
+      "curve_points_verified": 128,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "test",
+      "iou": 0.4,
+      "ap101": 0.6239366094923449,
+      "curve_points_verified": 128,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "test",
+      "iou": 0.3,
+      "ap101": 0.6599959457250054,
+      "curve_points_verified": 128,
+      "passed": true
+    },
+    {
+      "method": "fusion_v1",
+      "split": "test",
+      "iou": 0.2,
+      "ap101": 0.6898419215366182,
+      "curve_points_verified": 128,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "val",
+      "iou": 0.5,
+      "ap101": 0.46613175666498713,
+      "curve_points_verified": 491,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "val",
+      "iou": 0.4,
+      "ap101": 0.5155573977750001,
+      "curve_points_verified": 491,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "val",
+      "iou": 0.3,
+      "ap101": 0.5228018147574842,
+      "curve_points_verified": 491,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "val",
+      "iou": 0.2,
+      "ap101": 0.5330233607386435,
+      "curve_points_verified": 491,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "test",
+      "iou": 0.5,
+      "ap101": 0.3744898040695683,
+      "curve_points_verified": 606,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "test",
+      "iou": 0.4,
+      "ap101": 0.45878664572334177,
+      "curve_points_verified": 606,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "test",
+      "iou": 0.3,
+      "ap101": 0.5174043797806283,
+      "curve_points_verified": 606,
+      "passed": true
+    },
+    {
+      "method": "aux_yoloe",
+      "split": "test",
+      "iou": 0.2,
+      "ap101": 0.5372241405270624,
+      "curve_points_verified": 606,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "val",
+      "iou": 0.5,
+      "ap101": 0.5122750472144965,
+      "curve_points_verified": 109,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "val",
+      "iou": 0.4,
+      "ap101": 0.5536809558795751,
+      "curve_points_verified": 109,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "val",
+      "iou": 0.3,
+      "ap101": 0.5537431196301968,
+      "curve_points_verified": 109,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "val",
+      "iou": 0.2,
+      "ap101": 0.5658191912976603,
+      "curve_points_verified": 109,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "test",
+      "iou": 0.5,
+      "ap101": 0.4743287738194171,
+      "curve_points_verified": 132,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "test",
+      "iou": 0.4,
+      "ap101": 0.5876026649271862,
+      "curve_points_verified": 132,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "test",
+      "iou": 0.3,
+      "ap101": 0.6153603848727581,
+      "curve_points_verified": 132,
+      "passed": true
+    },
+    {
+      "method": "fusion_v3",
+      "split": "test",
+      "iou": 0.2,
+      "ap101": 0.6499674566165029,
+      "curve_points_verified": 132,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "val",
+      "iou": 0.5,
+      "ap101": 0.4286688549787756,
+      "curve_points_verified": 291,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "val",
+      "iou": 0.4,
+      "ap101": 0.4593301253405667,
+      "curve_points_verified": 291,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "val",
+      "iou": 0.3,
+      "ap101": 0.48479002556392503,
+      "curve_points_verified": 291,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "val",
+      "iou": 0.2,
+      "ap101": 0.4895638949680254,
+      "curve_points_verified": 291,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "test",
+      "iou": 0.5,
+      "ap101": 0.39874480231395854,
+      "curve_points_verified": 366,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "test",
+      "iou": 0.4,
+      "ap101": 0.4812199079062049,
+      "curve_points_verified": 366,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "test",
+      "iou": 0.3,
+      "ap101": 0.5499574277713705,
+      "curve_points_verified": 366,
+      "passed": true
+    },
+    {
+      "method": "yolo26n",
+      "split": "test",
+      "iou": 0.2,
+      "ap101": 0.5947268187870721,
+      "curve_points_verified": 366,
+      "passed": true
+    }
+  ],
+  "comparison_sha256": "9ae63296be28ef767b18602acb1736fd6b931ee1986cbfc47300a92968b325c2"
+}

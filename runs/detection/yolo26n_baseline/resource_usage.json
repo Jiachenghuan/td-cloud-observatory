@@ -1,0 +1,15 @@
+{
+  "seconds": 571.126745223999,
+  "peak_allocated_gib": 1.1945056915283203,
+  "peak_reserved_gib": 1.58203125,
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "metrics": {
+    "metrics/precision(B)": 0.5098036082786942,
+    "metrics/recall(B)": 0.47115384615384615,
+    "metrics/mAP50(B)": 0.4253380038520118,
+    "metrics/mAP50-95(B)": 0.1683662399293786,
+    "fitness": 0.1683662399293786
+  }
+}

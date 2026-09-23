@@ -1,0 +1,66 @@
+{
+  "locked_at_utc": "2026-09-22T17:34:17.617113+00:00",
+  "detector": "yoloe",
+  "forecast": "paired_B",
+  "head": "runs\\pre_reconstruction\\forecast_regions\\selected_B.json",
+  "head_sha256": "0aaf65fab908a66082edd0d5d55807119869df8b2d697d841473c12a15e8be78",
+  "forecast_threshold": 0.4814749994842322,
+  "balanced_detection_threshold": 0.13542234897613525,
+  "coverage_detection_threshold": 0.0,
+  "max_proposals": 5,
+  "threshold_selection": "Validation class-aware F1; ties precision then lower threshold.",
+  "validation_working_point": {
+    "images": 98,
+    "targets": 104,
+    "predicted_boxes": 109,
+    "detection_tp": 48,
+    "detection_fp": 61,
+    "detection_fn": 56,
+    "detection_recall": 0.46153846153846156,
+    "fpi": 0.6224489795918368,
+    "correct_localization_and_class": 40,
+    "wrong_forecast": 8,
+    "class_aware_precision": 0.3669724770642202,
+    "class_aware_recall": 0.38461538461538464,
+    "class_aware_f1": 0.3755868544600939,
+    "conditional_forecast": {
+      "n": 48,
+      "positives": 37,
+      "average_precision": 0.9192455971479564,
+      "roc_auc": 0.773955773955774,
+      "f1": 0.9024390243902439,
+      "balanced_accuracy": 0.6363636363636364,
+      "precision": 0.8222222222222222,
+      "recall": 1.0,
+      "brier": 0.15336471888325004,
+      "confusion_matrix": [
+        [
+          3,
+          8
+        ],
+        [
+          0,
+          37
+        ]
+      ],
+      "threshold": 0.4814749994842322
+    },
+    "detection_threshold": 0.13542234897613525,
+    "forecast_threshold": 0.4814749994842322
+  },
+  "feature_cache_sha256": "8bceeda45385d85116e4e8e6451e6fb7fdc10a092b41cc1f444f57ab62271359",
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "proposal_recipe": "runs/yoloe_top5/locked_recipe.json",
+  "proposal_recipe_sha256": "d83bf35a1c1055f8fd90576b3e03d2d222a5682e8e28b08cb0e4e338446a0969",
+  "segmentation": {
+    "model": "SAM 3.1",
+    "checkpoint": "weights/sam3.1/sam3.1_multiplex.pt",
+    "status": "verified_official_weights",
+    "required_for_baseline_B": true,
+    "mode": "tracking",
+    "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "required_for_this_head": true
+  },
+  "default_mode": "coverage",
+  "note": "Paired ordinary baseline. SAM masks are predictions, not reconstructed truth."
+}

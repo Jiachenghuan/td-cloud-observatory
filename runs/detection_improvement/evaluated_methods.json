@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Original YOLOE / Top5",
+    "run": "runs/yoloe_top5",
+    "val": {
+      "recall": 0.7403846153846154,
+      "hits": 77,
+      "targets": 104,
+      "images": 98,
+      "image_all_targets_covered": 0.7244897959183674,
+      "image_any_target_covered": 0.7653061224489796,
+      "mean_proposals": 4.948979591836735,
+      "proposal_precision": 0.15876288659793814,
+      "k": 5,
+      "iou": 0.5
+    },
+    "test": {
+      "recall": 0.8548387096774194,
+      "hits": 106,
+      "targets": 124,
+      "images": 121,
+      "image_all_targets_covered": 0.8512396694214877,
+      "image_any_target_covered": 0.8512396694214877,
+      "mean_proposals": 4.983471074380165,
+      "proposal_precision": 0.175787728026534,
+      "k": 5,
+      "iou": 0.5
+    }
+  },
+  {
+    "name": "Frozen DINO + detector fusion",
+    "run": "runs/top5_detection",
+    "val": {
+      "recall": 0.875,
+      "hits": 91,
+      "targets": 104,
+      "images": 98,
+      "image_all_targets_covered": 0.8673469387755102,
+      "image_any_target_covered": 0.8877551020408163,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.18571428571428572,
+      "k": 5,
+      "iou": 0.5
+    },
+    "test": {
+      "recall": 0.8225806451612904,
+      "hits": 102,
+      "targets": 124,
+      "images": 121,
+      "image_all_targets_covered": 0.8181818181818182,
+      "image_any_target_covered": 0.8264462809917356,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.16859504132231404,
+      "k": 5,
+      "iou": 0.5
+    }
+  },
+  {
+    "name": "Additional tracks / YOLOE",
+    "run": "runs/top5_detection_v2",
+    "val": {
+      "recall": 0.8653846153846154,
+      "hits": 90,
+      "targets": 104,
+      "images": 98,
+      "image_all_targets_covered": 0.8571428571428571,
+      "image_any_target_covered": 0.8775510204081632,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.1836734693877551,
+      "k": 5,
+      "iou": 0.5
+    },
+    "test": {
+      "recall": 0.782258064516129,
+      "hits": 97,
+      "targets": 124,
+      "images": 121,
+      "image_all_targets_covered": 0.7768595041322314,
+      "image_any_target_covered": 0.7851239669421488,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.16033057851239668,
+      "k": 5,
+      "iou": 0.5
+    }
+  },
+  {
+    "name": "Auxiliary DINO fusion",
+    "run": "runs/top5_detection_v3",
+    "val": {
+      "recall": 0.8942307692307693,
+      "hits": 93,
+      "targets": 104,
+      "images": 98,
+      "image_all_targets_covered": 0.8877551020408163,
+      "image_any_target_covered": 0.9081632653061225,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.18979591836734694,
+      "k": 5,
+      "iou": 0.5
+    },
+    "test": {
+      "recall": 0.8225806451612904,
+      "hits": 102,
+      "targets": 124,
+      "images": 121,
+      "image_all_targets_covered": 0.8181818181818182,
+      "image_any_target_covered": 0.8264462809917356,
+      "mean_proposals": 5.0,
+      "proposal_precision": 0.16859504132231404,
+      "k": 5,
+      "iou": 0.5
+    }
+  }
+]

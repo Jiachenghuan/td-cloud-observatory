@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-09-22T17:44:53.900594+00:00",
+  "requirements": [
+    {
+      "requirement": "Top-5 detection and teacher numeric comparison",
+      "status": "passed",
+      "evidence": [
+        "evaluation/yoloe_finetuned_results.json",
+        "independent_baseline_verification.json",
+        "../teacher_comparison/coco_verification.json"
+      ]
+    },
+    {
+      "requirement": "Official SAM 3.1 real masks and provenance",
+      "status": "passed",
+      "evidence": [
+        "verification.json",
+        "../../weights/sam3.1/provenance.json"
+      ]
+    },
+    {
+      "requirement": "Forecast A/B, validation-only selection and actual inference",
+      "status": "passed",
+      "evidence": [
+        "forecast_regions/summary.json",
+        "forecast_regions/selected_A.json",
+        "forecast_regions/selected_B.json",
+        "inference/verified_A.json",
+        "inference/verified_B.json"
+      ]
+    },
+    {
+      "requirement": "Event/time isolation and unchanged original data/labels",
+      "status": "passed",
+      "evidence": [
+        "verification.json"
+      ]
+    },
+    {
+      "requirement": "Localization, time and mask prompt diagnostics",
+      "status": "passed",
+      "evidence": [
+        "diagnostics/results.json",
+        "diagnostics/mask_diagnostics.json",
+        "diagnostics/sam31_prompt_sensitivity/results.json"
+      ]
+    },
+    {
+      "requirement": "Runtime, hardware and failure cases",
+      "status": "passed",
+      "evidence": [
+        "verification.json",
+        "resources/training_observations.json",
+        "resources/sam31_gpu.json",
+        "inference/edge_cases/verification.json",
+        "diagnostics/sam31_audit.jpg"
+      ]
+    },
+    {
+      "requirement": "Reproducible code and next-stage interface without reconstructed truth",
+      "status": "passed",
+      "evidence": [
+        "PLAN.md",
+        "ARTIFACTS.md",
+        "../../SAM31_SETUP.md",
+        "README.md"
+      ]
+    },
+    {
+      "requirement": "Interactive actual-data result and browser review",
+      "status": "passed",
+      "evidence": [
+        "dashboard/build_manifest.json",
+        "browser_review.json"
+      ]
+    }
+  ],
+  "remaining_required_work": [],
+  "truth_reconstruction": false,
+  "limitations": [
+    "SAM outputs have no audited pixel ground truth",
+    "Existing test set is not a fresh blind test",
+    "No empty-scene false-alarm estimate",
+    "No stable B improvement; selected B uses current-frame representation",
+    "SAM frozen inference verified, not full SAM training"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2416_CIMARON_0_2024092306_13_29.1_129.3.png",
+  "variant": "up_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 13.132710478059789,
+  "mean_prediction_iou": 0.37522029937313683,
+  "nonempty_frames": 35,
+  "seconds": 3.035609900020063,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

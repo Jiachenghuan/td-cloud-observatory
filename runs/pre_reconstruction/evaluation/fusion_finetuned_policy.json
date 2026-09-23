@@ -1,0 +1,53 @@
+{
+  "locked_at_utc": "2026-09-22T15:59:29.788628+00:00",
+  "detector": "fusion",
+  "forecast": "finetuned",
+  "head": "runs/finetune_dinov3/transformer_seed42/best.pt",
+  "head_sha256": "b7b90501247603106da3a8b09023cb744435eb28cc6cdb10e7fe5322a036d4f2",
+  "forecast_threshold": 0.4271097779273987,
+  "balanced_detection_threshold": 1.6666666666666667,
+  "coverage_detection_threshold": 0.0,
+  "max_proposals": 5,
+  "threshold_selection": "Validation class-aware F1; ties precision then lower threshold.",
+  "validation_working_point": {
+    "images": 98,
+    "targets": 104,
+    "predicted_boxes": 98,
+    "detection_tp": 56,
+    "detection_fp": 42,
+    "detection_fn": 48,
+    "detection_recall": 0.5384615384615384,
+    "fpi": 0.42857142857142855,
+    "correct_localization_and_class": 43,
+    "wrong_forecast": 13,
+    "class_aware_precision": 0.4387755102040816,
+    "class_aware_recall": 0.41346153846153844,
+    "class_aware_f1": 0.42574257425742573,
+    "conditional_forecast": {
+      "n": 56,
+      "positives": 40,
+      "average_precision": 0.8506062851155878,
+      "roc_auc": 0.7625000000000001,
+      "f1": 0.8539325842696629,
+      "balanced_accuracy": 0.63125,
+      "precision": 0.7755102040816326,
+      "recall": 0.95,
+      "brier": 0.15674876039763502,
+      "confusion_matrix": [
+        [
+          5,
+          11
+        ],
+        [
+          2,
+          38
+        ]
+      ],
+      "threshold": 0.4271097779273987
+    },
+    "detection_threshold": 1.6666666666666667,
+    "forecast_threshold": 0.4271097779273987
+  },
+  "feature_cache_sha256": "5791cddb9292320d49552817432d93116e03ff69ba9bb2beced6e3dbdc8a45b6",
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c"
+}

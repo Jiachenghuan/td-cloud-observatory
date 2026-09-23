@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2421_KONG-REY_3_2024102400_13_12.7_150.1.png",
+  "variant": "scale_075",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 20.004623435646103,
+  "mean_prediction_iou": 0.5715606695898886,
+  "nonempty_frames": 35,
+  "seconds": 3.010521400021389,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

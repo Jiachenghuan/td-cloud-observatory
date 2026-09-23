@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2403_GAEMI_2_2024071900_13_11.4_133.1.png",
+  "variant": "down_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 23.47119049363596,
+  "mean_prediction_iou": 0.6706054426753131,
+  "nonempty_frames": 35,
+  "seconds": 3.0354845999972895,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

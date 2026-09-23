@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2423_TORAJI_1_2024110818_13_14.5_134.7.png",
+  "variant": "scale_075",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 32,
+  "agreement_sum": 10.089962151047102,
+  "mean_prediction_iou": 0.31531131722022193,
+  "nonempty_frames": 28,
+  "seconds": 2.9993096000980586,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

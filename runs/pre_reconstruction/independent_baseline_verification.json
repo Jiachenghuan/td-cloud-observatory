@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "configurations": 24,
+  "checks": [
+    {
+      "method": "yoloe_frozen",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_frozen",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_frozen",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_frozen",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_frozen",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_frozen",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_frozen",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_frozen",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_finetuned",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_finetuned",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_finetuned",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_finetuned",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_finetuned",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_finetuned",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_finetuned",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_finetuned",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_regularized",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_regularized",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_regularized",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "yoloe_regularized",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_regularized",
+      "split": "val",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_regularized",
+      "split": "val",
+      "mode": "balanced",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_regularized",
+      "split": "test",
+      "mode": "coverage",
+      "status": "passed"
+    },
+    {
+      "method": "fusion_regularized",
+      "split": "test",
+      "mode": "balanced",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "signature": {
+    "base": {
+      "kind": "oracle",
+      "model": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\finetune_dinov3\\transformer_seed42\\backbone",
+      "crop_size": 128,
+      "size": 224,
+      "train_views": 3,
+      "seed": 42,
+      "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+      "version": 1,
+      "normalization": "ImageNet mean/std, grayscale repeat",
+      "representation": "CLS concat mean patch tokens",
+      "history": "fixed geographical window; no motion compensation",
+      "model_files_sha256": {
+        "config.json": "f25db3ad1f91b48301283e9066eab36435b3eda9f605961816fdeb7f4b7a1c01",
+        "model.safetensors": "fb3537f800e8c607cd10c39fd0f65f9d032555256be25c60b70215d8a77b26f1"
+      }
+    },
+    "source": "yoloe",
+    "source_files": {
+      "runs/yoloe_top5/val_evaluation.json": "fd5e66b0fb2a7fdbf8d5d84b8d84fbd188b652753afe354983fc7217e2c5e116",
+      "runs/yoloe_top5/test_evaluation.json": "f5bf2e27c54abadf8c6d5759f8cc435b95d0b75eb5c6d19428e24a751eeeb41e"
+    },
+    "max_proposals": 5
+  },
+  "shape": [
+    1088,
+    7,
+    1536
+  ],
+  "model_commit": "local-sha256:40124f0f17c0a5ede530f666d41df021641dbff5aedf1668561120b523ff6b11",
+  "records": 1088,
+  "matched": 183,
+  "seconds": 15.008132696151733,
+  "peak_reserved_gib": 0.412109375,
+  "cache_sha256": "8bceeda45385d85116e4e8e6451e6fb7fdc10a092b41cc1f444f57ab62271359"
+}

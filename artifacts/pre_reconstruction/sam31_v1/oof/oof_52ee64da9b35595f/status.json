@@ -1,0 +1,70 @@
+{
+  "job_signature": "420cdbef549e904b3ad1bb17889f04bcab1423f889ca8162e836929ae5c35eb5",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oof",
+  "split": "train",
+  "sample_id": "train/NWP2215_TALAS_0_2022092106_13_23.9_141.2_NWP2216_NORU_2_2022092106_13_17.4_133.0.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        1411,
+        1361,
+        1251,
+        1230,
+        1454,
+        1730,
+        1812
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1135,
+        1136,
+        819,
+        886,
+        605,
+        417,
+        334
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.301955899922177,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      274.8601989746094,
+      266.1151123046875,
+      320.3885803222656,
+      311.449462890625
+    ],
+    [
+      203.41050720214844,
+      322.2108154296875,
+      246.1940155029297,
+      365.3814697265625
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

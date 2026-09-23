@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "max_proposals": 5,
+  "iou_threshold": 0.5,
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "sources": [
+    {
+      "kind": "dense",
+      "weights": "runs/dense_center_auxiliary/best.pt",
+      "sha256": "62c8415624cc9c1844c08a9d1f28c3102626c8f9e2d9192f0257d436d6122ee3"
+    },
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 0,
+      "conf": 1e-05,
+      "iou": 0.5,
+      "max_det": 100,
+      "sha256": "ac8a12eb4800f0e9a6ea5f15387e0483b887f6099f6a5582284f6eab208b9827"
+    },
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 3,
+      "conf": 1e-05,
+      "iou": 0.5,
+      "max_det": 100,
+      "sha256": "c1da46172d09ead5d9c33b838da4f0c79b8d3b48a444f9fe49d73703ccb63a94"
+    }
+  ],
+  "weights": [
+    0.5,
+    1.0,
+    1.0
+  ],
+  "fixed_size": null,
+  "rank_score": true,
+  "locked_at_utc": "2026-09-22T15:07:49.886068+00:00",
+  "validation_selection": {
+    "recall": 0.8942307692307693,
+    "hits": 93,
+    "targets": 104,
+    "images": 98,
+    "image_all_targets_covered": 0.8877551020408163,
+    "image_any_target_covered": 0.9081632653061225,
+    "mean_proposals": 5.0,
+    "proposal_precision": 0.18979591836734694,
+    "k": 5,
+    "iou": 0.5
+  },
+  "selection": "Highest validation Recall@5 among completed experiments; auxiliary two-class frozen DINO center head and 84 validation-only fusion comparisons.",
+  "previous_test_evaluations": "2025 holdout evaluated for original baselines, v1 frozen fusion 82.26%, v2 multitrack single detector 78.23%. Any v3 test score is repeated holdout evaluation, not a new blind test.",
+  "test_policy": "All settings frozen before evaluating v3. No test per-image failures, labels or coordinates used to tune this model.",
+  "code_hashes": {
+    "baseline/proposal_detector.py": "adc8f341285d92b33ab8553c67341f2cca3654798496b670eed157d5b25a24dc",
+    "baseline/proposals.py": "95198a6f23adeb520e1a8785baccf3f2c1510719e8dd4e03f692c903b070a276",
+    "baseline/dense_center.py": "2fca64bb61eb680508bad2a94b174b987b8c2a5c3ca68b732178671bb1947133",
+    "baseline/detect_centers.py": "a5fb3b9de51981a4ec12db58d2978ff7a66a8a951b4a3399351ee0655fbcb92e",
+    "baseline/evaluate_proposals.py": "afa09475194be8f34189d703a21020590886d992e1019e21211c9dedf737e06f"
+  }
+}

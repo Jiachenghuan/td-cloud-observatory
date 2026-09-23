@@ -1,0 +1,51 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "validation_images": 18,
+  "events": 18,
+  "truth_reconstruction": false,
+  "note": "IoU between two model predictions under changed prompts, not segmentation accuracy. Both-empty pairs excluded. No model or prompt selected from these diagnostics.",
+  "variants": {
+    "left_20pct": {
+      "mean_prediction_iou": 0.4626026805648123,
+      "nonempty_frame_fraction": 0.9349206349206349,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 601,
+      "peak_reserved_gib": 6.4921875
+    },
+    "right_20pct": {
+      "mean_prediction_iou": 0.496547548316259,
+      "nonempty_frame_fraction": 0.9507936507936507,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 607,
+      "peak_reserved_gib": 6.4921875
+    },
+    "up_20pct": {
+      "mean_prediction_iou": 0.4537623833385305,
+      "nonempty_frame_fraction": 0.9428571428571428,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 608,
+      "peak_reserved_gib": 6.4921875
+    },
+    "down_20pct": {
+      "mean_prediction_iou": 0.4578544693133583,
+      "nonempty_frame_fraction": 0.9253968253968254,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 598,
+      "peak_reserved_gib": 6.4921875
+    },
+    "scale_075": {
+      "mean_prediction_iou": 0.4556314139961221,
+      "nonempty_frame_fraction": 0.8984126984126984,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 593,
+      "peak_reserved_gib": 6.4921875
+    },
+    "scale_125": {
+      "mean_prediction_iou": 0.47360425604081857,
+      "nonempty_frame_fraction": 0.9507936507936507,
+      "total_pairs": 630,
+      "nonempty_union_pairs": 612,
+      "peak_reserved_gib": 6.4921875
+    }
+  }
+}

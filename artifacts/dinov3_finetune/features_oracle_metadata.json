@@ -1,0 +1,28 @@
+{
+  "signature": {
+    "kind": "oracle",
+    "model": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\finetune_dinov3\\transformer_seed42\\backbone",
+    "crop_size": 128,
+    "size": 224,
+    "train_views": 3,
+    "seed": 42,
+    "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+    "version": 1,
+    "normalization": "ImageNet mean/std, grayscale repeat",
+    "representation": "CLS concat mean patch tokens",
+    "history": "fixed geographical window; no motion compensation",
+    "model_files_sha256": {
+      "config.json": "f25db3ad1f91b48301283e9066eab36435b3eda9f605961816fdeb7f4b7a1c01",
+      "model.safetensors": "fb3537f800e8c607cd10c39fd0f65f9d032555256be25c60b70215d8a77b26f1"
+    }
+  },
+  "views": 2961,
+  "shape": [
+    2961,
+    7,
+    1536
+  ],
+  "model_commit": "local-sha256:40124f0f17c0a5ede530f666d41df021641dbff5aedf1668561120b523ff6b11",
+  "seconds": 39.37307620048523,
+  "peak_reserved_gib": 0.412109375
+}

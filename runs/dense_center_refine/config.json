@@ -1,0 +1,17 @@
+{
+  "args": {
+    "extract": null,
+    "epochs": 25,
+    "batch": 2,
+    "accumulation": 4,
+    "seed": 42,
+    "output": "runs/dense_center_refine"
+  },
+  "backbone_lr": 5e-06,
+  "head_lr": 5e-05,
+  "trainable_backbone": 14178816,
+  "trainable_head": 437313,
+  "initial_head": "runs/dense_center/best.pt",
+  "test_used_for_selection": false,
+  "protocol": "Select checkpoint by validation Recall@5, IoU>=0.5. Test already evaluated for earlier recipe, not pristine."
+}

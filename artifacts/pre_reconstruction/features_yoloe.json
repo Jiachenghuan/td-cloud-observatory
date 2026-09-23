@@ -1,0 +1,38 @@
+{
+  "signature": {
+    "base": {
+      "kind": "oracle",
+      "model": "C:\\Users\\Chenghuan Jia\\Desktop\\dinov3-vitb16-pretrain-lvd1689m",
+      "crop_size": 128,
+      "size": 224,
+      "train_views": 3,
+      "seed": 42,
+      "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+      "version": 1,
+      "normalization": "ImageNet mean/std, grayscale repeat",
+      "representation": "CLS concat mean patch tokens",
+      "history": "fixed geographical window; no motion compensation",
+      "model_files_sha256": {
+        "config.json": "3c9cc418f4622fd6d5587fd142b6f3cba0ba6a69f67ced907d8b7f26118451ec",
+        "model.safetensors": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b"
+      }
+    },
+    "source": "yoloe",
+    "source_files": {
+      "runs/yoloe_top5/val_evaluation.json": "fd5e66b0fb2a7fdbf8d5d84b8d84fbd188b652753afe354983fc7217e2c5e116",
+      "runs/yoloe_top5/test_evaluation.json": "f5bf2e27c54abadf8c6d5759f8cc435b95d0b75eb5c6d19428e24a751eeeb41e"
+    },
+    "max_proposals": 5
+  },
+  "shape": [
+    1088,
+    7,
+    1536
+  ],
+  "model_commit": "local-sha256:c37f5d3bb21ef2e0533599874ffac961d6f3cde6e040a599020c643032c26fcf",
+  "records": 1088,
+  "matched": 183,
+  "seconds": 16.09541130065918,
+  "peak_reserved_gib": 0.412109375,
+  "cache_sha256": "de9e9d12703e1c4776be89c8e0ce3be9202b39f19ba8d3e9b474a779dbc6da64"
+}

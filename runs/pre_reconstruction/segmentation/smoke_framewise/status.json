@@ -1,0 +1,92 @@
+{
+  "status": "completed_inference",
+  "actual_segmentation_verified": true,
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "object_id": 1,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "proposal": 1,
+      "object_id": 2,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1344,
+        1484,
+        1531,
+        1347,
+        1450,
+        1583,
+        1593
+      ]
+    },
+    {
+      "proposal": 2,
+      "object_id": 3,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1197,
+        1019,
+        773,
+        1352,
+        1005,
+        1595,
+        1570
+      ]
+    },
+    {
+      "proposal": 3,
+      "object_id": 4,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        715,
+        487,
+        971,
+        1251,
+        1010,
+        810,
+        819
+      ]
+    },
+    {
+      "proposal": 4,
+      "object_id": 5,
+      "status": "predicted_candidate_mask",
+      "areas": [
+        1195,
+        1217,
+        1139,
+        1108,
+        974,
+        968,
+        885
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init"
+  ],
+  "mode": "framewise",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.6865026999730617,
+  "peak_reserved_gib": 6.05078125
+}

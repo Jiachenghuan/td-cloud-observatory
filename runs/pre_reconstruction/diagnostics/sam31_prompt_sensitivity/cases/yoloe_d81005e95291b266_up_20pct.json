@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2401_EWINIAR_1_2024052318_13_8.3_129.6.png",
+  "variant": "up_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 20.256061164166134,
+  "mean_prediction_iou": 0.578744604690461,
+  "nonempty_frames": 35,
+  "seconds": 3.005371299921535,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

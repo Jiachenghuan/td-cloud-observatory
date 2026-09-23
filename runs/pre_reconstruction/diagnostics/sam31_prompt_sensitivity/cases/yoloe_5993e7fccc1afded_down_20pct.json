@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2415_SOULIK_0_2024091512_13_16.9_126.0.png",
+  "variant": "down_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 27,
+  "agreement_sum": 9.215892948798832,
+  "mean_prediction_iou": 0.3413293684740308,
+  "nonempty_frames": 23,
+  "seconds": 3.085166999953799,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

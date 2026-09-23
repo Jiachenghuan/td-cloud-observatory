@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2419_BARIJAT_0_2024100418_13_11.6_148.2.png",
+  "variant": "scale_125",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 22.703595036063152,
+  "mean_prediction_iou": 0.6486741438875187,
+  "nonempty_frames": 34,
+  "seconds": 3.031796400086023,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

@@ -1,0 +1,70 @@
+{
+  "job_signature": "c78aab9eed9eb902a04c3f7e524b8244c5d23465e1ffc4365b4866f18334a58a",
+  "plan_signature": "d6d612bec00d30561c4d33d26f8f5b6da2e21d3c9663dff6ef29ce9e3b3ef6e8",
+  "actual_segmentation_verified": true,
+  "source": "oracle",
+  "split": "train",
+  "sample_id": "train/NWP1804_EWINIAR_0_2018060406_13_15.8_110.6_NWP1805_MALIKSI_0_2018060406_13_9.8_132.0.png",
+  "model": "SAM 3.1 multiplex",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+  "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+  "history_order": "T,T-1h,...,T-6h",
+  "truth_reconstruction": false,
+  "ground_truth_masks": false,
+  "records": [
+    {
+      "proposal": 0,
+      "status": "predicted_candidate_mask",
+      "object_id": 1,
+      "areas": [
+        214,
+        248,
+        293,
+        276,
+        330,
+        461,
+        397
+      ]
+    },
+    {
+      "proposal": 1,
+      "status": "predicted_candidate_mask",
+      "object_id": 2,
+      "areas": [
+        1337,
+        1262,
+        1291,
+        1191,
+        1030,
+        986,
+        921
+      ]
+    }
+  ],
+  "compatibility": [
+    "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+    "Drop unsupported offload_state_to_cpu=False from upstream session init",
+    "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+  ],
+  "mode": "tracking",
+  "state_offload_to_cpu": false,
+  "image_size": 1008,
+  "seconds": 2.2527709000278264,
+  "peak_reserved_gib": 6.484375,
+  "effective_prompt_boxes": [
+    [
+      0.0,
+      340.114286,
+      45.714285,
+      385.828571
+    ],
+    [
+      192.0,
+      394.971429,
+      237.714285,
+      440.685714
+    ]
+  ],
+  "prompt_clipping": "Clip to visible image for SAM only; original annotations unchanged"
+}

@@ -1,0 +1,32 @@
+{
+  "sequence": "data\\Multiple_frames_6h\\test\\images\\NWP2501_WUTIP_0_2025061012_13_15.0_114.2.npy",
+  "detector": "runs/detection/yoloe26s_baseline/weights/best.pt",
+  "head": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\forecast_dinov3\\transformer_seed42\\best.pt",
+  "detector_threshold": 0.1,
+  "forecast_threshold": 0.0008928261231631041,
+  "predictions": [
+    {
+      "box_xyxy": [
+        162.82266235351562,
+        371.513671875,
+        213.51101684570312,
+        419.77239990234375
+      ],
+      "detection_score": 0.15346087515354156,
+      "exceed_td_probability": 0.00046132697025313973,
+      "predicted_class": "not_exceed_td"
+    },
+    {
+      "box_xyxy": [
+        19.534318923950195,
+        343.70806884765625,
+        69.31297302246094,
+        389.63616943359375
+      ],
+      "detection_score": 0.1406143307685852,
+      "exceed_td_probability": 0.9995587468147278,
+      "predicted_class": "exceed_td"
+    }
+  ],
+  "note": "Model probabilities are uncalibrated initial-baseline outputs. No ground-truth position was supplied."
+}

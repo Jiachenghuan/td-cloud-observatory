@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2404_PRAPIROON_0_2024072000_13_14.6_115.6.png",
+  "variant": "up_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 34,
+  "agreement_sum": 20.329300239772113,
+  "mean_prediction_iou": 0.5979205952874151,
+  "nonempty_frames": 33,
+  "seconds": 3.019084099913016,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

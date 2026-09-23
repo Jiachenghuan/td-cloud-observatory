@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "html_sha256": "6ac09720f832fba90a53f7da56091e92ac2135bfb24b0fdeae38a293d311ae89",
+  "samples": 121,
+  "verified_frame_references": 847,
+  "decoded_unique_jpegs": 746,
+  "all_dimensions": "640x640",
+  "research_payload_unchanged": true,
+  "external_runtime_dependencies": [],
+  "duplicate_ids": [],
+  "broken_internal_links": [],
+  "script_syntax_checks": 3,
+  "loader_regressions": {
+    "passed": true,
+    "checks": [
+      "stale load cancellation",
+      "atomic image and overlay",
+      "same-frame overlay update",
+      "failure then retry",
+      "timeout exits busy state",
+      "wrong dimensions",
+      "decode failure",
+      "lossless embedded bytes",
+      "bounded LRU and cleanup",
+      "missing embedded frame"
+    ]
+  },
+  "direct_file_browser_test": false,
+  "limitation": "Browser tool disallows file URLs; structural and byte verification only for the single-file export."
+}

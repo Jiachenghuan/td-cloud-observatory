@@ -1,0 +1,53 @@
+{
+  "locked_at_utc": "2026-09-22T15:59:34.384239+00:00",
+  "detector": "fusion",
+  "forecast": "regularized",
+  "head": "runs/pre_reconstruction/forecast/selected.json",
+  "head_sha256": "9c739c885622ec5743577ce9dcd0a27aedb853cb8c9ad01674c89b18884cb069",
+  "forecast_threshold": 0.4759370639413182,
+  "balanced_detection_threshold": 1.6666666666666667,
+  "coverage_detection_threshold": 0.0,
+  "max_proposals": 5,
+  "threshold_selection": "Validation class-aware F1; ties precision then lower threshold.",
+  "validation_working_point": {
+    "images": 98,
+    "targets": 104,
+    "predicted_boxes": 98,
+    "detection_tp": 56,
+    "detection_fp": 42,
+    "detection_fn": 48,
+    "detection_recall": 0.5384615384615384,
+    "fpi": 0.42857142857142855,
+    "correct_localization_and_class": 42,
+    "wrong_forecast": 14,
+    "class_aware_precision": 0.42857142857142855,
+    "class_aware_recall": 0.40384615384615385,
+    "class_aware_f1": 0.4158415841584158,
+    "conditional_forecast": {
+      "n": 56,
+      "positives": 40,
+      "average_precision": 0.8406585827317252,
+      "roc_auc": 0.6890625,
+      "f1": 0.8372093023255814,
+      "balanced_accuracy": 0.6375,
+      "precision": 0.782608695652174,
+      "recall": 0.9,
+      "brier": 0.18832291807382914,
+      "confusion_matrix": [
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          36
+        ]
+      ],
+      "threshold": 0.4759370639413182
+    },
+    "detection_threshold": 1.6666666666666667,
+    "forecast_threshold": 0.4759370639413182
+  },
+  "feature_cache_sha256": "8eea14e77472df660bf7612bcc400c5dbe207d6c8f3650593444b2c2e2bcb98c",
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c"
+}

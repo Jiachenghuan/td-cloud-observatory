@@ -1,0 +1,24 @@
+{
+  "signature": {
+    "kind": "oracle",
+    "model": "weights/dinov2-small",
+    "crop_size": 128,
+    "size": 224,
+    "train_views": 3,
+    "seed": 42,
+    "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+    "version": 1,
+    "normalization": "ImageNet mean/std, grayscale repeat",
+    "representation": "CLS concat mean patch tokens",
+    "history": "fixed geographical window; no motion compensation"
+  },
+  "views": 2961,
+  "shape": [
+    2961,
+    7,
+    768
+  ],
+  "model_commit": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "seconds": 40.81906318664551,
+  "peak_reserved_gib": 0.15234375
+}

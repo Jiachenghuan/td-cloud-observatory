@@ -1,0 +1,12 @@
+{
+  "changed_hits": [
+    {
+      "sample_id": "val/NWP2412_LEEPI_0_2024090206_13_23.6_146.5.png",
+      "cached_hits": 0,
+      "standalone_hits": 1
+    }
+  ],
+  "images_with_pixel_differences": 0,
+  "max_pixel_difference": 0.0,
+  "explanation": "Cached selection used batch-4 YOLO and batch-8 dense inference; deployment uses batch-1. Deployment validation is authoritative; no configuration was retuned."
+}

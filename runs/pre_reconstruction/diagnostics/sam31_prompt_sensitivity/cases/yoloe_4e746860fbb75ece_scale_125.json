@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2412_LEEPI_0_2024090112_13_22.2_147.1.png",
+  "variant": "scale_125",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 33,
+  "agreement_sum": 11.902808930083676,
+  "mean_prediction_iou": 0.3606911796995053,
+  "nonempty_frames": 32,
+  "seconds": 3.0637761000543833,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

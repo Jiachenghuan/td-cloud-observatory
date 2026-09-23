@@ -1,0 +1,6721 @@
+{
+  "trials": 136,
+  "ranked": [
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.875,
+        "hits": 91,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8673469387755102,
+        "image_any_target_covered": 0.8877551020408163,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.18571428571428572,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.875,
+        "hits": 91,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8673469387755102,
+        "image_any_target_covered": 0.8979591836734694,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.18571428571428572,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8653846153846154,
+        "hits": 90,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8571428571428571,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1836734693877551,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8653846153846154,
+        "hits": 90,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8571428571428571,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1836734693877551,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8775510204081632,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8557692307692307,
+        "hits": 89,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8469387755102041,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1816326530612245,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8673469387755102,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8461538461538461,
+        "hits": 88,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8367346938775511,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17959183673469387,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8365384615384616,
+        "hits": 87,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.826530612244898,
+        "image_any_target_covered": 0.8571428571428571,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17755102040816326,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8269230769230769,
+        "hits": 86,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8163265306122449,
+        "image_any_target_covered": 0.8469387755102041,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17551020408163265,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8173076923076923,
+        "hits": 85,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.8061224489795918,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17346938775510204,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "dense",
+        "new_t3_td"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.8163265306122449,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.8367346938775511,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.8076923076923077,
+        "hits": 84,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7959183673469388,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.17142857142857143,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.7980769230769231,
+        "hits": 83,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7857142857142857,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.16938775510204082,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7980769230769231,
+        "hits": 83,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7857142857142857,
+        "image_any_target_covered": 0.826530612244898,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.16938775510204082,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7980769230769231,
+        "hits": 83,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7857142857142857,
+        "image_any_target_covered": 0.8163265306122449,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.16938775510204082,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7980769230769231,
+        "hits": 83,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7857142857142857,
+        "image_any_target_covered": 0.8163265306122449,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.16938775510204082,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "yolo26"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yolo26n_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8163265306122449,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8163265306122449,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_td",
+        "old_past",
+        "dense"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": [
+            0
+          ],
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_past",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "dense",
+        "new_t3_all"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "kind": "dense",
+          "weights": "runs/dense_center_translate/best.pt"
+        },
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 3,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": false,
+      "fixed_size": null,
+      "metrics": {
+        "recall": 0.7884615384615384,
+        "hits": 82,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7755102040816326,
+        "image_any_target_covered": 0.8061224489795918,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1673469387755102,
+        "k": 5,
+        "iou": 0.5
+      }
+    },
+    {
+      "sources": [
+        "new_t0_all",
+        "old_current",
+        "old_past"
+      ],
+      "source_recipes": [
+        {
+          "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+          "size": 640,
+          "frame": 0,
+          "classes": null,
+          "one_to_one": false,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 0,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        },
+        {
+          "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+          "size": 640,
+          "one_to_one": false,
+          "frame": 3,
+          "conf": 1e-05,
+          "iou": 0.5,
+          "max_det": 100
+        }
+      ],
+      "rank_score": true,
+      "fixed_size": [
+        45.714285000000004,
+        45.71428500000002
+      ],
+      "metrics": {
+        "recall": 0.7788461538461539,
+        "hits": 81,
+        "targets": 104,
+        "images": 98,
+        "image_all_targets_covered": 0.7653061224489796,
+        "image_any_target_covered": 0.7959183673469388,
+        "mean_proposals": 5.0,
+        "proposal_precision": 0.1653061224489796,
+        "k": 5,
+        "iou": 0.5
+      }
+    }
+  ]
+}

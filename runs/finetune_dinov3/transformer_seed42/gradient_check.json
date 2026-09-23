@@ -1,0 +1,9 @@
+{
+  "backbone_gradient_norm": 15.523615837097168,
+  "backbone_max_parameter_update": 7.62939453125e-06,
+  "frozen_embedding_unchanged": true,
+  "trainable_backbone_parameters": 14178816,
+  "trainable_head_parameters": 463233,
+  "peak_reserved_gib": 0.7265625,
+  "passed": true
+}

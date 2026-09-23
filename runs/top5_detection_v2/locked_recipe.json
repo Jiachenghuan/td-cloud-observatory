@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "max_proposals": 5,
+  "iou_threshold": 0.5,
+  "direct_top5": true,
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "sources": [
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yoloe26s_multitrack_r5/weights/best.pt",
+      "sha256": "25c1ed1dd77cc10955eea0fff3dfff6d1df2bc25ac0323ba28f9f261c19d67dc",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 0,
+      "conf": 1e-05,
+      "iou": 0.5,
+      "max_det": 5,
+      "classes": [
+        0
+      ]
+    }
+  ],
+  "weights": [
+    1.0
+  ],
+  "fixed_size": null,
+  "rank_score": false,
+  "locked_at_utc": "2026-09-22T14:51:38.766121+00:00",
+  "selection": "Best validation Recall@5 over training epochs, original validation labels; class 0 only. No new fusion search.",
+  "auxiliary_training_labels": "44 additional TD and 445 stronger cyclone centers from same-time RSMC records in training years only.",
+  "previous_test_evaluations": "Existing 2025 holdout was previously evaluated for baselines and frozen-fusion v1 (82.26%). This is a repeated holdout evaluation, not a fresh blind test.",
+  "test_policy": "This checkpoint and all settings are locked before evaluation. Do not tune using test predictions or replace original test annotations.",
+  "code_hashes": {
+    "baseline/proposal_detector.py": "feea3b968864b4691d7bdc8308cc7554e7fa655edae351cf9b0ec7932ccba9cf",
+    "baseline/proposals.py": "95198a6f23adeb520e1a8785baccf3f2c1510719e8dd4e03f692c903b070a276",
+    "baseline/evaluate_proposals.py": "afa09475194be8f34189d703a21020590886d992e1019e21211c9dedf737e06f",
+    "baseline/train_track_detector.py": "9cf66ca58ceca6dcdfe567698322145c36a5bf17860e5a69ff30d1b6331c997e"
+  }
+}

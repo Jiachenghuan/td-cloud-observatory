@@ -1,0 +1,9 @@
+{
+  "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\artifacts\\yolo_temporal",
+  "train": "images/train",
+  "val": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\artifacts\\yolo_temporal\\images\\val",
+  "names": {
+    "0": "tropical depression",
+    "1": "tropical storm or typhoon"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "max_proposals": 5,
+  "iou_threshold": 0.5,
+  "direct_top5": true,
+  "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+  "sources": [
+    {
+      "kind": "yolo",
+      "weights": "runs/detection/yoloe26s_baseline/weights/best.pt",
+      "sha256": "c1da46172d09ead5d9c33b838da4f0c79b8d3b48a444f9fe49d73703ccb63a94",
+      "size": 640,
+      "one_to_one": false,
+      "frame": 0,
+      "conf": 0.001,
+      "iou": 0.5,
+      "max_det": 5
+    }
+  ],
+  "weights": [
+    1.0
+  ],
+  "fixed_size": null,
+  "rank_score": false,
+  "locked_at_utc": "2026-09-22T15:06:51.313702+00:00",
+  "selection": "Original YOLOE checkpoint was selected by validation AP during baseline training. K=5 is the user-requested budget. Confidence floor 0.001 and NMS IoU 0.5 match the original saved evaluation predictions; no new threshold search.",
+  "previous_test_evaluations": "Original cached test predictions already gave 106/124 Recall@5. This run verifies the deployable budgeted runtime, not a new blind test.",
+  "test_policy": "Report alongside unsuccessful new methods; do not claim a new training improvement or fresh independent confirmation.",
+  "code_hashes": {
+    "baseline/proposal_detector.py": "adc8f341285d92b33ab8553c67341f2cca3654798496b670eed157d5b25a24dc",
+    "baseline/proposals.py": "95198a6f23adeb520e1a8785baccf3f2c1510719e8dd4e03f692c903b070a276",
+    "baseline/evaluate_proposals.py": "afa09475194be8f34189d703a21020590886d992e1019e21211c9dedf737e06f"
+  },
+  "previous_code_lock": {
+    "baseline/proposal_detector.py": "3a47a35f9615225db213dfd4a73aa169f67e3d201ed75ef55056646e84399d0f",
+    "baseline/proposals.py": "95198a6f23adeb520e1a8785baccf3f2c1510719e8dd4e03f692c903b070a276",
+    "baseline/evaluate_proposals.py": "afa09475194be8f34189d703a21020590886d992e1019e21211c9dedf737e06f"
+  },
+  "code_lock_note": "Updated default CLI recipe path before any runtime evaluation of this operating point; model and prediction settings unchanged."
+}

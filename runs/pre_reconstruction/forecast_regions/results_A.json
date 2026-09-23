@@ -1,0 +1,137 @@
+{
+  "experiments": [
+    {
+      "mode": "current",
+      "C": 0.0001,
+      "val_ap": 0.7442040015334161,
+      "val_nll": 0.6673158407211304,
+      "masks": false
+    },
+    {
+      "mode": "current",
+      "C": 0.001,
+      "val_ap": 0.7679369795797482,
+      "val_nll": 0.6189395189285278,
+      "masks": false
+    },
+    {
+      "mode": "current",
+      "C": 0.01,
+      "val_ap": 0.7488826017496959,
+      "val_nll": 0.6551561951637268,
+      "masks": false
+    },
+    {
+      "mode": "current",
+      "C": 0.1,
+      "val_ap": 0.7450331288368092,
+      "val_nll": 0.9270843863487244,
+      "masks": false
+    },
+    {
+      "mode": "mean",
+      "C": 0.0001,
+      "val_ap": 0.763219562741828,
+      "val_nll": 0.643595814704895,
+      "masks": false
+    },
+    {
+      "mode": "mean",
+      "C": 0.001,
+      "val_ap": 0.7627738365452893,
+      "val_nll": 0.603833794593811,
+      "masks": false
+    },
+    {
+      "mode": "mean",
+      "C": 0.01,
+      "val_ap": 0.7794674804699276,
+      "val_nll": 0.6153669357299805,
+      "masks": false
+    },
+    {
+      "mode": "mean",
+      "C": 0.1,
+      "val_ap": 0.7565888813916829,
+      "val_nll": 0.7956427335739136,
+      "masks": false
+    },
+    {
+      "mode": "temporal",
+      "C": 0.0001,
+      "val_ap": 0.7345874171575235,
+      "val_nll": 0.6369715332984924,
+      "masks": false
+    },
+    {
+      "mode": "temporal",
+      "C": 0.001,
+      "val_ap": 0.7345860481483917,
+      "val_nll": 0.6275104284286499,
+      "masks": false
+    },
+    {
+      "mode": "temporal",
+      "C": 0.01,
+      "val_ap": 0.7189181442234761,
+      "val_nll": 0.7510274648666382,
+      "masks": false
+    },
+    {
+      "mode": "temporal",
+      "C": 0.1,
+      "val_ap": 0.7299254312378554,
+      "val_nll": 1.0766266584396362,
+      "masks": false
+    }
+  ],
+  "metrics": {
+    "val": {
+      "n": 104,
+      "positives": 61,
+      "average_precision": 0.7794674804699276,
+      "roc_auc": 0.7628669462447579,
+      "f1": 0.8253968253968254,
+      "balanced_accuracy": 0.7750667174990469,
+      "precision": 0.8,
+      "recall": 0.8524590163934426,
+      "brier": 0.19724346514212543,
+      "confusion_matrix": [
+        [
+          30,
+          13
+        ],
+        [
+          9,
+          52
+        ]
+      ],
+      "threshold": 0.5107625472151984
+    },
+    "test": {
+      "n": 124,
+      "positives": 79,
+      "average_precision": 0.7686412774997463,
+      "roc_auc": 0.6528832630098453,
+      "f1": 0.7073170731707317,
+      "balanced_accuracy": 0.5670886075949367,
+      "precision": 0.6823529411764706,
+      "recall": 0.7341772151898734,
+      "brier": 0.22549021755521154,
+      "confusion_matrix": [
+        [
+          18,
+          27
+        ],
+        [
+          21,
+          58
+        ]
+      ],
+      "threshold": 0.5107625472151984
+    }
+  },
+  "head": "runs\\pre_reconstruction\\forecast_regions\\selected_A.json",
+  "head_sha256": "d7537ad50089251d37c2d2e8cc5d9fead64a7083b8d60efd3fd4c9c72c38c7c4",
+  "use_masks": false
+}

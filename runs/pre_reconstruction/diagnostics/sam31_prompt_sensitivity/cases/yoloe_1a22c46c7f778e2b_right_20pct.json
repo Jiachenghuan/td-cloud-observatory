@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2420_TRAMI_0_2024101812_13_13.2_141.0.png",
+  "variant": "right_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 31,
+  "agreement_sum": 13.99547064732725,
+  "mean_prediction_iou": 0.4514667950750726,
+  "nonempty_frames": 28,
+  "seconds": 3.0212934999726713,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

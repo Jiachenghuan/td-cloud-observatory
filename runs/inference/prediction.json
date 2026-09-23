@@ -1,0 +1,43 @@
+{
+  "sequence": "data\\Multiple_frames_6h\\test\\images\\NWP2501_WUTIP_0_2025061012_13_15.0_114.2.npy",
+  "detector": "runs/detection/yolo26n_baseline/weights/best.pt",
+  "head": "runs/forecast/transformer_seed42/best.pt",
+  "detector_threshold": 0.15,
+  "forecast_threshold": 0.2822159230709076,
+  "predictions": [
+    {
+      "box_xyxy": [
+        35.68141174316406,
+        341.621337890625,
+        78.53138732910156,
+        383.7103271484375
+      ],
+      "detection_score": 0.3211723566055298,
+      "exceed_td_probability": 0.8578842878341675,
+      "predicted_class": "exceed_td"
+    },
+    {
+      "box_xyxy": [
+        161.24168395996094,
+        362.66583251953125,
+        205.06907653808594,
+        405.37750244140625
+      ],
+      "detection_score": 0.19863098859786987,
+      "exceed_td_probability": 0.2170390486717224,
+      "predicted_class": "not_exceed_td"
+    },
+    {
+      "box_xyxy": [
+        147.235595703125,
+        360.6309509277344,
+        190.4224853515625,
+        404.0079040527344
+      ],
+      "detection_score": 0.16575215756893158,
+      "exceed_td_probability": 0.14597956836223602,
+      "predicted_class": "not_exceed_td"
+    }
+  ],
+  "note": "Model probabilities are uncalibrated initial-baseline outputs. No ground-truth position was supplied."
+}

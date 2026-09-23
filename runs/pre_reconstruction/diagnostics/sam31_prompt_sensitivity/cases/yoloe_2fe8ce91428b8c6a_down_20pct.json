@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2417_JEBI_1_2024092518_13_14.8_148.9.png",
+  "variant": "down_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 33,
+  "agreement_sum": 13.956760107171686,
+  "mean_prediction_iou": 0.42293212445974804,
+  "nonempty_frames": 33,
+  "seconds": 3.0197693000081927,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

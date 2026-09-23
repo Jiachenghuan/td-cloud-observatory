@@ -1,0 +1,9 @@
+{
+  "path": "C:/Users/Chenghuan Jia/Desktop/随机信号分析Project/artifacts/yolo",
+  "train": "images/train",
+  "val": "images/val",
+  "test": "images/test",
+  "names": {
+    "0": "tropical depression"
+  }
+}

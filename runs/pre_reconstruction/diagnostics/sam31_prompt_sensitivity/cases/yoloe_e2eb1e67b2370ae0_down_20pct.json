@@ -1,0 +1,13 @@
+{
+  "plan_signature": "010708d96307a9e791e01710fb2ed57578370278135de13312528d51b86e0696",
+  "sample_id": "val/NWP2402_MALIKSI_0_2024053000_13_18.0_111.9.png",
+  "variant": "down_20pct",
+  "candidate_frame_pairs": 35,
+  "nonempty_union_pairs": 35,
+  "agreement_sum": 11.789987216804077,
+  "mean_prediction_iou": 0.3368567776229736,
+  "nonempty_frames": 33,
+  "seconds": 3.0563839999958873,
+  "peak_reserved_gib": 6.4921875,
+  "truth_reconstruction": false
+}

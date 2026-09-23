@@ -1,0 +1,1274 @@
+{
+  "passed": true,
+  "original_files_unchanged": true,
+  "frozen_tensors_unchanged": true,
+  "changed_tensor_count": 36,
+  "tensors": [
+    {
+      "name": "embeddings.cls_token",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "embeddings.mask_token",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "embeddings.patch_embeddings.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "embeddings.patch_embeddings.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "embeddings.register_tokens",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.0.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.1.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.10.attention.k_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002817272034008056
+    },
+    {
+      "name": "layer.10.attention.o_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 8.78460705280304e-05
+    },
+    {
+      "name": "layer.10.attention.o_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00022628158330917358
+    },
+    {
+      "name": "layer.10.attention.q_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00025251746410503983
+    },
+    {
+      "name": "layer.10.attention.q_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.000324491411447525
+    },
+    {
+      "name": "layer.10.attention.v_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00010135742923012003
+    },
+    {
+      "name": "layer.10.attention.v_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002536401152610779
+    },
+    {
+      "name": "layer.10.layer_scale1.lambda1",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0001964569091796875
+    },
+    {
+      "name": "layer.10.layer_scale2.lambda1",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00026702880859375
+    },
+    {
+      "name": "layer.10.mlp.down_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 9.489059448242188e-05
+    },
+    {
+      "name": "layer.10.mlp.down_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00020764023065567017
+    },
+    {
+      "name": "layer.10.mlp.up_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00016808509826660156
+    },
+    {
+      "name": "layer.10.mlp.up_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00030153989791870117
+    },
+    {
+      "name": "layer.10.norm1.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00010159425437450409
+    },
+    {
+      "name": "layer.10.norm1.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00020325183868408203
+    },
+    {
+      "name": "layer.10.norm2.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00010381639003753662
+    },
+    {
+      "name": "layer.10.norm2.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00019884109497070312
+    },
+    {
+      "name": "layer.11.attention.k_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.000255584716796875
+    },
+    {
+      "name": "layer.11.attention.o_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 8.809566497802734e-05
+    },
+    {
+      "name": "layer.11.attention.o_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002119019627571106
+    },
+    {
+      "name": "layer.11.attention.q_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00018283324607182294
+    },
+    {
+      "name": "layer.11.attention.q_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002511376515030861
+    },
+    {
+      "name": "layer.11.attention.v_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00010701383871491998
+    },
+    {
+      "name": "layer.11.attention.v_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002868194133043289
+    },
+    {
+      "name": "layer.11.layer_scale1.lambda1",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002422332763671875
+    },
+    {
+      "name": "layer.11.layer_scale2.lambda1",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.000286102294921875
+    },
+    {
+      "name": "layer.11.mlp.down_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 8.700042963027954e-05
+    },
+    {
+      "name": "layer.11.mlp.down_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00020676106214523315
+    },
+    {
+      "name": "layer.11.mlp.up_proj.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00017184019088745117
+    },
+    {
+      "name": "layer.11.mlp.up_proj.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.0002638697624206543
+    },
+    {
+      "name": "layer.11.norm1.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 8.931756019592285e-05
+    },
+    {
+      "name": "layer.11.norm1.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00012946128845214844
+    },
+    {
+      "name": "layer.11.norm2.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00011505931615829468
+    },
+    {
+      "name": "layer.11.norm2.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00015932321548461914
+    },
+    {
+      "name": "layer.2.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.2.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.3.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.4.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.5.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.6.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.7.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.8.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.k_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.o_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.o_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.q_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.q_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.v_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.attention.v_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.layer_scale1.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.layer_scale2.lambda1",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.mlp.down_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.mlp.down_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.mlp.up_proj.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.mlp.up_proj.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.norm1.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.norm1.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.norm2.bias",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "layer.9.norm2.weight",
+      "trainable": false,
+      "changed": false,
+      "max_abs_change": 0.0
+    },
+    {
+      "name": "norm.bias",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00010134279727935791
+    },
+    {
+      "name": "norm.weight",
+      "trainable": true,
+      "changed": true,
+      "max_abs_change": 0.00014734268188476562
+    }
+  ]
+}

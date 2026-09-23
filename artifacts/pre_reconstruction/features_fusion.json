@@ -1,0 +1,38 @@
+{
+  "signature": {
+    "base": {
+      "kind": "oracle",
+      "model": "C:\\Users\\Chenghuan Jia\\Desktop\\dinov3-vitb16-pretrain-lvd1689m",
+      "crop_size": 128,
+      "size": 224,
+      "train_views": 3,
+      "seed": 42,
+      "manifest": "1672553dea15f9f6a10c987150af7119ceddf8b700d3810d842f1525cb3f4b3c",
+      "version": 1,
+      "normalization": "ImageNet mean/std, grayscale repeat",
+      "representation": "CLS concat mean patch tokens",
+      "history": "fixed geographical window; no motion compensation",
+      "model_files_sha256": {
+        "config.json": "3c9cc418f4622fd6d5587fd142b6f3cba0ba6a69f67ced907d8b7f26118451ec",
+        "model.safetensors": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b"
+      }
+    },
+    "source": "fusion",
+    "source_files": {
+      "runs/top5_detection/val_evaluation.json": "525bb0f8c35344ba67cdf317b1f6cbc39897909c9e0c7bc56b86d5b17e122b98",
+      "runs/top5_detection/test_evaluation.json": "3009f5a4f816669ad107f5135ecc80eb90fd518d7652386f67e55d048642b58f"
+    },
+    "max_proposals": 5
+  },
+  "shape": [
+    1095,
+    7,
+    1536
+  ],
+  "model_commit": "local-sha256:c37f5d3bb21ef2e0533599874ffac961d6f3cde6e040a599020c643032c26fcf",
+  "records": 1095,
+  "matched": 193,
+  "seconds": 14.815653085708618,
+  "peak_reserved_gib": 0.412109375,
+  "cache_sha256": "8eea14e77472df660bf7612bcc400c5dbe207d6c8f3650593444b2c2e2bcb98c"
+}

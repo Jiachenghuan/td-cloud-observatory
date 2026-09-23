@@ -1,0 +1,26 @@
+[
+  {
+    "case": "empty_output",
+    "source_sample_for_external_verifier_only": "val/NWP2401_EWINIAR_1_2024052400_13_8.5_128.3.png",
+    "input_path": "runs\\pre_reconstruction\\inference\\edge_cases\\empty_output_pixels.npy",
+    "real_targets": 1,
+    "output_boxes": 0,
+    "max_probability_drift": 0.0,
+    "peak_reserved_gib": 0.40625,
+    "seconds": 5.635281800059602,
+    "status": "passed",
+    "note": "Empty output uses a validation-selected threshold on a positive scene; it is not an empty-scene false-alarm evaluation."
+  },
+  {
+    "case": "multiple_targets",
+    "source_sample_for_external_verifier_only": "val/NWP2407_AMPIL_2_2024081118_13_22.0_135.4_NWP2408_WUKONG_0_2024081118_13_23.9_146.7.png",
+    "input_path": "runs\\pre_reconstruction\\inference\\edge_cases\\multiple_targets_pixels.npy",
+    "real_targets": 2,
+    "output_boxes": 5,
+    "max_probability_drift": 0.0,
+    "peak_reserved_gib": 6.59375,
+    "seconds": 24.379019599989988,
+    "status": "passed",
+    "note": "Empty output uses a validation-selected threshold on a positive scene; it is not an empty-scene false-alarm evaluation."
+  }
+]

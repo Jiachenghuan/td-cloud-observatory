@@ -1,0 +1,12 @@
+{
+  "task": "detect",
+  "parameters": 9948638,
+  "trainable_parameters": 9948638,
+  "classes": {
+    "0": "tropical depression"
+  },
+  "text_prompt": "tropical depression",
+  "prompt_fused": true,
+  "trainer": "official YOLOEPETrainer; local asset directory override only",
+  "supervision": "original detection bounding boxes; no segmentation masks or synthetic masks"
+}

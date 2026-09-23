@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "sequence_sha256": "d41f7bf373499cbbfc5d11c1eabddfff4e8cad319af389bd40dacc8502087b52",
+  "recipe": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\pre_reconstruction\\forecast_regions\\pipeline_B.json",
+  "recipe_sha256": "fbab607b93f25955e6c88e9bae606f4e24b8e8120248c4f6c8cf51ae522b0b82",
+  "mode": "coverage",
+  "predictions": [
+    {
+      "box": [
+        163.69509887695312,
+        400.48602294921875,
+        214.380859375,
+        447.28680419921875
+      ],
+      "score": 0.17543789744377136,
+      "probability": 0.555450107770651,
+      "predicted_label": 1
+    },
+    {
+      "box": [
+        513.2222900390625,
+        182.7279052734375,
+        563.4766845703125,
+        229.6439208984375
+      ],
+      "score": 0.03936675190925598,
+      "probability": 0.7075639543605016,
+      "predicted_label": 1
+    },
+    {
+      "box": [
+        32.272125244140625,
+        369.00775146484375,
+        80.909912109375,
+        413.86297607421875
+      ],
+      "score": 0.017731506377458572,
+      "probability": 0.5340331300390908,
+      "predicted_label": 1
+    },
+    {
+      "box": [
+        515.182861328125,
+        197.67230224609375,
+        565.533203125,
+        250.37155151367188
+      ],
+      "score": 0.0029860057402402163,
+      "probability": 0.7865523997277551,
+      "predicted_label": 1
+    },
+    {
+      "box": [
+        0.0,
+        340.0634765625,
+        31.599990844726562,
+        389.8892822265625
+      ],
+      "score": 0.001598263974301517,
+      "probability": 0.6093724785546877,
+      "predicted_label": 1
+    }
+  ],
+  "max_proposals": 5,
+  "detection_threshold": 0.0,
+  "forecast_threshold": 0.4814749994842322,
+  "segmentation": {
+    "status": "completed_inference",
+    "actual_segmentation_verified": true,
+    "model": "SAM 3.1 multiplex",
+    "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "source_commit": "2345a4ad109ac29c569da749c91d84f10dc08c40",
+    "prompt": "instance box corners (official labels 2/3); shared multiplex session",
+    "history_order": "T,T-1h,...,T-6h",
+    "truth_reconstruction": false,
+    "ground_truth_masks": false,
+    "records": [
+      {
+        "proposal": 0,
+        "status": "predicted_candidate_mask",
+        "object_id": 1,
+        "areas": [
+          1723,
+          1757,
+          1569,
+          1335,
+          1171,
+          975,
+          886
+        ]
+      },
+      {
+        "proposal": 1,
+        "status": "predicted_candidate_mask",
+        "object_id": 2,
+        "areas": [
+          1344,
+          395,
+          438,
+          606,
+          851,
+          609,
+          818
+        ]
+      },
+      {
+        "proposal": 2,
+        "status": "predicted_candidate_mask",
+        "object_id": 3,
+        "areas": [
+          1197,
+          1132,
+          1029,
+          655,
+          619,
+          745,
+          720
+        ]
+      },
+      {
+        "proposal": 3,
+        "status": "predicted_candidate_mask",
+        "object_id": 4,
+        "areas": [
+          715,
+          1398,
+          1355,
+          1163,
+          848,
+          1143,
+          915
+        ]
+      },
+      {
+        "proposal": 4,
+        "status": "predicted_candidate_mask",
+        "object_id": 5,
+        "areas": [
+          1195,
+          1440,
+          1121,
+          1032,
+          897,
+          920,
+          716
+        ]
+      }
+    ],
+    "compatibility": [
+      "SDPA: allow cuDNN/efficient/math because this PyTorch build lacks FlashAttention",
+      "Drop unsupported offload_state_to_cpu=False from upstream session init",
+      "Initialize uncached frame before official refined-mask merge; prevents first-result loss"
+    ],
+    "mode": "tracking",
+    "state_offload_to_cpu": false,
+    "image_size": 1008,
+    "seconds": 3.498284799978137,
+    "peak_reserved_gib": 6.59375,
+    "artifact_directory": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\runs\\pre_reconstruction\\inference\\verified_B_sam31"
+  },
+  "forecast_uses_masks": true,
+  "truth_reconstruction": false,
+  "annotations_supplied": false,
+  "timing": {
+    "total_seconds": 23.321143099921755,
+    "detection_seconds": 0.8690002999501303,
+    "forecast_seconds": 0.6960288999835029
+  },
+  "peak_reserved_gib": 6.59375,
+  "note": "Detection scores are not calibrated existence probabilities. Forecast scores are conditional on a candidate representing a TD."
+}
