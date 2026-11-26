@@ -1,0 +1,27 @@
+{
+  "storm": "WP062018",
+  "allocation": "sealed_external_test",
+  "key": "v01r01/final/2018/WP/06/TCPRIMED_v01r01-final_WP062018_GMI_GPM_024317_20180609185225.nc",
+  "requests": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "sha256": "5a9a61fd2f2457965013a33ed99e3c451e716a8c490c57787f81f3d77a9befd9"
+    }
+  ],
+  "label_datasets_read": [],
+  "metadata": {
+    "wind_kt": 56.0,
+    "development_level": "TS",
+    "overpass_epoch": null,
+    "center_overpass_latlon": [
+      null,
+      null
+    ],
+    "radar_availability": null,
+    "IR_availability": null,
+    "eligible_metadata": false,
+    "screening_exit": "Frozen intensity/development-level criterion failed; remaining metadata not queried"
+  }
+}

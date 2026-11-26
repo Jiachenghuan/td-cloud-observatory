@@ -1,0 +1,10 @@
+{
+  "status": "STARTING_AFTER_CORE_BLIND_AND_REPRODUCTION",
+  "code_lock_sha256": "be10533b0103b7e67a42e9189bda8fa6fb68123206d7efed4ecad5598234aba5",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "blind_queue_sha256": "11b52cbd9315715289d4fe49a8a9cecf4a57de01214b812ba0eecd17a40e9be4",
+  "reproduction_validation_sha256": "9cd1adb12535efc508c40d61a77ef082005c8d453442f4510eaa80cc1a43393a",
+  "teacher_budget_seconds": 3600,
+  "J_budget_seconds": 3600,
+  "new_confirmation_outcomes_read": false
+}

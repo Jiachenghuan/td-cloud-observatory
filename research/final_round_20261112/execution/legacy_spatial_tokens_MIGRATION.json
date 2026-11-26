@@ -1,0 +1,148 @@
+{
+  "files": [
+    {
+      "sha256": "dc6b94e9f1568a68ed3ca4db83c89707367af594ecbb790f07e456c9b5883d62",
+      "bytes": 76652,
+      "relative": "alias_ids.npy"
+    },
+    {
+      "sha256": "28177d5b7f156d71e9222ec132989b1d6f4130784e8ec6c4d3359f6035f3075b",
+      "bytes": 1377,
+      "relative": "bundle_manifest.json"
+    },
+    {
+      "sha256": "bb373ff1c01ed2689ffdbbb8e560d4b2cf508cd0cfb0839fe1009edd5a2fb980",
+      "bytes": 3230,
+      "relative": "COMPLETE.json"
+    },
+    {
+      "sha256": "b3834e3bdcedc474a3cc672a6e921d9712a625f63f8e4ccd04584a4a75e49e3c",
+      "bytes": 2142800,
+      "relative": "patch_valid_fraction.npy"
+    },
+    {
+      "sha256": "88b44fd6d6844f291dc9ed8c19302d34dd0526f76b5f7be84cb5f6eaf9aba63b",
+      "bytes": 237,
+      "relative": "progress.json"
+    },
+    {
+      "sha256": "89b0d5ed697a13c7332c55a3ede9121edd08ba5f8740b7d374bbdd004d2d95ff",
+      "bytes": 4684,
+      "relative": "schema.json"
+    },
+    {
+      "sha256": "336955f12696fe261451d06ae45e6a446ee7560b0f6c246b597cbd26d4e75f43",
+      "bytes": 346691,
+      "relative": "sources.json"
+    },
+    {
+      "sha256": "b5fe3015f19a444a132ce16eef68ea620c97cf2fbc3b0f867dee2626f72fb815",
+      "bytes": 4494943,
+      "relative": "tasks.json"
+    },
+    {
+      "sha256": "404d6a2c200add7dda6c6747825bcfb31ad180f346d79606c9761c37ed6761ad",
+      "bytes": 308281472,
+      "relative": "tokens_000.npy"
+    },
+    {
+      "sha256": "6acd306c4fbf63f6fabfa929570458e8a5bd7434cb2f0bff94aeff5129f5ad20",
+      "bytes": 308281472,
+      "relative": "tokens_001.npy"
+    },
+    {
+      "sha256": "ffa542147ff47d7c09e2b6dc6765733c85c0cb762db25a7c0fb3a2a8335c9022",
+      "bytes": 308281472,
+      "relative": "tokens_002.npy"
+    },
+    {
+      "sha256": "ae81d3c8550e0710110936a54baa4a9960f3597068f54b159244cd4fce702685",
+      "bytes": 308281472,
+      "relative": "tokens_003.npy"
+    },
+    {
+      "sha256": "463e82ddcfeff7ae04138ee83009ea958119b03da0f3d7fd788a2b8bfb1bf9a8",
+      "bytes": 308281472,
+      "relative": "tokens_004.npy"
+    },
+    {
+      "sha256": "1f18b7ba184bac0e8a3aa266597811ca6d20ab2d827d7a982e7e1c112d2b380a",
+      "bytes": 308281472,
+      "relative": "tokens_005.npy"
+    },
+    {
+      "sha256": "d5b9b013c1409703431679de737bf5a625b5428da4d09eebcace91e9f2b996ee",
+      "bytes": 308281472,
+      "relative": "tokens_006.npy"
+    },
+    {
+      "sha256": "aea234af9a9b85e3a15efe84707bde7f12b8f975edfd615d9c0eef74a103b32f",
+      "bytes": 308281472,
+      "relative": "tokens_007.npy"
+    },
+    {
+      "sha256": "823d7852c22d65678e6755e5de71de9d065d2ec11c659225e0bc7d14f5360eaa",
+      "bytes": 308281472,
+      "relative": "tokens_008.npy"
+    },
+    {
+      "sha256": "d2bfe22c42b00f477932fa6f5c626cbc7ba19bb656d4383cc96213af73b2713a",
+      "bytes": 308281472,
+      "relative": "tokens_009.npy"
+    },
+    {
+      "sha256": "0cf251389c3cebbc87e44418eebd38b8d789b7db53685c34bfb019bd6486b7a4",
+      "bytes": 308281472,
+      "relative": "tokens_010.npy"
+    },
+    {
+      "sha256": "002b4eacbf9071d0974b3fb7b36d12f8eda2238ff7a446d61d07663c621fd286",
+      "bytes": 308281472,
+      "relative": "tokens_011.npy"
+    },
+    {
+      "sha256": "eebdbb377c168536f920f14618bdf68cdc30ef2219e485e46bb286abaaf04a08",
+      "bytes": 308281472,
+      "relative": "tokens_012.npy"
+    },
+    {
+      "sha256": "158e76ac19d1d9018e757151b7a30d88e2fcee30b69cd569b838e2f17f0f5503",
+      "bytes": 308281472,
+      "relative": "tokens_013.npy"
+    },
+    {
+      "sha256": "121ef795d8369d31026a06c8747f3b7ad728ff9d1bc9dfecf732f4f8c8ec7c32",
+      "bytes": 308281472,
+      "relative": "tokens_014.npy"
+    },
+    {
+      "sha256": "649c2dd7184e6c132b545634c52565a722a15d842a7b524fb9ed9b4c3eaaf549",
+      "bytes": 308281472,
+      "relative": "tokens_015.npy"
+    },
+    {
+      "sha256": "6959cef084699ed23dcd33831ac8222be55435c68d431af680c78912b092f893",
+      "bytes": 308281472,
+      "relative": "tokens_016.npy"
+    },
+    {
+      "sha256": "51d05296acddd894b5fd370c21349cf852824b866ffeb0496a76d519a7451450",
+      "bytes": 308281472,
+      "relative": "tokens_017.npy"
+    },
+    {
+      "sha256": "659aa8195b017ad00ea440f841b434d08e08978bcecc9d11eca589f48ddafc2a",
+      "bytes": 182741120,
+      "relative": "tokens_018.npy"
+    },
+    {
+      "sha256": "2f1b6231b9cf9f8ccc9b0af6958e45c50bb3c7fa24521013093972b595796466",
+      "bytes": 1463780,
+      "relative": "views.json"
+    }
+  ],
+  "source": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2",
+  "destination": "F:\\CodexScratch\\random_signal_final_round_20261112\\preserved_caches\\legacy_spatial_tokens",
+  "bytes": 5740342010.0,
+  "status": "COMPLETE_HASH_VERIFIED_JUNCTION_PRESERVES_ORIGINAL_PATH"
+}

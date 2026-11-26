@@ -1,0 +1,725 @@
+{
+  "accounting": "Completed phase elapsed seconds; interrupted active phases retain conservative reserved seconds",
+  "attempts": {
+    "1794473150196036900": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2120.2019120994955,
+      "prediction_seconds": 32.5118436999619,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794475323519677300": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2054.9099622983485,
+      "prediction_seconds": 33.69740220019594,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794477442886537800": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2144.49616789585,
+      "prediction_seconds": 26.217117300257087,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794479633729200200": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2363.7984128994867,
+      "prediction_seconds": 27.725751999765635,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794482029827305100": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "ACTIVE",
+      "training_seconds": 590.3328218981624,
+      "prediction_seconds": 7.886270400136709,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794992577163761400": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2086.089867400937,
+      "prediction_seconds": 25.15414849948138,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794994696973393000": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2259.1026000026613,
+      "prediction_seconds": 31.782672699540854,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1794996990761360600": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 3856.652573402971,
+      "prediction_seconds": 38.260627900250256,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795000889703855900": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2293.395433001686,
+      "prediction_seconds": 25.66822950076312,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795003211949571000": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2072.150176994968,
+      "prediction_seconds": 24.755759300664067,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795005321819401800": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2056.037131098099,
+      "prediction_seconds": 24.69408670021221,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795007417472465700": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2054.525992403738,
+      "prediction_seconds": 24.760484200436622,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795009499453803900": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2045.9043596973643,
+      "prediction_seconds": 24.742284500040114,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795011573676163600": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2045.5636797999032,
+      "prediction_seconds": 24.224160600453615,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795013647726003900": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2035.5935807013884,
+      "prediction_seconds": 25.354447800200433,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795015722774351500": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2095.6019177013077,
+      "prediction_seconds": 24.50337180029601,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795017846205249800": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2098.4211718975566,
+      "prediction_seconds": 23.56081169983372,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795019971755519400": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2087.345022602007,
+      "prediction_seconds": 23.660886000376195,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795022085752947400": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2114.0916551039554,
+      "prediction_seconds": 23.625942300539464,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795024237021859100": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2068.518630701583,
+      "prediction_seconds": 24.025694700423628,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795026332518367600": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2095.912075999193,
+      "prediction_seconds": 23.525679499842227,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795028455980982400": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2088.0028400970623,
+      "prediction_seconds": 23.464156499598175,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795030570505579800": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2101.2504707970656,
+      "prediction_seconds": 23.733034499455243,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795032708725857600": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2122.4570483998396,
+      "prediction_seconds": 24.047503399197012,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795034857690223700": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2101.648147900123,
+      "prediction_seconds": 23.489539900328964,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795036986444364800": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2100.649109999649,
+      "prediction_seconds": 23.379175799898803,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795039114015102300": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2106.509005300235,
+      "prediction_seconds": 23.441312200389802,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795041256057861100": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2028.6187177989632,
+      "prediction_seconds": 24.025991200003773,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795043311702986000": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2030.7988451966085,
+      "prediction_seconds": 23.672361800447106,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795045381842006700": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2039.9741974975914,
+      "prediction_seconds": 23.60236999997869,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795047448914544100": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "ACTIVE",
+      "training_seconds": 1015.2244248013012,
+      "prediction_seconds": 7.277676099911332,
+      "reserved_seconds": 120,
+      "active_phase": "training"
+    },
+    "1795048757780063200": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2414.7506161956117,
+      "prediction_seconds": 29.902505999896675,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795051231671986800": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2292.477706898935,
+      "prediction_seconds": 27.54149980004877,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795053555464962300": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2070.6174016008154,
+      "prediction_seconds": 24.61716469982639,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795055656369762200": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2107.2599823996425,
+      "prediction_seconds": 24.083752900362015,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795057791380308900": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2072.176750399638,
+      "prediction_seconds": 23.463586100377142,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795059890055413800": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2083.2747600022703,
+      "prediction_seconds": 23.951464499812573,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795062016009473100": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2013.6953615038656,
+      "prediction_seconds": 24.107943900395185,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795064057501439900": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2017.6140980012715,
+      "prediction_seconds": 23.745383400004357,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795066113525965400": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2042.7479716977105,
+      "prediction_seconds": 23.298587100580335,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795068183040220300": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2001.6909796982072,
+      "prediction_seconds": 22.96459320001304,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795070210691905500": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2065.298491001595,
+      "prediction_seconds": 23.27467849990353,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795072309391149800": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2141.96266800398,
+      "prediction_seconds": 24.756702300161123,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795074478436693400": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2083.891407404095,
+      "prediction_seconds": 23.408123900182545,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795076588108626000": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2095.6867524986155,
+      "prediction_seconds": 23.099961100146174,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795078709825526000": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2114.5275603984483,
+      "prediction_seconds": 23.31855749944225,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795080865644002800": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2120.493123196531,
+      "prediction_seconds": 23.30138950003311,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795083022791387500": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": 0,
+      "status": "COMPLETE",
+      "training_seconds": 2086.261993598193,
+      "prediction_seconds": 23.878544899635017,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795085135446510500": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": 1,
+      "status": "COMPLETE",
+      "training_seconds": 2099.593020800501,
+      "prediction_seconds": 23.761773999314755,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795087261798540900": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": 2,
+      "status": "COMPLETE",
+      "training_seconds": 2129.126509898808,
+      "prediction_seconds": 22.98365079984069,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795089416395573700": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": 3,
+      "status": "COMPLETE",
+      "training_seconds": 2112.9281468023546,
+      "prediction_seconds": 23.213722600135952,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795091556526117400": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": 4,
+      "status": "COMPLETE",
+      "training_seconds": 2100.8369722003117,
+      "prediction_seconds": 22.9842348000966,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795093711997431300": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2598.072219701018,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795096311655408400": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2530.13343449682,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795098843292772400": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2626.094366502017,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795101471396136900": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2610.3896334008314,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795104083327329700": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2638.3066926016472,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795106723187322200": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2544.1120803048834,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795109268806809600": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2529.460866593756,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795111799765617900": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2547.4288485995494,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795114349210437500": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2643.1311938003637,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795116994431309300": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": "full",
+      "status": "COMPLETE",
+      "training_seconds": 2631.750553302001,
+      "prediction_seconds": 0,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119663311352600": {
+      "config": "B0",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 15.184725100174546,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119678907017800": {
+      "config": "S",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.475677600130439,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119689811314400": {
+      "config": "P",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.277173799928278,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119700307233400": {
+      "config": "F",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.274654399603605,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119710781258700": {
+      "config": "O",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.79137169988826,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119721798734100": {
+      "config": "L",
+      "seed": 2026111201,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.150780700147152,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119732147384300": {
+      "config": "B0",
+      "seed": 2026111211,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.279813800007105,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119742651633200": {
+      "config": "B0",
+      "seed": 2026111221,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.123726999852806,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119752997424000": {
+      "config": "O",
+      "seed": 2026111211,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 10.802938600070775,
+      "reserved_seconds": 0,
+      "active_phase": null
+    },
+    "1795119763996381500": {
+      "config": "O",
+      "seed": 2026111221,
+      "fold": "confirmation_160_tta",
+      "status": "COMPLETE",
+      "training_seconds": 0,
+      "prediction_seconds": 9.921920699998736,
+      "reserved_seconds": 0,
+      "active_phase": null
+    }
+  }
+}

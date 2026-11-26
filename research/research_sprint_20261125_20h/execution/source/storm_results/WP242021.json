@@ -1,0 +1,49 @@
+{
+  "status": "READY",
+  "storm": "WP242021",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 94,
+  "passes": [
+    {
+      "status": "READY",
+      "storm": "WP242021",
+      "pass_id": "TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 94,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.npz",
+      "input_sha256": "147e448dfc91431d1f7ed6ef444dee0f2b8ef508e8cfe7162e3483bee6568cb4",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.npz",
+      "sealed_label_sha256": "6ef7d769b15e70e8c85f59553726bad5100263534c15ad3316bffc53e5e16e48",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.nc",
+      "raw_reference_sha256": "f466c41476482a3bff54a4c01a1cf3cf4b771f8907e7ad3d5fffe2ff3182c815",
+      "rows": 719,
+      "retained_support_ratio": 1.0,
+      "orbit": 43322,
+      "overpass_epoch": 1634127028.0,
+      "metadata": {
+        "wind_kt": 45.0,
+        "development_level": "TS",
+        "overpass_epoch": 1634127028.0,
+        "center_overpass_latlon": [
+          19.299999237060547,
+          109.66999816894531
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2021-10-13T11:50:00+00:00",
+        "2021-10-13T12:00:00+00:00",
+        "2021-10-13T12:10:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    }
+  ],
+  "issues": []
+}

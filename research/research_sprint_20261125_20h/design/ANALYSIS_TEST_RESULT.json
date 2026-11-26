@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "UTC": "2026-11-25T10:38:50.235895+00:00",
+  "checks": [
+    "Nested equal-pass/equal-storm weights, not pooled cells",
+    "Exact sign-flip enumeration, MC reproducibility/+1, all-zero null and Holm family",
+    "Bstar includes I, exact ties, MSE guards and rejection of partial matrix",
+    "New5% adoption/CI/MSE gate, no old.005 gate, signflip not substituted for gate",
+    "End-to-end pure statistics: ensembles, all five mechanisms, policy table and adoption",
+    "Authorization rejected before reference IO; saved blind-field extraction and support pooling",
+    "Real exposed20/35pass regression: all metrics exactly equal immutable prior evaluator"
+  ],
+  "real_regression_prediction_sha256": "9101e933784da8f60dd005bddbe2d6c9d19b5a8c26a407b744f0dcacd2ae2237",
+  "new_confirmation_labels_read": false,
+  "test_code_sha256": "b1f66ce1843670d4c00876a957335d77a79614f0563b359da08c2b76fea4b5eb",
+  "analysis_code_hashes": {
+    "evaluation_core.py": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7",
+    "reference_operators.py": "7d77a111b2948d02973f561bfd5a50749ff3aece20571bf568fb1def5335784e",
+    "select_development.py": "a06df9c74da25fe0bf140c7527c970e00d02183b2846169beff723d288ab7660",
+    "analyze_confirmation.py": "ab2acb9f89014ca115889f8f3fcc2370109ed5352db460081266aa22ab85e73a"
+  }
+}

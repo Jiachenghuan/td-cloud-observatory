@@ -1,0 +1,16 @@
+{
+  "status": "PASS_PRE_FIT_FAILURE_HANDLER_ONLY_REPAIR",
+  "UTC": "2026-11-25T11:48:32.446402+00:00",
+  "prior_code_lock_sha256": "aa3508ee93d6292f2f23ced0184904bbf415606486b6ccc99514113a23b8ee76",
+  "current_code_lock_sha256": "be10533b0103b7e67a42e9189bda8fa6fb68123206d7efed4ecad5598234aba5",
+  "prior_trainer_sha256": "f926182db1015e4ac806f07017db1dbb2cac586d750aae9634c57b5d182be453",
+  "current_trainer_sha256": "e71e5d421ba7e5626fd79ba36e64adf7960504f65f0d8234478476644565cebd",
+  "all_functions_imports_and_main_computation_text_identical": true,
+  "other_locked_code_hashes_unchanged": true,
+  "change": "Exception wrapper now writes unique FAILURE timestamp receipt and writes RESULT only when neither RESULT nor PSEUDO_LOCK already exists; completed/committed artifacts are preserved.",
+  "diff": "--- fit_spatial_teacher_pre_guard_repair.py\n+++ fit_spatial_teacher.py\n@@ -90,4 +90,7 @@\n if __name__=='__main__':\n     try:main()\n     except Exception as error:\n-        OUT.mkdir(exist_ok=True);save(OUT/'RESULT.json',dict(status='INCOMPLETE_BUDGET_FAILURE' if isinstance(error,BudgetFailure) else 'INCOMPLETE_INTEGRITY_FAILURE',error=repr(error),traceback=traceback.format_exc(),progress=STATE,GPU_queue_wall_seconds=0 if START is None else time.perf_counter()-START,new_confirmation_labels_read=False));raise\n+        OUT.mkdir(exist_ok=True);failure=dict(status='INCOMPLETE_BUDGET_FAILURE' if isinstance(error,BudgetFailure) else 'INCOMPLETE_INTEGRITY_FAILURE',error=repr(error),traceback=traceback.format_exc(),progress=STATE,GPU_queue_wall_seconds=0 if START is None else time.perf_counter()-START,new_confirmation_labels_read=False)\n+        save(OUT/f'FAILURE_{time.time_ns()}.json',failure)\n+        if not (OUT/'RESULT.json').exists() and not (OUT/'PSEUDO_LOCK.json').exists():save(OUT/'RESULT.json',failure)\n+        raise\n",
+  "spatial_training_lock_exists": false,
+  "spatial_pseudo_lock_exists": false,
+  "scientific_protocol_or_statistical_rules_changed": false,
+  "new_confirmation_labels_read": false
+}

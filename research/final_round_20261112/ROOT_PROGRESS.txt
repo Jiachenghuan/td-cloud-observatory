@@ -1,0 +1,61 @@
+2026-11-20 最后一轮实际完整结项。50CV/10full/10prediction、一次20storm新确认、设计独立复核、固定分层、文献最终主张审查、四幅固定图、最终HTML、598成员ZIP逐项SHA和解压副本主结果复算全部完成。最终B0三seed160tta；O相对G降0.2384%、CI跨零、p=.47417、未过采用门槛。总计37.787217GPUh。清理回收7.5272GiB。最终交付output/final_round_20261112/研究全景与最后一轮裁决.html、最后一轮研究证据.zip、FINAL_DELIVERY_AUDIT.json、FINAL_RESULT.json；delivery_complete=true。解压验证副本删除被自动审批blocked by policy，未重试，保留约0.736GiB并明确列入交付审计。所有角色无待办，不追加训练/新轮次。以下为完整历史过程，旧RUNNING条目不再代表当前状态。
+
+2026-11-20 04:40：科学分析全部完成，最终采用B0三seed160tta。主新20storm G B0=.03224697594/O=.03217009790，Δ=-.00007687803、CI[-.00209350299,.00217336575]、p=.4741697311，O四门槛只有MSE通过。原冻结分析/分层脚本执行一次，FINAL_STATISTICS SHA10e950da843babc423c56b167fd9ebd75b2ca15f4814643c4bb04d7ae937de35，STRATA SHA f5b697ffd47b7c77ab890ee216367c13a990b2684501ddf1dee34ecf54d6b5d0。文学主张复核已完成。四图已生成并肉眼审看，FINAL_CHAPTER与最终研究全景HTML已生成，浏览器检查320/390/768/1440与print均通过、无brokenlinks/JS错误，截图已审；历史lazy图片由QA显式decode正确处理。原工作区replay_published_primary.py已成功复算主要统计。接下来package_final_evidence.py打包、验证ZIP和从解压副本复算，最后外部FINAL_RESULT/delivery audit置完成；此时不可标完成。
+
+2026-11-19 21:10 最新：CV50/50全部完成，CV_MATRIX_COMPLETE SHA9962b1014f86a1484f161727f2b35ab8bc74c2f4d47530dfe2af5d6a7b8b70a6，十OOF逐一SHA/50PLAN锁通过（CV50_RESOURCE_AUDIT_20261119.json）。原恢复dispatcher450852已开始full_fits train，固定10fit，FULL_RUN_LOCK SHA4d5e8c43fcf2bc9ffcdb9fb17dd33eeda6304bd527ecfe537ceaa5ddf52f65b6，fullrunnerSHA9de225d32cb72bef708417cec056011c316b75fe86ac371c4835eada0f658d94。累计算费含失败预留30.62759h、40h余9.37241h，新C/F16.69GiB，C67.83/F28.35GiB。已唤醒设计岗完成三seed/ensemble开发稳健性独立审计，不改变B0/O160tta选择。所有新参考仍封存。总控等待CONFIRMATION_PREDICTIONS_LOCK，then run check_blind_predictions.py (CPU) and hash-bound unseal authorization to execution, reference once, then hash-bound analysis receipt to design, stats+strata, figures+chapter+HTML, evidence ZIP+replay+visualQA. No final deliverables yet.
+
+2026-11-19 15:03 最新：实际39/50 CV完成，B0第三seed fold4 epoch120，唯一恢复dispatcher450852继续，stderr空，无磁盘锁。首批30fold独立选择/成员/数值审计PASS，设计DEVELOPMENT_SELECTION_AUDIT SHA ed63a1af6adbb254dd2849b007f5693c6d95a760582202666a0c549b724c9170；B0/O均160_tta。B0二seed OOF已成。清理完整结束，SPACE_CLEANUP_FINAL.json明确累计8,082,291,642字节=7.5272GiB，由旧库无损压缩、早期影像LZX无损压缩及195个可重建pyc构成，逐文件SHA一致；不要按磁盘free变化冒充清理收益。C当前61.25GiB、F30.06GiB。所有新确认标签仍封存。总控functions长期监控cell98此前在等CV_MATRIX_COMPLETE，若中断可重建只读监控，绝不重复启动GPU。到50CV后唤醒设计独立重复稳定性审计，再10全fit/盲预测锁/ROOT_BLIND_PREDICTION_AUDIT/一次解封/分析/HTML+ZIP+QA。
+
+2026-11-19 09:23：首批实际30折完成，前5个OOF字节保全，MODEL_SELECTION_LOCK SHA 0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb，B0与O均160/tta，开发MSE守则达标。执行岗已唤醒设计岗独立审计36策略，20重复训练在唯一恢复队列继续，尚未打开新确认标签。计费约18.85 GPU小时、40h余额21.15h。C空间降至54.6GiB后，总控对早期data/Multiple_frames_*影像做可逆Windows LZX压缩；首个12份未压缩文件节约24,671,744字节，逐文件SHA校验并记录于LEGACY_IMAGE_LZX_UNCOMPRESSED_INPUTS.jsonl。先前普通NTFS样本收益低，LZX样本收益约18%。请以完成JSON判断实际节约量。
+
+2026-11-19 08:40 最新：首种子29/30已成，L fold4因CUDA显存不足中断。原dispatcher已退出，无磁盘锁。29fit及原5个模型OOF保全；旧L尝试训练1015.22s+预测7.28s+预留120s均计费，账本原样归档。恢复入口execution/recovery_20261119_oom/resume_pipeline.ps1在唯一隐藏PID450852下运行，只调用原冻结函数重跑L、聚合L并保持前5个OOF字节不变，再原冻结选择、重复和全量流程。新日志与启动回执在此recovery目录，取代11月18日旧PID/日志。新参考继续封存，待 MODEL_SELECTION_LOCK.json 立即唤醒设计岗作完整OOF审计。
+
+18:16 运行更新。六种配置的首折已全部完成，现6/50 CV并已进入B0折1。S重新训练2086.09秒、预测25.15秒，四份预测SHA已核验。复跑与被中断尝试的epoch40具有相同PLAN/行身份，概率非逐位一致，见RESUMED_S_CHECKPOINT_COMPARISON.json，不能声称训练可逐位复现；仅本次完整重跑纳入评选。FIRST_SIX_COST_FORECAST.json以六个实测首折、各fold及全量batch数估计选型所有8种组合总37.59—39.27 GPU小时（计入旧S，不含最终确认推理/非GPU I/O），40小时硬预算；保持原矩阵。训练C约67.53GiB、F约35.65GiB。早期影像试压12份的收益只有4224字节，已结束，保留原内容。package_final_evidence.py与replay_published_primary.py作为最终证据打包/复算脚本已准备；达到统计、图表、报告QA后再执行，未先运行或访问新参考。等待B0完整5fold和30fit/50fit/10full。
+
+2026-11-18T17:04:28.1906274+08:00 最近状态（以下11月12日条目为历史记录）— 真人于11月18日明确授权清理并继续。SPACE_CLEANUP_20261118.json：48份旧文件无损压缩逐文件SHA一致，另清理195项可重建字节码，合计节约1.28 GiB；完成时C盘78.13 GiB、F盘35.92 GiB。执行预检通过：4个完整fold、16份预测、原锁和封存成员核验，原暂停锁已按授权归档。恢复回执和日志在 execution/recovery_20261118，原单队列已运行、GPU_LEDGER显示S/2026111201/fold0新尝试有已用训练秒。下一里程碑6个初始fold0与预算估计，30个完整fold后独立选型审查。标签仅在所有预测冻结、总控审核之后统一解封。总控预先准备了只读check_blind_predictions.py用于复核所有模型/35个过境/预测与文件散列；达到完整预测锁后再运行。
+
+最后一轮唯一总控运行进度，2026-11-12 19:30 Asia/Shanghai
+
+总控：01a1ced0-2b64-7093-af9e-fa992e6682ba。授权已读取源线程真实人类消息；允许协调原三岗位，不创建新岗位。ROLES.json/CONTROL.json为角色登记。
+本轮未完成，不可发“启动了后台”当最终交付；须持续到固定实验、一次确认、统计、HTML和证据完成。
+当前硬条件：19:23:48本地Sfold0约ep43触发旧持久磁盘保护，C当时48.22GiB，latch SHA6d9cb023b8b2379e880d5c3e9d6467042d54340f5121e72859fc5f9f75dd827e，automatic_resume=false/explicit_human_resume_required=true。dispatcher session45291已exit1，未清锁、未重启。当前空间回到约63GiB也不能自动续跑。总控已通过request_user_input_async向真人集中询问“恢复本轮训练，保留原保护/保持暂停”，问题必须等锁后真实用户答复，elapsed/代理消息不算批准。不要再重复提问。执行岗待命，不应将此视为最终科学结果或本轮结束。
+恢复准备：execution/DISK_PAUSE_20261112T192348.json已保全4完整fold和S中断文件的逐文件hash归档；S旧尝试590.33训练秒+7.89预测秒，GPU ledger累计9401.78s保留。真人人类明确恢复后才归档/清latch、复验C50/F15/28GiB资源并重启dispatch_remaining.ps1，新session日志保留。原seed重跑S完整160，不恢复optimizer或更改代码；跳过B0/F/P/O4完整fit。MODEL_SELECTION_LOCK尚不存在，所以从--phase all恢复此时合法；若以后选择锁已存在须按下文targeted阶段恢复。
+
+已锁定：DECISION_001.txt + OPERATIONAL_BUDGET.json + design/EXPERIMENT_PROTOCOL.json，选择合同由SELECTION_AMENDMENT.json作最后一次盲态补充。
+六配置B0/S/P/F/O/L，共同22通道GPROF、lr3e-4、B2、160epoch、CP40/80/160与identity/D4。所有模型seed0五折，开发选择最强非pool基线B*=B0/S/P/L和候选F/O，冻结身份与epoch/TTA后各补两种子五折。基线先选B0，再S/P/L各policy须MSE≤1.02B0才参与最小G；精确G tie顺序B0,L,P,S。最多50CV折训练+10全量训练。计划36GPUh、4h工程恢复，合计40h；不是用户截止，不扩展新科学配置。
+基线池盲态修订审计2026-11-12T09:04:59.9143819Z：没有任何S/P/F/O/L预测，MODEL_SELECTION_LOCK不存在。B0fold0 CP40/80文件已生成，总控仅查看CP40分数。原protocol/TRAINING_LOCK/trainer保留字节；run_queue与独立selector须消费amendment并hash绑定，不能静默改锁。此后不再扩大池/规则。
+主确认采用候选和B*各3seed概率均值，历史fullcell-G为主；同支持G及footprint诊断不能替换主指标。均值MSE1.02守则，不是非劣效检验。实际改善门槛相对G10%且绝对.005且CI上界<0且MSE≤1.02；另列signflip统计优越。五机制比较Holm。未达全门槛最终保留B*，不自动追加下一轮。
+
+已完成真实数据与工程：
+1. V6已完成325CVfit/20新storm确认，只是科学未突破。旧20在本轮已暴露，可纳入107开发。
+2. 107已暴露storm/177pass/124105行的新共享银行全部完成，输入实际SHA、NC→Y支持重建、nativeID唯一类别、行身份审计PASS。C盘活动bank_local，F原bank暂备份。
+3. F为removable FAT32；原21.1GiB派生缓存四目录逐文件SHA迁移并junction保原路径完成，C约58GiB恢复。曾有自动approval拒绝释放F bank/junction删除，无具体原因，改复制校验C并保留F，不重试删除。
+4. C50/F15GiB free保护；F新增28GiB、网络charge20GiB。共享活动bank可占C2.4GiB且仍达保护；models/source继续F。
+5. 真实4pass GPU24步贯通PASS，稳定损失/极端logit梯度PASS；B4实测更慢近显存极限，统一B2。
+6. B0/F/P/O的fold0已完整完成160ep，全部finite/simplex/身份QA PASS。B0训练2120.20s+预测32.51s，160tta G=.0361925286/MSE=.0300636494；F训练2054.91s+预测33.70s，160tta G=.0345483590/MSE=.0291817068；P训练2144.50s+预测26.22s，160tta G=.0348038004/MSE=.0291455339；O训练2363.80s+预测27.73s，160tta G=.0352537238/MSE=.0290470873。F对B0约4.54%G改善，但对P额外很小（约.73%）；O首折组织项没有提高G。这些都仅单fold开发，不做方法选择/不据此改参。接下来S/Lfold0及各配置其余4fold。设计独立B0-40ep回归PASS。执行岗拥有唯一GPU队列。
+7. TRAINING_LOCK生成后有短暂非数值控制补丁造成trainerSHA漂移，总控发现；已归档两个版本+diff，并恢复原trainer字节级SHA8229ef250a8e594d235c05536fdbcef7c294156783f30b474f869b4a20c414f7；原锁不改、正在跑的fit不重启。TRAINING_LOCK_SUPPLEMENT.json绑定活动银行/审计及修复。shared_model与锁一致。
+8. 新确认已采集完成并exit0：20个全新storm/35pass/24334格、20full-DPR admissions、1个pass失败记录。FINAL_MANIFEST SHA60f8e151b84585a6263064dad252d105b64a48245a48e9c4f60ca080c9c24bf0，达到目标后停止采集，不扩样。执行CONFIRMATION_COHORT_METADATA_AUDIT与总控ROOT_CONFIRMATION_METADATA_AUDIT均PASS，旧155storm/236orbit/4264HSD对象无交集，35新orbit/624新HSD对象无跨storm重叠，候选顺序/三帧名义UTC正确。两个审计仅JSON，未开raw/label payload。目标SHA尚为producer封存证明；未运行的unseal_confirmation_reference.py已在np.load/h5py decode前独立重算每pass label与raw SHA并比对冻结manifest，只有全部预测冻后总控授权才调用。新cohort2016–2022，开发2016–2023；按storm独立且年份重叠。标签继续封存。
+9. 新确认排除155历史触及storm，设计最低112 target已暴露；额外5个缺时序但label暴露storm都已排除，76候选无混入。
+10. 盲法需准确：采集QC必读raw类别以构建并封存参考；训练/选型/统计未查看新target值或效果。新预测先只IR-only fine概率/fullcell，所有模型预测齐备冻结后统一解封分析；不要声称任何进程从未访问原始标签。
+
+独立根审查：
+CPU检查shared_model全支持恒等、单footprint整格恒等、Jensen≥0、±10000logit下loss20000且gradientL1=2，PASS。
+统计核心用全部124105行确定性非均匀simplex合成预测，与AST提取旧metrics回归：MSE/MAE/CE差0，G差2.78e-17、all4径向差5.55e-17。这是数值审查，不是研究模型效果。
+
+文献已完整交付literature/PRIORITY_CARDS.txt、A_IMPLEMENTATION_AND_BOUNDARY.txt、SUPPORT_AUDIT.json。路线只A，B微波教师已停止实施；新方法不是已知PSF或首创LLP，P/F仅改变有限拟合梯度，onehot零损失条件相同，不能用更低训练NLL证明性能。
+设计已有evaluation_core/reference_operators/select_development/analyze_confirmation等CLI，正在对齐盲态修订及独立审查。执行run_queue与full_fits.py已备，dispatch_remaining.ps1等待首fold RESULT且进程退出后串行30initial→20replicas→10full→IR-only输入转换/预测；不解封标签、不重复fold0。采集并行。
+
+总控交付准备：
+output/final_round_20261112/本轮前历史研究全景.html + PRE_ROUND_SNAPSHOT.json保存旧HTML和5个源hash，绝不覆盖旧证据。
+FIGURE_PLAN.json在新结果未知时固定：所有新storm主ΔG/meanCI、四类固定10bin校准、冻结采集前两个READY storm各首pass示例，不按误差挑选，只显示共同参考支持且不作未观测真值/2km声明。DELIVERY_RUNTIME.json记录已验证plot runtime：CPU_v1 Python3.12.14插入旧design/research_v6_10h/catboost_deps，可import matplotlib3.11.2/numpy2.3.5/Pillow13。GPUenv没有matplotlib/Playwright，勿改active训练env。Bundled Node/node_modules含playwright，可用本地Chrome做独立headless artifact QA。qa_final_report.cjs已准备，仅最终HTML存在后运行，查链接/图片/JS/320–1440布局/打印并截图，最后用view_image人工审图。可把包内实验JSON与最后外部交付标志分开；HTML QA与ZIP校验真正完成后才置delivery_complete=true。
+build_final_figures.py已按FIGURE_PLAN准备：仅FINAL_STATISTICS完成并匹配reference/prediction hash后运行；生成全部storm森林图、四类校准、两个固定scene的B13/参考/基线/候选4面板PNG。当前B13索引8、normalization×30+235与legacy train_scene_unet.mosaic实际代码核对，mask11/17；不手写科学分数。不提前运行/看新reference。
+research/final_round_20261112/build_final_report.py准备最终整合历史HTML+新chapter+最终result。科学分析完成后先给experiment_analysis_complete=true、confirmation_evaluated_once=true、final_model_choice、conclusion；仅允许pending_required_work含html_visual_QA/evidence_packaging/delivery_audit，delivery_complete此时false。全部交付检查完成后才设delivery_complete=true且pending_required_work=[]，重建会保持相同HTML正文。最终chapter需id="conclusion"，替换旧“尚未运行/下一轮假设”，保留1—9节历史并标V6，生成output/final_round_20261112/研究全景与最后一轮裁决.html。需要最后做浏览器视觉QA、全部证据/代码/预测/模型路径与hash、可复现入口和一次明确结论，不以再开下一轮结尾。
+
+设计统计已完成并锁：design/ANALYSIS_IMPLEMENTATION_LOCK.json SHA a9f142468f38f3edb9faf49d2d6744c7e4f0211825fa526ca65688160af56c3f；amendment SHA f1a1a9866fff8c0aba3000b475278e2aa48ea164ceb10eaff0ffce6cbe0b0ee6。十项CPU测试及合成端到端流程PASS，真实40ep独立审计PASS。接口design/ANALYSIS_INTERFACE.txt。设计岗可暂空闲，初始30fit完成唤醒做OOF审计，重复完成做稳定性审计，全部预测冻后总控授权一次解封再唤醒实际统计，不把准备完成当本轮完成。
+描述性质量分层已补齐并独立冻结：design/DESCRIPTIVE_STRATA_CONTRACT.json SHA81f846126854e7ead4fa0bf86ea5586c984c61a95d6c85ac39e565527de0151c；DESCRIPTIVE_STRATA_LOCK.json SHAe313f2f5ce7ebf4e349dfb28c239a2cf2d12d303427ca7338802142d4e9f360f。原分析锁未变。analyze_strata.py在原FINAL_STATISTICS及同授权/hash成立后，计算support完整格比例≥.9/<.9、coverage≥.2/<.2、nominal时间≤300/>300≤900/>900/缺失共8固定层；空层null/零计数，无新p值/CI/选择。时间是nearest600s名义帧对overpass_metadata/time代理，≤300按构造成立，不能冒称pixel/KuGMI ScanTime。全35pass时间表由设计独立核验成员/源JSON/hash，TIMING_METADATA_INTERFACE_AUDIT PASS。最终按STRATA_INTERFACE.txt随原授权统计一次计算。
+
+执行队列已调整：首个B0fold0结束且进程退出，再F/P/O/S/L fold0，后补所有配置fold1–4并汇总。QUEUE_LOCK绑定job顺序和amendment；部分结果不淘汰/改参。原trainer字节不改。后续50CV→10full→IR-only确认预测已dispatch等待，绝不自动解封。
+队列已实际接管F。另一次未加载的aggregation幂等控制补丁已撤回，run_queue恢复QUEUE_LOCK字节并归档diff/QUEUE_RESUME_RECEIPT，不改训练或选择数学。所有运行中冻结脚本不再改。恢复规则：若MODEL_SELECTION_LOCK存在，CV只用--phase repeats；CV_MATRIX_COMPLETE存在则直接续full_fits，避免重写已经绑定hash的initial OOF。不要从头--phase all重跑。
+
+后续：持续检查C侧TRAINING_PROGRESS.json/GPU_LEDGER.json及执行线程紧凑wait_threads，先确认首160checkpoint与后续自动串行队列；别重复启动。若工程故障修复到可公平评价，保留日志。6×5折完成后审查开发选择冻结，再重复/全fit/新确认预测/一次解封/统计/最终HTML。源采集若完成封存输入可先独立核验storm/orbit/HSD隔离与可用性，不能查看标签值/模型结果。
+2026-11-18 21:10：B0完整5fold的OOF_RESULT为COMPLETE_FIVE_FOLD_OOF，124105行，独立复算OOF.npz SHA匹配。全局10/50 CV，累计6.725 GPU小时，C67.06GiB/F35.00GiB。B0折1一段时间与桌面GPU应用共用，单epoch由13增至24秒，折3/4已回到约13秒；没有更改训练参数。下一主节点是30初始fold的MODEL_SELECTION_LOCK.json，需唤醒设计岗按原ANALYSIS_INTERFACE在新数据解封前完成独立OOF审计。

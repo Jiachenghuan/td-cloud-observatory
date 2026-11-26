@@ -1,0 +1,21 @@
+{
+  "status": "CONTROLLER_AUTHORIZED_FIXED_REFERENCE_EXTRACTION",
+  "UTC": "2026-11-25T13:01:12.461452+00:00",
+  "reference_extraction_authorized": true,
+  "authorized_by_controller": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "model_selection_label_exposure_before_prediction_lock": false,
+  "acquisition_QC_label_access": true,
+  "root_blind_payload_audit_sha256": "f4be9919c8954c1848bd5fd28a329c37169d47fb275563513efc54b27a555098",
+  "source_of_authority": "Human-authorized final research task; fixed analysis and all required predictions/terminal exploration verified by controller",
+  "predictions_lock_sha256": "1a11a26a4dc0c662fd91039ed848efc7584272e122ffd9abbf5e728be3143dc4",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "analysis_implementation_lock_sha256": "3a62ba4dcf43af5952aa5e77a03273dd871eca6476b061b0c860a2d30f583e59",
+  "input_ready_sha256": "a7552c213fad480b6a42ae3612c6c09230eddcb9e4c5277ffa139516a9ad3c00",
+  "source_manifest_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "source_plan_sha256": "0339a3e1601b988f5c56506cb7f16502ffc557d6dfb6f9b18fe400afcc0bd510",
+  "reference_extractor_sha256": "24a63da549f8d9a43e03a7b30349848ce5a8a5b94072a0bd6391868bfdf234e3",
+  "grid_operator_sha256": "5e61c12c13ecbea6312c0f111ad9dfad89209d76f9917123175c7cf64507b5a4",
+  "spatial_exploration_predictions_lock_sha256": "7f9cae0a8ebc25120f364d977fca435c1a19bae928bdb07c01ee14464a4a0c32",
+  "spatial_exploration_implementation_lock_sha256": "ef0be4db508fe2c62e939668623405fd8e56bde1bd3273fcc3086d957f8a22b8",
+  "spatial_exploration_decision_sha256": "c3a43c1a04aca83fa5292a4b94d9884c72d6a186af42b05ee738588dfa45de78"
+}

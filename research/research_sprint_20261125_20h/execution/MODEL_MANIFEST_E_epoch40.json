@@ -1,0 +1,47 @@
+{
+  "status": "FROZEN_RESEARCH_COMPARISON_ENSEMBLE",
+  "choice": {
+    "config": "E",
+    "epoch": 40,
+    "tta": "tta",
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ]
+  },
+  "models": [
+    {
+      "seed": 2026111201,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111201/MODEL_epoch40.pt",
+      "checkpoint_sha256": "f9b0e42649f6fb3e86cf128091ff19a3725231837cc693a991aa7d3297d7868c",
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2026111211,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111211/MODEL_epoch40.pt",
+      "checkpoint_sha256": "b22cbf44b2b316eef082b0968931b9fe2c321047d13b6d281aa087e86c181ad1",
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2026111221,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111221/MODEL_epoch40.pt",
+      "checkpoint_sha256": "fccc9e6a7aa902d911f357564c53f74fdbdee5acbe8bce8d3840e88465e8a248",
+      "weight": 0.3333333333333333
+    }
+  ],
+  "is_project_default": true,
+  "exploratory": false,
+  "input_contract_sha256": "8042544e9916d06d36f7e4393f13e548d55e7535f16b9e369207b44c7e138103",
+  "inference_code_sha256": "775c1274b00a05361cebcf7bacd4764ac2215d536753d0e7c672bd79996d33b8",
+  "core_predictions_lock_sha256": "1a11a26a4dc0c662fd91039ed848efc7584272e122ffd9abbf5e728be3143dc4",
+  "classes": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "input_channels": 22,
+  "output_cell_km": 16,
+  "scope": "All frozen ensembles are exposed for research comparison. The default remains governed solely by ADOPTED_MODEL_MANIFEST; catalog membership is not adoption or evidence of superiority."
+}

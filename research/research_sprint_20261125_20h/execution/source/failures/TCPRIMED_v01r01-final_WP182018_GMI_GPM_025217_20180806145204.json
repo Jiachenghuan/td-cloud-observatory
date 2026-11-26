@@ -1,0 +1,8 @@
+{
+  "storm": "WP182018",
+  "allocation": "sealed_external_test",
+  "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025217_20180806145204",
+  "file_order": 0,
+  "error": "ValueError('Missing exact4band history/current source; no substitution')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\acquire_pairs.py\", line 192, in main\n    if not all(p['exact_fourband_available'] for p in plans):raise ValueError('Missing exact4band history/current source; no substitution')\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Missing exact4band history/current source; no substitution\n"
+}

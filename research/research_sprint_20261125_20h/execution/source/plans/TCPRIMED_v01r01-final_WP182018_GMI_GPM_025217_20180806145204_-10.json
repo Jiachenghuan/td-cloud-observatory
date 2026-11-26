@@ -1,0 +1,15 @@
+{
+  "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025217_20180806145204",
+  "storm": "WP182018",
+  "allocation": "sealed_external_test",
+  "offset_minutes": -10,
+  "nominal_UTC": "2018-08-06T14:40:00+00:00",
+  "needed_segments": [
+    3,
+    4
+  ],
+  "objects": [],
+  "exact_fourband_available": false,
+  "listing_URL": "https://noaa-himawari8.s3.amazonaws.com/?list-type=2&prefix=AHI-L1b-FLDK%2F2018%2F08%2F06%2F1440%2F&max-keys=1000",
+  "listing_sha256": "2c589e3ca76069a01e7dad96b8f935f420ef310bf3786d7a54928521555922ca"
+}

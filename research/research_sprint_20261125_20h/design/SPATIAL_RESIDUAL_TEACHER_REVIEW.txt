@@ -1,0 +1,35 @@
+Status: DESIGN REVIEW ONLY; no GPU authorization, no new fit, no primary-analysis amendment.
+
+Decision
+One bounded spatial residual-teacher probe is scientifically defensible. It differs materially from the failed27-summary probe: the residual may use spatial IR patterns that mean/std summaries discard, while a frozen PMW base and a zero-initialized final head provide a nested starting model. The modest historical teacher G gap leaves uncertain room for gains; this is an exploratory transfer hypothesis, not an expected breakthrough or a reason to expand into a grid.
+
+Central theoretical restriction
+Passing the entire22x520x520 tensor does not by itself make each output depend on the entire IR field. Three3x3 stride2 convolutions have a15-input-pixel receptive field, about30km at2km input spacing. That is a local spatial-IR residual, not broad storm-organization conditioning. Freeze the actual kernels, strides, padding, dilation and any context branch before fitting and state the resulting receptive field. If only three small convolutions are used, narrow the motivation accordingly. If wider storm context is essential, choose one fixed context design before fitting, not after looking at OOF scores.
+
+The population identity E[E(Y|M,IR)|IR]=E(Y|IR) requires an ideal teacher conditioned on the same complete IR information under the same joint distribution. Finite capacity, regularization, calibration, local receptive fields and D-to-extension shift remain approximation/transport limitations. A full tensor input is not a proof that these assumptions hold. Do not write 'projection bias removed' or 'transfer guaranteed'.
+
+Mandatory isolation
+Use exactly each formal teacher's existing fit/calibration/heldout storm lists. The frozen PMW model and its28-feature normalization must be that fold's FIT-only model, not an ensemble containing a teacher trained on the target storm. Obtain base logits before its old temperature; add the residual, then refit exactly one scalar temperature using that fold's unchanged calibration storms. Never train the residual on calibration or heldout labels. All residual CNN weights start from scratch with fixed fold seed; no full107 B0 or crossfold CNN features.
+
+Input transforms use deterministic original IR scaling, or any learned moments estimated only on FIT storms. Batch normalization, if used, must never update on calibration or heldout scenes; avoid test-time adaptation. Match source pass/storm/class ordering and original D/extension masks exactly. No support filtering driven by residual predictions, IR texture, missingness or teacher confidence. Original teacher targets and storm/pass/cell weights remain unchanged.
+
+Minimum numerical lock
+Before the first fit: exact architecture and receptive field, initialization, optimizer/lr schedule/weight decay, batch size,50fixed epochs (or one chosen fixed alternative), precision, gradient clipping, seeds, normalization, training augmentation, prediction averaging, bounded T algorithm, parameter count and a hard compute deadline. Freeze base checkpoint and code hashes. No checkpoint selection or early stopping from calibration/OOF results. If D4 is used, document identical transformations of IR geometry vectors, base-logit maps, targets and D/ext masks. Never rotate only one branch.
+
+At zero residual, the UNCALIBRATED combined logits/probabilities must reproduce the base exactly. Adding a fresh temperature later can change calibrated predictions even with zero residual; separate those effects when reporting. Base weights remain unchanged and hashed after every fit.
+
+Budget and trigger
+Keep core12 student fits and all27 development predictions first in the sole GPU queue. A bounded speed estimate may establish that the five small teacher fits fit within a prespecified wall/GPU cap without threatening acquisition, confirmation or final3h reserve. Controller must authorize that cap before any start; this review itself authorizes no GPU work.
+
+Freeze the development Bstar/E choices from the complete core before a possible J student. Any trigger is an exploratory resource-allocation rule, not an additional confirmatory acceptance gate. Define 'core E did not beat Bstar' precisely (e.g. E's locked development G>=Bstar G, or failed its frozen MSE guard), and 'teacher not worse' against the fixed calibrated PMW teacher on identical D support using the same storm-macro G and MSE. Avoid vague rounding-dependent ties; specify the numerical tolerance once.
+
+Merely unchanged teacher scores are not affirmative evidence that the spatial branch helps: a nearly zero residual can satisfy non-worsening. Report the actual probability/logit changes and separate newly fitted temperature from residual contribution. An accuracy-neutral but materially IR-dependent teacher could still be a legitimate one-shot transfer experiment; teacher accuracy alone does not predict distillation benefit. Do not invent a favorable trigger after seeing the probe.
+
+If the controller activates J, it consumes the single reserved three-student exploration slot: same three original B0 warm starts,40epochs,optimizer,batches,D4,CE and E's D/ext masks/.25+.25KD; only teacher probabilities change. No further lambda/architecture/checkpoint search. Prefer fixed40epoch J for a clean secondary comparison; if20/40 selection is desired, its exposed-development rule must be frozen before J training and disclosed.
+
+Claims and reporting
+The same original107 OOF labels have already been consulted for the PMW and27-summary probes, so they are reused exploratory development evidence for teacher architecture decisions, not a new independent validation cohort. Each produced pseudo-target can still be strictly storm-cross-fitted; distinguish that leakage property from the optimistic architecture-selection evaluation.
+
+Report both the failed Joint55 and spatial probe, total teacher and student compute, all five fold partitions, before/after base hashes, per-fold/per-storm G/MSE/CE/class errors and calibration, residual magnitude, calibrated versus uncalibrated outputs, D/extension predicted composition/entropy and support shift. Do not report only the best fold or favorable metric. No new inferential family for these training-domain diagnostics.
+
+If J exists, freeze its model/policy/probability hashes and a separate descriptive-analysis supplement before opening fresh references. J never enters Bstar or replaces E. Preserve the primary E-versus-Bstar decision and existing five Holm comparisons byte-for-byte. Report J versus E and frozen Bstar as explicitly exploratory on the same new storms, with paired descriptive uncertainty only; no unadjusted 'confirmed improvement' claim. No decision based on fresh scores changes acquisition, candidate, checkpoint or main family.

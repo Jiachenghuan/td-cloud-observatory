@@ -1,0 +1,12 @@
+{
+  "status": "DELIVERY_VALIDATION_ONLY",
+  "UTC": "2026-11-25T12:42:42Z",
+  "destination": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\reproductions\\sprint_student_validation",
+  "adapter_sha256": "32e1951f5a60ce1656a382a78111d7b2b453f1e8dbf52b9b63ffba19bb759d93",
+  "core_queue_sha256": "27e0ac8efb4306bd239add4d036e83251b6974d12e435445c6bd7c0742ec3000",
+  "blind_queue_sha256": "11b52cbd9315715289d4fe49a8a9cecf4a57de01214b812ba0eecd17a40e9be4",
+  "config": "I",
+  "seed": 2026111201,
+  "method_selection_or_statistics_changed": false,
+  "scope": "Explicit controller-requested separate reproduction directory outside archived research; all validation receipts kept in sprint execution"
+}

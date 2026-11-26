@@ -1,0 +1,47 @@
+空间残差教师与J：独立次级流程
+
+主协议/选择/数值代码和既有Holm5不改。解释和精确结构见两份SPATIAL_*PROTOCOL.json。
+运行环境同ANALYSIS_INTERFACE.txt，所有分析是CPU，只有execution管理GPU队列。
+
+1. 教师输出
+execution/teacher_spatial_probe/PSEUDO_LOCK.json必须status=READY_CROSSFITTED_SPATIAL_RESIDUAL、complete_folds=5、epochs=50、new_confirmation_labels_read=false，绑定protocol_sha256、base_teacher_lock_sha256、file_sha256、training_lock_sha256。
+每折TEACHER_foldN.json含原顺序的fit_storms/calibration_storms/heldout_storms、temperature和checkpoint_sha256；对应pt只包含该fold从头训练残差模型及必要元数据。
+PSEUDO.npz必须含prob(default joint-newT)、joint_raw_prob、joint_originalT_prob、pmw_raw_prob、pmw_originalT_prob、residual_logits，各[N,4,65,65]；以及原样D/extension/feature_valid/teacher_target/storm/pass_id/class_order。
+教师超时/完整性失败而无PSEUDO_LOCK时，RESULT.json须明确status=INCOMPLETE_BUDGET_FAILURE或INCOMPLETE_INTEGRITY_FAILURE；记录失败、实际预算和部分产物，不伪造完整50epoch。
+
+2. 精确触发
+等冻结DEVELOPMENT_SELECTION.json和完整教师后：
+  design/analyze_spatial_exploration.py decide
+产生design/SPATIAL_EXPLORATION_DECISION.json。queue只消费已验证hash的trigger_J。
+四个基本Boolean、两个gate、所有数值和1e-8容差完整记录；不增加“必须更改多少概率”等额外门槛。零/极小残差只报告，不擅自改Root触发规则。
+J不存在时不生成虚构性能；完整性失败与科学触发为false分别标识。
+
+3. J开发结果
+触发后3seed同B0起点40epoch，保存models/J/seed.../MODEL_epoch40.pt。
+开发预测沿已有development_predictions/J/seed.../PRED_epoch40.npz和sidecar。
+  design/analyze_spatial_exploration.py development
+产生SPATIAL_EXPLORATION_DEVELOPMENT.json，不做任何选择，不据开发结果取消/跳过新确认预测。
+
+4. 盲锁与解封顺序
+先按原接口冻结design/CONFIRMATION_PREDICTIONS_LOCK.json，只含core条目，禁止塞J进去。
+J盲预测沿confirmation_predictions/J/seed.../PRED_epoch40.npz及原sidecar。
+  design/analyze_spatial_exploration.py freeze-predictions
+产生SPATIAL_EXPLORATION_PREDICTIONS_LOCK.json（companion lock）。触发则要求全部3J和J开发报告齐全；未触发则记录终态和空prediction列表。
+Root提取授权前须检查此companion及其触发决定。若J执行中出现预算/工程失败，必须保留失败并由Root在解封前明确关闭不完整分支；不能悄悄用1或2seed当作3seed，不可隐去失败。此异常不允许自动重试新配置。
+
+5. Root分析授权附加字段
+在原ANALYSIS_INTERFACE必需字段外，再加：
+  spatial_exploration_analysis_authorized: true
+  spatial_exploration_predictions_lock_sha256: companion锁hash
+  spatial_exploration_implementation_lock_sha256: SPATIAL_EXPLORATION_IMPLEMENTATION_LOCK.json hash
+  spatial_exploration_decision_sha256: SPATIAL_EXPLORATION_DECISION.json hash
+参考提取授权也记录companionhash，Root先核对后解封；原提取脚本可忽略额外字段但Root门禁不能跳过。
+
+6. 次级分析
+  design/analyze_spatial_exploration.py analyze --reference <同一新REFERENCE> --unseal-receipt <Root授权>
+先校验companion授权再接触reference；未触发时无需读取reference即输出无J说明。
+触发且完整时输出SPATIAL_EXPLORATION_STATISTICS.json，J40−E40、J40−Bstar，固定3seed概率均值、相同storm/pass/cell/ring、10万storm bootstrap描述性CI、各类/形状幅度/校准/observed-support/逐seed。
+没有p值、Holm增加、adoption或superiority标记；FINAL_STATISTICS.json不改。
+
+验证
+SPATIAL_EXPLORATION_TEST_RESULT.json覆盖精确trigger边界、所有版本和分区/hash、未触发不读参考、无授权拒绝、教师篡改拒绝、以及完整合成J三seed开发→companion盲锁→授权分析→复跑。全部参考仅design临时目录合成夹具，未读取新确认数据。

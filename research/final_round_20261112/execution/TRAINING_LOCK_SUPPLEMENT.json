@@ -1,0 +1,12 @@
+{
+  "status": "RESTORED_BYTE_EXACT_FROZEN_TRAINER_NO_RESTART_NO_NUMERICAL_CHANGE",
+  "frozen_trainer_sha256": "8229ef250a8e594d235c05536fdbcef7c294156783f30b474f869b4a20c414f7",
+  "transient_control_patch_sha256": "83808da956859a6951fe3df8d0f1ce3fbfc67da932818ad4331995778c7f05ec",
+  "original_lock_sha256": "28230e56092156ca8c3ca11ac44bd5ef121f9771f956bb29a6ed139b35913765",
+  "original_lock_unchanged": true,
+  "active_bank_absolute_path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\final_round_20261112\\execution\\bank_local",
+  "bank_validation_sha256": "f5f46ed2d4a5ef9f2864f0f0b4209ea821b3a2d500f83a0b1c9064fb4a86bf27",
+  "repair": "Restored frozen script byte-for-byte. Transient patch only added bank validation hash and active bank path fields to freeze/resume checks, after first fit had loaded frozen code. No training, loss, augmentation, optimization or predictions changed.",
+  "diff_file": "research\\final_round_20261112\\execution\\code_archive\\CONTROL_PATCH.diff",
+  "running_fit_restarted": false
+}

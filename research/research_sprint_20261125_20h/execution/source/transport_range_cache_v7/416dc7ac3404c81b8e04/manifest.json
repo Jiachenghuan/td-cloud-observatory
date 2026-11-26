@@ -1,0 +1,20 @@
+{
+  "key": "AHI-L1b-FLDK/2022/08/27/1240/HS_H08_20220827_1240_B08_FLDK_R20_S0310.DAT.bz2",
+  "size": 1166982,
+  "ETag": "\"e9375f5a9ed82257989a45f57e1accd9\"",
+  "prefix_file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\416dc7ac3404c81b8e04\\prefix_1795605283454106300.bin",
+  "prefix_bytes": 0,
+  "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "chunks": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\416dc7ac3404c81b8e04\\0_1048575.part"
+    },
+    {
+      "start": 1048576,
+      "end": 1166981,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\416dc7ac3404c81b8e04\\1048576_1166981.part"
+    }
+  ]
+}

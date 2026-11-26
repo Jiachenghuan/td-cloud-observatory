@@ -1,0 +1,129 @@
+{
+  "experiment_analysis_complete": true,
+  "confirmation_evaluated_once": true,
+  "final_model_choice": {
+    "config": "B0",
+    "epoch": 160,
+    "tta": "tta",
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "ensemble": "equal probability mean",
+    "candidate_adopted": false,
+    "rule": "Adopt candidate only when all prespecified practical gates pass; otherwise retain development-selected stronger B_star"
+  },
+  "conclusion": "最后一轮已完成。候选O在20个新风暴上未达到预设采用门槛，最终保留B0的三种子概率平均模型。",
+  "primary_comparison": {
+    "mean_difference": -7.687803486607203e-05,
+    "CI95": [
+      -0.002093502987546362,
+      0.0021733657545416965
+    ],
+    "replicates": 100000,
+    "seed": 2026111205,
+    "unit": "paired storm",
+    "method": "percentile bootstrap",
+    "storms": [
+      "WP012018",
+      "WP012021",
+      "WP042017",
+      "WP042021",
+      "WP062019",
+      "WP082021",
+      "WP102016",
+      "WP102020",
+      "WP112020",
+      "WP122019",
+      "WP152016",
+      "WP162022",
+      "WP172019",
+      "WP172022",
+      "WP182022",
+      "WP232017",
+      "WP262020",
+      "WP262022",
+      "WP272016",
+      "WP362018"
+    ],
+    "n_storms": 20,
+    "candidate_G": 0.03217009790446179,
+    "baseline_G": 0.03224697593932786,
+    "relative_G_reduction": 0.0023840385842912593,
+    "candidate_MSE": 0.027107615632377968,
+    "baseline_MSE": 0.027177162593109462,
+    "MSE_ratio": 0.9974409778617166,
+    "storms_improved": 11,
+    "storm_differences": [
+      -0.0016362903273207524,
+      -0.0007407633945395661,
+      0.00024842942639960106,
+      0.003549254541640446,
+      0.0003469284269817241,
+      -0.005029538957391062,
+      -0.002228796627375622,
+      -0.007933245817485418,
+      0.0017652432636185468,
+      -0.0013743610425964725,
+      0.0021859382330245355,
+      -0.0058994981075913035,
+      0.0070414136483125875,
+      -0.00018078445479560376,
+      0.001998414656928755,
+      -0.0018572611220249793,
+      -0.00650880660843188,
+      0.003111928865117696,
+      -0.0026503150261953864,
+      0.014254549726402714
+    ],
+    "signflip": {
+      "p_value": 0.4741697311401367,
+      "alternative": "lower",
+      "method": "exact paired sign flip",
+      "draws": 1048576,
+      "seed": null,
+      "assumption": "Paired sign exchangeability under the null"
+    },
+    "practical_gate": {
+      "relative_G": false,
+      "absolute_G": false,
+      "CI": false,
+      "MSE": true,
+      "all": false
+    },
+    "statistical_superiority": false,
+    "statistical_components": {
+      "G_CI_upper_below_zero": false,
+      "one_sided_signflip_p_below_005": false
+    },
+    "paired_MSE_difference": {
+      "mean_difference": -6.95469607315021e-05,
+      "CI95": [
+        -0.0009992762671343003,
+        0.001065148903732082
+      ],
+      "replicates": 100000,
+      "seed": 2026111205,
+      "unit": "paired storm",
+      "method": "percentile bootstrap"
+    },
+    "MSE_guard_interpretation": "The1.02 ratio is a prespecified mean-performance guard, not a completed statistical noninferiority test; MSE difference CI is descriptive.",
+    "not_a_novelty_or_publication_verdict": true
+  },
+  "completed_cv_fits": 50,
+  "completed_full_fits": 10,
+  "new_storms": 20,
+  "new_passes": 35,
+  "new_cells": 24334,
+  "compute_charged_GPU_hours": 37.787217087915636,
+  "reclaimed_GiB": 7.527220660820603,
+  "statistics_sha256": "10e950da843babc423c56b167fd9ebd75b2ca15f4814643c4bb04d7ae937de35",
+  "limitations": [
+    "20 independent storms within years overlapping development",
+    "Two historical interrupted fits were rerun with their original seeds",
+    "GPU training was not bitwise deterministic",
+    "Mechanism inference uses a single matched seed and Holm correction"
+  ],
+  "scientific_conclusion": "No established practical advantage of O over B0; retain B0. Fixed round complete."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_INDEPENDENT_TEACHER_REPLAY",
+  "results": {
+    "PMW": {
+      "G": 0.014178190523045059,
+      "MSE": 0.007939899238702591,
+      "CE": 0.27245392262240026,
+      "storms": 107,
+      "passes": 177
+    },
+    "IR": {
+      "G": 0.03589352684133302,
+      "MSE": 0.02773627657994853,
+      "CE": 0.44048381511998685,
+      "storms": 107,
+      "passes": 177
+    }
+  },
+  "design_evaluator_imported": false,
+  "new_confirmation_read": false,
+  "replay_code_sha256": "0a2ff2aef63346fc92557725d1fec4bfd36d1fdc91f04c98a2039d272653a17b"
+}

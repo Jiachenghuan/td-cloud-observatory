@@ -1,0 +1,58 @@
+{
+  "controller_thread": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "source_thread": "01a187d6-bd5e-79c2-8059-107e9c866faf",
+  "status": "COMPLETE_FINAL_ROUND",
+  "pause_evidence": "execution/DISK_PAUSE_20261112T192348.json; historical latch archived at execution/recovery_20261118/PAUSED_DISK_LATCH_20261112T192348.json",
+  "live_training_state": "execution/TRAINING_PROGRESS.json",
+  "live_gpu_ledger": "execution/GPU_LEDGER.json",
+  "selection_supplement": "SELECTION_AMENDMENT.json: strongest admissible non-pooling-first baseline among B0/S/P/L; candidate F/O; no budget/model expansion",
+  "roles": {
+    "literature": "01a187d5-507b-7c12-88b3-3350786a308f",
+    "design_analysis": "01a187d5-9efa-7773-a342-328d3743965c",
+    "execution": "01a187d5-f808-7562-816d-7efb890d74ac"
+  },
+  "hostId": "local",
+  "human_authorization_verified": "Read source thread latest real user message 01a1cecd-5485-7e90-8cd1-e8dfdc881823 on 2026-11-12.",
+  "gpu_policy": "Execution role owns GPU queue; one formal job at a time; no duplicate launches.",
+  "initial_resources": {
+    "gpu": "RTX 5070 12 GiB, no Python training process",
+    "C_free_GiB": 39.157,
+    "F_free_GiB": 64.355
+  },
+  "disk_policy": "Maintain existing 50 GiB C-drive guard for GPU, downloads, input restoration and bulk cache writes. Resolve storage before those actions; do not bypass training GATE/latches. Tiny control documents, audit receipts and source code each role <=5 MiB can be written while remediation proceeds. Preserve raw data, models, predictions and negative evidence. F scratch keeps >=15 GiB; new combined scratch allocation <=28 GiB after migration.",
+  "completion": "Complete finite new method and matched baselines/ablations/repeats, one frozen confirmation, statistical adjudication, updated final HTML and evidence. No automatic next round.",
+  "budget": "OPERATIONAL_BUDGET.json:6configs,50CVfoldfits,10fullfits,max160epochs,batch2;36GPUh planned plus4h engineering reserve,no extra scientific search;28GiB new scratch,C50/F15GiB floors. User has not imposed a10hour cap.",
+  "resume": {
+    "user_message": "01a1eddf-418e-7882-9c0e-e2d06f7d0509",
+    "receipt": "execution/recovery_20261118/RESUME_LAUNCH_RECEIPT.json",
+    "authorization": "execution/recovery_20261118/RESUME_AUTHORIZATION.json",
+    "cleanup": "SPACE_CLEANUP_20261118.json",
+    "queue_log": "execution/recovery_20261118/dispatch.stdout.log"
+  },
+  "latest_dispatch": {
+    "folder": "execution/recovery_20261119_oom",
+    "launch": "execution/recovery_20261119_oom/LAUNCH_RECEIPT.json",
+    "pid": 450852,
+    "task": "L seed2026111201 fold4, then repeats/full/predict",
+    "failure": "execution/QUEUE_FAILURE_1795048474616064800.json",
+    "previous_complete": 29
+  },
+  "selection_sha256": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+  "final_model_choice": {
+    "config": "B0",
+    "epoch": 160,
+    "tta": "tta",
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "ensemble": "equal probability mean",
+    "candidate_adopted": false,
+    "rule": "Adopt candidate only when all prespecified practical gates pass; otherwise retain development-selected stronger B_star"
+  },
+  "delivery_complete": true,
+  "pending_required_work": [],
+  "final_report": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\output\\final_round_20261112\\研究全景与最后一轮裁决.html",
+  "final_audit": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\output\\final_round_20261112\\FINAL_DELIVERY_AUDIT.json"
+}

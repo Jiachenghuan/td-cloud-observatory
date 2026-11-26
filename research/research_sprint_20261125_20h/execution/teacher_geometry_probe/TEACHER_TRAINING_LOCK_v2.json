@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_DESCRIPTIVE_GEOMETRY_PROBE",
+  "protocol_sha256": "4fca5d5328731177a1bf6079a203a93ed49cc09001ac4798c27e397d10274efd",
+  "contract_sha256": "54acd83a71a685c838eabbd8a353ef78a913ed5274674f0eac6e38a5fea0ff55",
+  "feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+  "supplement_sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e",
+  "feature_lock_sha256": "799f63d9043fd8bd82cab9d975427a9fce172361443237e54c2d1f37bf439d7b",
+  "teacher_code_sha256": "bb2af7eb2ef0060cd434371edb57ffe0187c79e9dbdbeb18af9fecf2b0cadf98",
+  "feature_code_sha256": "ae15dcfbb1c282ce1928e45b6a523198c039d1e7cdde5517b7e5eab5b0ad808b",
+  "folds_sha256": "d736b8e5ea9da321ed254bdf8d7de6d844693c31229efdc779e357d8d2d14b27",
+  "epochs": 200,
+  "batch": 4096,
+  "seed": 2026112501
+}

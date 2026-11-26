@@ -1,0 +1,31 @@
+{
+  "status": "READY_FOR_TEACHER",
+  "S1_center_tolerance_km": 8,
+  "S2_center_tolerance_km": 8,
+  "DPR_clock_seconds": 180,
+  "nominal_AHI_clock_seconds": 900,
+  "min_queries": 52,
+  "feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+  "audit_sha256": "6b67ec712bdaeaf3be875a73f73be6ad9c0b96342f41ebc84c3b0a3f36179373",
+  "builder_sha256": "ae15dcfbb1c282ce1928e45b6a523198c039d1e7cdde5517b7e5eab5b0ad808b",
+  "supplement_sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e",
+  "D_cell_quantiles": [
+    162.0,
+    603.0,
+    754.0,
+    850.0,
+    951.0
+  ],
+  "extension_cell_quantiles": [
+    934.0,
+    1054.0,
+    1204.0,
+    1473.0,
+    1756.0
+  ],
+  "passes_D_below10": 0,
+  "passes_extension_below10": 0,
+  "original_class_mapping_mismatches": 0,
+  "geometry_repair_before_teacher_fit": true,
+  "no_confirmation_labels_read": true
+}

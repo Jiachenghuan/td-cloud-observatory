@@ -1,0 +1,10 @@
+{
+  "config": "C",
+  "seed": 2026111211,
+  "lock_sha256": "e57496c7337dc1bf94efdb53e31b6d9cf8bf4c70dfdf5e9d924f264f90190dbf",
+  "teacher_lock_sha256": null,
+  "input_channels": 22,
+  "training_storms": 107,
+  "training_passes": 177,
+  "validation_used_for_updates": false
+}

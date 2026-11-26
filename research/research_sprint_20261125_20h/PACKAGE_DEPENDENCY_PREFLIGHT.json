@@ -1,0 +1,49 @@
+{
+  "status": "PREFINAL_ALLOWLIST_AND_PATHS_VERIFIED",
+  "files": 10595,
+  "current_uncompressed_bytes": 4221248203,
+  "note": "Current snapshot only; remaining models, predictions, references and final artifacts pending.",
+  "largest": [
+    {
+      "path": "research/final_round_20261112/execution/bank_local/X.npy",
+      "bytes": 2171169920
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/development_bank/X.npy",
+      "bytes": 429327488
+    },
+    {
+      "path": "research/final_round_20261112/execution/bank_local/NID.npy",
+      "bytes": 191443328
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/FEATURES.npz",
+      "bytes": 50016549
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher_joint_probe/IR_SUMMARIES.npz",
+      "bytes": 48444379
+    },
+    {
+      "path": "research/final_round_20261112/execution/bank_local/NC.npy",
+      "bytes": 47860928
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/checkpoints/B0_seed2026111201_epoch160.pt",
+      "bytes": 40537543
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/checkpoints/B0_seed2026111211_epoch160.pt",
+      "bytes": 40537543
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/checkpoints/B0_seed2026111221_epoch160.pt",
+      "bytes": 40537543
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/models/C/seed2026111201/MODEL_epoch20.pt",
+      "bytes": 40537415
+    }
+  ],
+  "external_junction_sources_included": false
+}

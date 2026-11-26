@@ -1,0 +1,20 @@
+{
+  "scope": "Source attribution and observed metadata; not a blanket license determination",
+  "pytorch_retrieve": {
+    "version": "0.1.6",
+    "wheel_sha256": "5fe4cce8ed7ef8f980cabf70a04fe05e0b5bf3f1803622735e6f76b452103ae4",
+    "metadata_sha256": "742d532e9592e4d6677a860e91dd0f7a1945ec5ea97cecc5fc707b0dd87db3e7",
+    "declared_license": "BSD-3-Clause",
+    "license_text_member_in_inspected_wheel": false,
+    "source": "https://github.com/simonpf/pytorch_retrieve"
+  },
+  "gprof_ir": {
+    "commit": "289331776e33ce12ff423e2ff25acaf3ec101913",
+    "pyproject_sha256": "df5343c2d13e1be89fd971e3a338088f00c3f74a3cc78b034286696f48e352b9",
+    "declared_license_file": "MIT",
+    "full_license_file_recovered": false,
+    "source": "https://github.com/simonpf/gprof_ir"
+  },
+  "web_inspection": "2026-11-25: opened both official repository root pages; no separate license file listed in retrieved root trees",
+  "upstream_code_modified": "Project task head/input adaptation is separate in shared_model.py/gprof_backbone.py; imported convolution modules match recorded source closure"
+}

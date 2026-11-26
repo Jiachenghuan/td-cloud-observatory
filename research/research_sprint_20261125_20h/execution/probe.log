@@ -1,0 +1,28 @@
+BANK_AND_CHECKPOINTS_VERIFIED
+PASS {'index': 0, 'storm': 'WP302017', 'raw': 'C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\problem_research_20261029\\execution\\sprint5h_v1\\B_precipitation_data_v1\\raw\\TCPRIMED_v01r01-final_WP302017_GMI_GPM_021029_20171110094809.nc', 'S1_channels': ['TB_10.65H', 'TB_10.65V', 'TB_18.7H', 'TB_18.7V', 'TB_23.8V', 'TB_36.64H', 'TB_36.64V', 'TB_89.0H', 'TB_89.0V'], 'S2_channels': {'TB_166.0V': [158, 175], 'TB_166.0H': [158, 175], 'TB_183.31_3.0V': [158, 175], 'TB_183.31_7.0V': [158, 175]}, 'valid_S1_footprints': 35139, 'teacher_target_footprints': 0, 'fine_grid_covered': 48251, 'read_map_seconds': 0.07891839975491166}
+PASS {'index': 2, 'storm': 'WP232018', 'raw': 'C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\problem_research_20261029\\execution\\sprint5h_v1\\B_precipitation_data_v1\\raw\\TCPRIMED_v01r01-final_WP232018_GMI_GPM_025385_20180817100423.nc', 'S1_channels': ['TB_10.65H', 'TB_10.65V', 'TB_18.7H', 'TB_18.7V', 'TB_23.8V', 'TB_36.64H', 'TB_36.64V', 'TB_89.0H', 'TB_89.0V'], 'S2_channels': {'TB_166.0V': [134, 176], 'TB_166.0H': [134, 176], 'TB_183.31_3.0V': [134, 176], 'TB_183.31_7.0V': [134, 176]}, 'valid_S1_footprints': 30277, 'teacher_target_footprints': 0, 'fine_grid_covered': 38774, 'read_map_seconds': 0.07451289985328913}
+PASS {'index': 4, 'storm': 'WP252019', 'raw': 'C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\problem_research_20261029\\execution\\sprint5h_v1\\B_precipitation_data_v1\\raw\\TCPRIMED_v01r01-final_WP252019_GMI_GPM_032395_20191111013450.nc', 'S1_channels': ['TB_10.65H', 'TB_10.65V', 'TB_18.7H', 'TB_18.7V', 'TB_23.8V', 'TB_36.64H', 'TB_36.64V', 'TB_89.0H', 'TB_89.0V'], 'S2_channels': {'TB_166.0V': [157, 175], 'TB_166.0H': [157, 175], 'TB_183.31_3.0V': [157, 175], 'TB_183.31_7.0V': [157, 175]}, 'valid_S1_footprints': 37349, 'teacher_target_footprints': 0, 'fine_grid_covered': 40764, 'read_map_seconds': 0.08564959978684783}
+PASS {'index': 5, 'storm': 'WP252020', 'raw': 'C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\problem_research_20261029\\execution\\sprint5h_v1\\B_precipitation_data_v1\\raw\\TCPRIMED_v01r01-final_WP252020_GMI_GPM_038065_20201109133120.nc', 'S1_channels': ['TB_10.65H', 'TB_10.65V', 'TB_18.7H', 'TB_18.7V', 'TB_23.8V', 'TB_36.64H', 'TB_36.64V', 'TB_89.0H', 'TB_89.0V'], 'S2_channels': {'TB_166.0V': [134, 176], 'TB_166.0H': [134, 176], 'TB_183.31_3.0V': [134, 176], 'TB_183.31_7.0V': [134, 176]}, 'valid_S1_footprints': 30277, 'teacher_target_footprints': 0, 'fine_grid_covered': 38132, 'read_map_seconds': 0.09165590023621917}
+Traceback (most recent call last):
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\probe_pipeline.py", line 77, in <module>
+    report['C_free_bytes']=shutil.disk_usage(ROOT).free;report['F_free_bytes']=shutil.disk_usage('F:/').free;save();print(json.dumps(report['teacher']));print(json.dumps(report['student']),flush=True)
+                                                                                                             ^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\probe_pipeline.py", line 25, in save
+    (HERE/'PROBE_RESULT.json').write_text(json.dumps(report,indent=2,allow_nan=False),encoding='utf8')
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\encoder.py", line 398, in _iterencode_dict
+    yield _floatstr(value)
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\json\encoder.py", line 240, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://api.github.com/repos/simonpf/gprof_ir/license?ref=289331776e33ce12ff423e2ff25acaf3ec101913",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "url": "https://api.github.com/repos/simonpf/pytorch_retrieve/license",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/pytorch_retrieve/main/LICENSE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/gprof_ir/289331776e33ce12ff423e2ff25acaf3ec101913/LICENSE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/gprof_ir/289331776e33ce12ff423e2ff25acaf3ec101913/MIT",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

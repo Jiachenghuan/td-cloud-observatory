@@ -1,0 +1,27 @@
+Field-level provenance correction — 2026-11-25
+
+DECISIVE FINDING
+Do not infer target dependence from the parent product's name. The TC PRIMED mainprecipitationType field comes from Ku-band radar, even when stored within radar_radiometer/KuGMI. The earlier blanket assertion that this classification target necessarily shares GMI information is withdrawn.
+
+Official TC PRIMED v01r01 documentation:
+https://rammb-data.cira.colostate.edu/tcprimed/TCPRIMED_v01r01_documentation.pdf
+PDF page index 37, printed page 38, section Combined Radar-Radiometer Product: GPM: explains that the classification is the same in KuGMI and KuKaGMI because it uses only Ku-band observations.
+PDF page index 40, printed page 41, KuGMI field mainprecipitationType: identifies the single-frequency Awaka et al. (2016) method, retaining the main category and separating shallow precipitation. Codes: 0 no rain; 1 stratiform; 2 convective; 3 other; 4 shallow rain.
+
+Official data-source overview independently confirms the distinction between jointly estimated precipitation profiles and radar-origin precipitation type:
+https://rammb-data.cira.colostate.edu/tcprimed/documentation.html
+Section GPM DPR-GMI and TRMM PR-TMI Combined Radar-Radiometer Product (NASA Level 2B).
+
+Local field checked read-only:
+research/problem_research_20261029/execution/research_v6_10h/additional_development/raw_GMI/TCPRIMED_v01r01-final_WP072019_GMI_GPM_030719_20190726075226.nc
+Path: /radar_radiometer/KuGMI/mainprecipitationType.
+This is an already exposed development source, not a new confirmation file.
+
+Recommended manuscript wording:
+"We use the radar-derived precipitation-type classification distributed in TC PRIMED's KuGMI group as the reference. Although its parent product combines radar and radiometer observations for precipitation-profile retrieval, this classification field is derived from Ku-band radar. Evaluation therefore measures agreement with a satellite radar classification on held-out storms, rather than validation against independent in situ precipitation-type truth."
+
+Remaining checks for the implementation:
+Confirm that all training-label code consumes this classification field and its disclosed category mapping. Any added precipitation-rate, hydrometeor-profile, or confidence fields need separate provenance checks. Document treatment of other and shallow classes; neither may silently become a claim of four original physical classes. If reference filtering uses a joint-retrieval field, disclose it separately from the origin of the class label.
+
+Implication:
+This supports the physical rationale of using PMW observations to predict radar-origin precipitation type. It does not establish perfect reference accuracy, independent errors between instruments, or an independent ground-validation dataset. Teacher overfitting and train/test storm leakage remain separate issues.

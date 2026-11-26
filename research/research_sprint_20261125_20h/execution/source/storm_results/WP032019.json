@@ -1,0 +1,89 @@
+{
+  "status": "READY",
+  "storm": "WP032019",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 99,
+  "passes": [
+    {
+      "status": "READY",
+      "storm": "WP032019",
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 99,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.npz",
+      "input_sha256": "f4308e2c8cf5dead5f500deacc2765f8f5cfd483588e42ddc4e78c146e657895",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.npz",
+      "sealed_label_sha256": "33eda9d8bf67b10c93b456495a33afcc2d05739764301fa29a76d89b81729019",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.nc",
+      "raw_reference_sha256": "aee62096c57c96171846bf21e7965df708ef6dde10270abd906660b062c389e7",
+      "rows": 615,
+      "retained_support_ratio": 1.0,
+      "orbit": 28659,
+      "overpass_epoch": 1552685138.0,
+      "metadata": {
+        "wind_kt": 30.0,
+        "development_level": "TD",
+        "overpass_epoch": 1552685138.0,
+        "center_overpass_latlon": [
+          7.739999771118164,
+          140.35000610351562
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2019-03-15T21:10:00+00:00",
+        "2019-03-15T21:20:00+00:00",
+        "2019-03-15T21:30:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    },
+    {
+      "status": "READY",
+      "storm": "WP032019",
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 99,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.npz",
+      "input_sha256": "2a2b0ffc2c0a0910e0926cd580694212f945fe8b73d952ddcea2239bcb0702b4",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.npz",
+      "sealed_label_sha256": "ed8e3fd01e7d8a89398272e1d3b7f7cd669c83ee61fb4f52d3b7788232bafd6c",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.nc",
+      "raw_reference_sha256": "11dcc0933c83e64cd3884051dd8261c63a46b225a160eee28993f24f9a5eba2d",
+      "rows": 509,
+      "retained_support_ratio": 1.0,
+      "orbit": 28666,
+      "overpass_epoch": 1552726537.0,
+      "metadata": {
+        "wind_kt": 30.0,
+        "development_level": "TD",
+        "overpass_epoch": 1552726537.0,
+        "center_overpass_latlon": [
+          7.550000190734863,
+          138.1300048828125
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2019-03-16T08:40:00+00:00",
+        "2019-03-16T08:50:00+00:00",
+        "2019-03-16T09:00:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    }
+  ],
+  "issues": []
+}

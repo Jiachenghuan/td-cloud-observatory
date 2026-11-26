@@ -1,0 +1,42 @@
+{
+  "status": "FIXED_COMPUTATION_FINISHED_WITHIN_HARD_BUDGET",
+  "UTC": "2026-11-19T20:24:54.690763+00:00",
+  "ledger_sha256": "96ca63c9179c124fac2743c4d8200dd6e7cb2a29397405c43c01ea2b26b50954",
+  "groups": {
+    "cross_validation": {
+      "attempts": 50,
+      "training_seconds": 107035.13298089104,
+      "prediction_seconds": 1250.9646697030403,
+      "reserved_seconds": 0.0
+    },
+    "historical_interruption": {
+      "attempts": 2,
+      "training_seconds": 1605.5572466994636,
+      "prediction_seconds": 15.163946500048041,
+      "reserved_seconds": 120.0
+    },
+    "full_training": {
+      "attempts": 10,
+      "training_seconds": 25898.879889302887,
+      "prediction_seconds": 0.0,
+      "reserved_seconds": 0.0
+    },
+    "confirmation_prediction": {
+      "attempts": 10,
+      "training_seconds": 0.0,
+      "prediction_seconds": 108.2827833998017,
+      "reserved_seconds": 0.0
+    }
+  },
+  "total_measured_phase_seconds": 135913.98151649628,
+  "historical_interruption_reserved_seconds": 120.0,
+  "total_charged_seconds": 136033.98151649628,
+  "total_charged_hours": 37.787217087915636,
+  "hard_limit_hours": 40,
+  "remaining_hours": 2.2127829120843643,
+  "completed_cv_fits": 50,
+  "completed_full_fits": 10,
+  "completed_prediction_jobs": 10,
+  "historical_active_entries_explanation": "Two interrupted attempts retain original ledger status for evidence; no training or prediction worker remains. The OOM attempt retains 120 seconds conservative reserve. Do not treat these historical ACTIVE records as running processes.",
+  "targets_unsealed": false
+}

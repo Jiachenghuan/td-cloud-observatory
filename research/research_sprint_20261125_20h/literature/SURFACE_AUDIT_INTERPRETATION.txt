@@ -1,0 +1,13 @@
+Minimal interpretation review — completed training-only surface audit
+
+Reviewed ROOT_TRAINING_SURFACE_AUDIT.json, status COMPLETE_DESCRIPTIVE_TRAINING_AUDIT, SHA256 7a63a45bfc3f22d78061ea3b17ee400714346c4360031eaaae9026bfc1ea6eae. This review reads the recorded summary and provenance, not the new confirmation raw observations or labels. No experiment or statistical test is added.
+
+The recorded metric is the mapped S1 IFOV-center land fraction among common valid PMW query associations, using the original D/extension masks. It is not a physical land-area fraction, measured emissivity, or precipitation retrieval. S1 water includes ocean and lake; a water-center label does not certify a wholly water-filled microwave footprint. The existing surface ancillary should remain a diagnostic rather than become a post hoc exclusion rule.
+
+D has 124091 cells across 107 storms; extension has 227145 across 107. Nested equal-weight mean land-center fractions are 0.08098439 and 0.08609661; corresponding mean radii are 348.89 and 307.73 km. These summaries use equal cells within retained pass, equal retained passes within storm, equal retained storms. They must not be conflated with pooled proportions or interpreted as a matched radial comparison.
+
+D all-water-center cells represent 107 storms, any-land-center cells 54, and majority-land-center cells 48. Any-land includes majority-land, so these are not three disjoint categories and their counts must not be added. Retained-pass/storm membership changes by subgroup, so differences between their macro errors are not paired same-storm causal effects. In D the any-land group's class MSEs are descriptively larger than the all-water group's; this is an observed association, not an identified cause or proof of emissivity bias. Class composition, radius, available storms and footprint mixing can all affect the comparison. The extension has no verified reference error in this audit.
+
+Scope update supplied by controller: new confirmation observations span 10–45 kt. Manuscript title and abstract now specify weak tropical-cyclone stages. This is an intensity-at-sampled-observation scope, not a claim that every system remained weak throughout its lifetime. Strong-storm physical studies motivate precipitation organization but cannot serve as validation of this project's mature-typhoon performance. Final assembly should take the exact intensity/count metadata from the final cohort report without reopening model selection.
+
+The manuscript received one short surface-discussion paragraph and an abstract scope sentence. No p-values, causal bias claims, model inputs, masks, or training decisions were introduced.

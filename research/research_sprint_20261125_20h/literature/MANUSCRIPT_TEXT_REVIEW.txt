@@ -1,0 +1,37 @@
+Required sentence-level revisions to manuscript_text.py
+Reviewed source SHA256: f3ae482357b8dcfebbb961ad7597141cf0999de7e9a1d48fbff0d071e26382e6
+Scope: scientific argument, target/support, nearest prior art, and population. Root file not edited. No new results, raw confirmation data, labels, or experiments accessed. Line numbers refer to this source snapshot.
+
+1. METHODS, "Cross-fitted microwave and infrared teachers", IR teacher paragraph (line 30): disclose target-operator difference in addition to architecture.
+Current anchor: "Full-scene probabilities ... are available on every required extension cell" and "E−I compares two implemented teacher strategies".
+Reason: build_ir_self_teacher.py explicitly averages 260×260 probabilities over whole 4×4 blocks before ensembling. The PMW target, by contrast, is recomputed on the common radar/PMW-known query intersection. Matching cell masks alone does not match the target observation operator. This matters for interpreting E−I as evidence beyond self-distillation.
+Insert after the full-scene sentence:
+"The IR pseudo-target is the whole-cell average of the archived 4 km probabilities, whereas the PMW teacher is fitted to composition on the common valid radar–microwave query intersection. The two strategies therefore share the KD cell masks but not an identical target-support operator."
+Append "target-support construction" to the paragraph's list of uncontrolled differences. No rerun or model change is requested.
+
+2. METHODS, "Reference, numerical support, and infrared input", first/second paragraphs (lines 21–22): make the retained-class denominator explicit.
+Current anchors: "Other (3) and missing categories do not become no rain" and "A reference vector is the empirical fraction of these queries assigned to each retained class."
+Replace the latter with:
+"Each reference vector gives the relative frequencies of codes 0, 1, 2, and 4 among retained known, matched queries; code 3 and missing values contribute to neither numerator nor denominator. The composition is therefore conditional on retained valid reference support."
+Keep the ≥52 eligibility rule and whole-cell-versus-observed-query diagnostic. In the same paragraph, specify or point to the exact frozen reference spatial/time association rule; "matched" alone leaves a material part of the observation operator undefined. The 8 km PMW tolerance and 4 km geometric-extension rule elsewhere do not themselves specify the original reference association.
+
+3. INTRODUCTION, nearest-prior paragraph (line 9): state the substantive supervision difference rather than rely on a general list of precedents.
+Replace its first three precedent sentences with:
+"PRE-Net transfers multimodal swath information to an IR rain-rate retrieval and uses CLDAS reference supervision for full-disc adaptation [3]. GPROF-IR examines rain-rate retrieval with alternative satellite-derived targets, including GMI retrievals [4]. Razin et al. predict radar-derived precipitation type from GMI radiances over water, including oceans and lakes [5]. Here the target is reference-supported type composition and radial organization, and off-radar expansion uses teacher-generated targets rather than additional full-domain reference labels."
+Retain the existing statements that distillation/cross-fitting are established and that the contribution is an empirical controlled comparison. These differences define the question; they should not be converted into a "first" or algorithmic novelty claim.
+
+4. DISCUSSION, support-expansion paragraph (line 47): add the completed surface audit with its actual descriptive limits.
+Insert after "standardized radiance distributions":
+"A static-surface audit gave nested equal-weight mapped land-center fractions of 8.10% on reference support and 8.61% on expanded support. These fractions describe matched GMI footprint centers, not physical land area or footprint purity. Surface-stratified reference errors also compare subsets with different storm membership and class composition; they do not identify land emissivity as the cause of an error difference or establish error on the unlabelled extension."
+Add a short methods clause identifying passive_microwave/S1/surface_type (0 ocean/lake, 1 land) as a map-derived diagnostic ancillary, with no input/mask changes; cite [8]. State that any-land contains majority-land if those subgroup tables appear. Source: ROOT_TRAINING_SURFACE_AUDIT.json, SHA256 7a63a45bfc3f22d78061ea3b17ee400714346c4360031eaaae9026bfc1ea6eae.
+
+5. METHODS population paragraph (line 17) and generated ABSTRACT: attach the weak-stage restriction to observation time.
+Replace "reported intensity of 10–45 kt" with "reported intensity of 10–45 kt at the selected overpass". In the generated abstract include:
+"The confirmation observations sample western North Pacific systems at 10–45 kt; inference is restricted to these weak stages rather than mature intense typhoons."
+Use final realized metadata for the range/count. The current title already restricts the scope appropriately and needs no replacement. Do not imply every sampled storm remained weak over its life, or that the mature-hurricane studies cited for physical motivation validate this cohort's performance.
+
+6. SUPPLEMENT, conditional-expectation argument, first paragraph: define X to include the full deployed input and distinguish the idealized common target from implemented targets.
+Replace "Let X denote IR input" with "Let X denote the complete deployed student input, including IR and geometry".
+After "one fixed population and observation support", add:
+"The same target Y and support are assumed for this identity; it is not an exact characterization of the implemented losses when teacher-intersection targets and original whole-cell reference targets differ."
+Keep the existing tower identity, binary counterexample and summary-conditioning limitation; no stronger probability-projection claim is needed. This is a clarification of assumptions, not a request for new theory or experiments.

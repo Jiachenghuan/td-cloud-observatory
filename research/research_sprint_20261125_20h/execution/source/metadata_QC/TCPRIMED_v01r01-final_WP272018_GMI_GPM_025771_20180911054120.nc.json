@@ -1,0 +1,62 @@
+{
+  "storm": "WP272018",
+  "allocation": "sealed_external_test",
+  "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120.nc",
+  "requests": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "sha256": "226199b84a09cfbd17d8310e511e7462542e971a88c950339b124f5adff13197"
+    },
+    {
+      "start": 2359296,
+      "end": 2621439,
+      "bytes": 262144,
+      "sha256": "641a3255c49f846b7510f367235fb04d025c86502b7ded4aa6a65cb9481e11a9"
+    },
+    {
+      "start": 3407872,
+      "end": 3670015,
+      "bytes": 262144,
+      "sha256": "527077b3075ee6f7954194e3ba9f0cac8ccab974c7bad4f681bad9946739271a"
+    },
+    {
+      "start": 14417920,
+      "end": 14680063,
+      "bytes": 262144,
+      "sha256": "f18783bd849412df223fd433ab4a6b1cfec142e6c7bf9d58231ae74d28b4c8b8"
+    },
+    {
+      "start": 14680064,
+      "end": 14942207,
+      "bytes": 262144,
+      "sha256": "aee0f213cfd4e8f5d52d63f13d0771ddde292fb4985ec5e443a30d93a5916462"
+    },
+    {
+      "start": 14942208,
+      "end": 15204351,
+      "bytes": 262144,
+      "sha256": "5da3cc141299a72d821164e9c22d3a1868ec3ab717a6e4c5833a2820e1aa9880"
+    },
+    {
+      "start": 8912896,
+      "end": 9175039,
+      "bytes": 262144,
+      "sha256": "5e45a843e75ca44143c94681843691faed066498744bcccdadc143c854e15ae5"
+    }
+  ],
+  "label_datasets_read": [],
+  "metadata": {
+    "wind_kt": 45.0,
+    "development_level": "TS",
+    "overpass_epoch": 1536644480.0,
+    "center_overpass_latlon": [
+      20.799999237060547,
+      118.23999786376953
+    ],
+    "radar_availability": 1.0,
+    "IR_availability": 1.0,
+    "eligible_metadata": true
+  }
+}

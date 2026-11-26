@@ -1,0 +1,88 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand*\HyPL@Entry[1]{}
+\citation{wang2020}
+\citation{fritz2016}
+\citation{yoloe}
+\citation{dinov3}
+\citation{sam31}
+\HyPL@Entry{0<</S/D>>}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{1}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Detection and Cloud Representation}{1}{subsection.2.1}\protected@file@percent }
+\citation{prenet}
+\citation{gprofir}
+\citation{razin2026}
+\citation{dao2021}
+\citation{menon2021}
+\citation{gprofir}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Cross-Sensor Precipitation Learning}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Teacher Targets and Student Information}{2}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Methods}{2}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Foundational Localization Baselines}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Proposed IR Composition Retrieval}{2}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Storm-Cross-Fitted PMW Teacher}{2}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Supervision Allocation and Deployment}{2}{subsection.3.4}\protected@file@percent }
+\newlabel{eq:kd}{{1}{2}{Supervision Allocation and Deployment}{equation.3.1}{}}
+\newlabel{eq:proposed}{{2}{2}{Supervision Allocation and Deployment}{equation.3.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Proposed expanded PMW supervision. (a) A teacher fitted and calibrated on separate training-storm subsets converts GMI features to four-class targets; its weights are fixed during student optimization. The spatial diagram distinguishes radar overlap $D$ from strict extension $U$. (b) The IR student receives reference cross-entropy and two equally weighted, per-pass-normalized distillation terms. Gradients update the student. (c) Deployment retains the IR/geometry encoder--decoder and composition output. Diagram glyphs, including output maps and profiles, are schematic; the IR thumbnail illustrates a real observation.}}{3}{figure.1}\protected@file@percent }
+\newlabel{fig:overview}{{1}{3}{Proposed expanded PMW supervision. (a) A teacher fitted and calibrated on separate training-storm subsets converts GMI features to four-class targets; its weights are fixed during student optimization. The spatial diagram distinguishes radar overlap $D$ from strict extension $U$. (b) The IR student receives reference cross-entropy and two equally weighted, per-pass-normalized distillation terms. Gradients update the student. (c) Deployment retains the IR/geometry encoder--decoder and composition output. Diagram glyphs, including output maps and profiles, are schematic; the IR thumbnail illustrates a real observation}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Experiments}{3}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Datasets and Reference Construction}{3}{subsection.4.1}\protected@file@percent }
+\citation{tcprimed,tcprimeddoc}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Evaluation Cohorts}}{4}{table.1}\protected@file@percent }
+\newlabel{tab:data}{{I}{4}{Evaluation Cohorts}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Baselines, Controls, and Training}{4}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Metrics and Statistical Analysis}{4}{subsection.4.3}\protected@file@percent }
+\newlabel{eq:g}{{4}{4}{Metrics and Statistical Analysis}{equation.4.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Foundational Detection Results}{4}{subsection.4.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Retrieval Methods and the Question Addressed by Each Control}}{5}{table.2}\protected@file@percent }
+\newlabel{tab:controls}{{II}{5}{Retrieval Methods and the Question Addressed by Each Control}{table.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Detection baseline study. (a) Recall versus unmatched boxes per image from saved-score sweeps. (b) Top-five recall on validation and test sets. These outcomes characterize the existing benchmark and its operating tradeoffs; all settings use IoU $\geq 0.5$ matching.}}{5}{figure.2}\protected@file@percent }
+\newlabel{fig:det}{{2}{5}{Detection baseline study. (a) Recall versus unmatched boxes per image from saved-score sweeps. (b) Top-five recall on validation and test sets. These outcomes characterize the existing benchmark and its operating tradeoffs; all settings use IoU $\geq 0.5$ matching}{figure.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Existing Detection Benchmark: Coverage and Cost}}{5}{table.3}\protected@file@percent }
+\newlabel{tab:detection}{{III}{5}{Existing Detection Benchmark: Coverage and Cost}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Confirmation of the Proposed Retrieval}{5}{subsection.4.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces All Fixed Methods on Confirmation Storms}}{5}{table.4}\protected@file@percent }
+\newlabel{tab:policies}{{IV}{5}{All Fixed Methods on Confirmation Storms}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Prespecified Common-40-Epoch Contrasts}}{5}{table.5}\protected@file@percent }
+\newlabel{tab:mechanisms}{{V}{5}{Prespecified Common-40-Epoch Contrasts}{table.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Fresh-storm retrieval results. (a) All fixed methods, with lower $G$ indicating better radial composition. (b) One point per storm; points below the diagonal favor expanded PMW. (c) Paired contrasts and 95\% percentile intervals. The intervals are descriptive; Holm-adjusted tests are given in Table\nobreakspace  {}\ref  {tab:mechanisms}. Here pp denotes percentage points of composition.}}{6}{figure.3}\protected@file@percent }
+\newlabel{fig:confirmation}{{3}{6}{Fresh-storm retrieval results. (a) All fixed methods, with lower $G$ indicating better radial composition. (b) One point per storm; points below the diagonal favor expanded PMW. (c) Paired contrasts and 95\% percentile intervals. The intervals are descriptive; Holm-adjusted tests are given in Table~\ref {tab:mechanisms}. Here pp denotes percentage points of composition}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}Error Tradeoffs and Spatial Behavior}{6}{subsection.4.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Teacher and Support Diagnostics}{6}{subsection.4.7}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Expanded PMW relative to overlap PMW. Negative changes indicate lower error. Aggregate metrics and class-specific changes distinguish the improvement in MSE and radial organization from the increase in cell MAE.}}{7}{figure.4}\protected@file@percent }
+\newlabel{fig:tradeoffs}{{4}{7}{Expanded PMW relative to overlap PMW. Negative changes indicate lower error. Aggregate metrics and class-specific changes distinguish the improvement in MSE and radial organization from the increase in cell MAE}{figure.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Fixed spatial examples. The first three columns show convective composition on identical reference-eligible cells. The fourth shows the change in four-class cell MSE, expanded minus overlap PMW: blue favors expansion and red favors overlap. A common scale is used across storms; gray is missing reference support. This display includes all eligible reference cells and does not require PMW-teacher validity.}}{7}{figure.5}\protected@file@percent }
+\newlabel{fig:cases}{{5}{7}{Fixed spatial examples. The first three columns show convective composition on identical reference-eligible cells. The fourth shows the change in four-class cell MSE, expanded minus overlap PMW: blue favors expansion and red favors overlap. A common scale is used across storms; gray is missing reference support. This display includes all eligible reference cells and does not require PMW-teacher validity}{figure.5}{}}
+\bibstyle{IEEEtran}
+\bibdata{references}
+\bibcite{wang2020}{1}
+\bibcite{fritz2016}{2}
+\bibcite{yoloe}{3}
+\bibcite{dinov3}{4}
+\bibcite{sam31}{5}
+\bibcite{prenet}{6}
+\bibcite{gprofir}{7}
+\bibcite{razin2026}{8}
+\bibcite{dao2021}{9}
+\bibcite{menon2021}{10}
+\bibcite{tcprimed}{11}
+\bibcite{tcprimeddoc}{12}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Conclusion and Discussion}{8}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{8}{section*.1}\protected@file@percent }
+\gdef \@abspage@last{8}

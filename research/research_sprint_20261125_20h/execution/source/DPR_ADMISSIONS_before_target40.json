@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_SOURCE_ADMISSIONS_BEFORE_LABEL_BASED_REPLACEMENT",
+  "maximum_full_DPR_storms": 26,
+  "role_caps": {
+    "additional_development": 0,
+    "sealed_external_test": 26
+  },
+  "storms": {
+    "WP222016": {
+      "storm": "WP222016",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 65,
+      "first_reference_key": "v01r01/final/2016/WP/22/TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820.nc",
+      "UTC": "2026-11-25T10:14:49.685307+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "READY",
+  "storm": "WP102017",
+  "pass_id": "TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 97,
+  "input_file": "passes\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.npz",
+  "input_sha256": "964a808e84b017c82bc78d3310c1c0101385b79a468995f36969e3eabdaa130a",
+  "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.json",
+  "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.npz",
+  "sealed_label_sha256": "2ec3bee751f8ba8f78c588eb9da31e281532009f133d48b92ee8a36e61ae6628",
+  "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.nc",
+  "raw_reference_sha256": "d1e0fe6408b01059a61e9db82f224338692f4ad8764e0f4b9f0e90028dd59807",
+  "rows": 314,
+  "retained_support_ratio": 1.0,
+  "orbit": 19308,
+  "overpass_epoch": 1500747855.0,
+  "metadata": {
+    "wind_kt": 35.0,
+    "development_level": "TS",
+    "overpass_epoch": 1500747855.0,
+    "center_overpass_latlon": [
+      21.829999923706055,
+      116.0999984741211
+    ],
+    "radar_availability": 1.0,
+    "IR_availability": 1.0,
+    "eligible_metadata": true
+  },
+  "source_nominal_UTC": [
+    "2017-07-22T18:00:00+00:00",
+    "2017-07-22T18:10:00+00:00",
+    "2017-07-22T18:20:00+00:00"
+  ],
+  "class_statistics_disclosed": false,
+  "input_sealed_before_label_read": true,
+  "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+  "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+  "parallax_corrected": false
+}

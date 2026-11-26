@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PRE_KD_INTEGRITY",
+  "UTC": "2026-11-25T10:41:15Z",
+  "PMW_pseudo_sha256": "dfe6b1fd2961e36aa157c8b0d791e77cc1d3827dcbc4e1953f5b66990ceeb2a8",
+  "IR_pseudo_sha256": "a72af7a76f2d50246db459e3db3d0d047a729faf4810449fa264fe5848da6574",
+  "student_v2_lock_sha256": "df108cbc81a76d98780e8e23e555f48d3d5eff6e371d66ad5ad5b5ae47d4ff2a",
+  "same_order_and_class_semantics": true,
+  "all_probabilities_finite_normalized": true,
+  "support_disjoint": true,
+  "passes": 177,
+  "fallback_passes": 0,
+  "KD_mass": {
+    "D": 0.5,
+    "E": 0.5,
+    "I": 0.5
+  },
+  "masks_E_I_identical": true
+}

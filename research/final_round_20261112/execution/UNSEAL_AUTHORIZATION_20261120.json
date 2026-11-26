@@ -1,0 +1,14 @@
+{
+  "authorized": true,
+  "UTC": "2026-11-19T20:24:43.595701+00:00",
+  "controller_thread": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "predictions_lock_sha256": "b624f34f2fbdefd4edd97f9de814c898d2ac0980a2cc3bec38969e0bcf0cad47",
+  "source_manifest_sha256": "60f8e151b84585a6263064dad252d105b64a48245a48e9c4f60ca080c9c24bf0",
+  "protocol_sha256": "54acbed844541c965fb856ed5a93b70d02624dcb1b11dba6cbc7def1339c4c32",
+  "root_blind_audit_sha256": "36d2735d3560a2e71d87701b3d6c996ac212915dad77550c88fa60e1d7269c62",
+  "selection_sha256": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+  "input_ready_sha256": "7db6103aae2feef5e63909f51749b7b26b0d6e6c5696b16126a4f97443922b1a",
+  "model_selection_label_exposure_before_prediction_lock": false,
+  "acquisition_QC_label_access": true,
+  "scope": "One fixed confirmation reference construction after all predictions and identities were frozen and independently verified. No new fitting or reselection authorized."
+}

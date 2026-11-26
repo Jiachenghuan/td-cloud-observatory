@@ -1,0 +1,46 @@
+{
+  "status": "PASS_ACTUAL_CPU_TEACHER_REPRODUCTION",
+  "all_arrays_bitwise_equal": true,
+  "arrays": {
+    "prob": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "uncalibrated_prob": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "D": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "extension": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "feature_valid": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "teacher_target": {
+      "equal": true,
+      "max_abs": 0.0
+    },
+    "storm": {
+      "equal": true,
+      "max_abs": null
+    },
+    "pass_id": {
+      "equal": true,
+      "max_abs": null
+    },
+    "class_order": {
+      "equal": true,
+      "max_abs": 0.0
+    }
+  },
+  "reproduction_plan_sha256": "6c8eabb6b4870d40baf778e04922714084e85acc3c342578560c586b6b50e9cf",
+  "adapter_sha256": "32e1951f5a60ce1656a382a78111d7b2b453f1e8dbf52b9b63ffba19bb759d93",
+  "original_artifacts_overwritten": false,
+  "source": "Five actual200epochfits plus independent calibration with the supplied adapter, not a mocked invocation"
+}

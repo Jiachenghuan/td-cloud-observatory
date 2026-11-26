@@ -1,0 +1,39 @@
+{
+  "status": "PRESERVED_ENGINEERING_HISTORY_NO_EXTRA_SCIENTIFIC_CONFIGS",
+  "items": [
+    {
+      "issue": "Legacy reused derived-label archive lacks Yclasses",
+      "observed": "First bank attempt stopped after original66; no READY, no formal training",
+      "repair": "Read row targets from historical target_file while preserving support from derived label; rebuild177 and independently validate all rows",
+      "evidence": [
+        "bank_local/READY.json",
+        "bank_local/VALIDATION.json"
+      ]
+    },
+    {
+      "issue": "F removable FAT32 slow mmap flush",
+      "repair": "C bank_local hash-verified active copy; F backup retained after deletion auto-review blocked; both count toward storage budget",
+      "evidence": [
+        "BANK_RELOCATION.json",
+        "COMBINED_STORAGE_AUDIT.json"
+      ]
+    },
+    {
+      "issue": "Transient control-only trainer patch raced first training lock",
+      "repair": "Restore byte-exact locked8229 trainer; archive both versions and diff; running first fit unchanged",
+      "evidence": [
+        "TRAINING_LOCK_SUPPLEMENT.json",
+        "code_archive/CONTROL_PATCH.diff"
+      ]
+    },
+    {
+      "issue": "Batch4 slower and near VRAM limit",
+      "repair": "All formal models usebatch2; benchmark not a scientific search",
+      "evidence": [
+        "BATCH_BENCHMARK.json"
+      ]
+    }
+  ],
+  "formal_numerical_failures": 0,
+  "old_evidence_or_unique_raw_data_deleted": false
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "original_relative_path": "runs/teacher_comparison/comparison.json",
+    "packaged_file": "evidence/00_comparison.json",
+    "sha256": "9ae63296be28ef767b18602acb1736fd6b931ee1986cbfc47300a92968b325c2"
+  },
+  {
+    "original_relative_path": "runs/top5_detection/comparison.json",
+    "packaged_file": "evidence/01_comparison.json",
+    "sha256": "4fb8ed744a51ab8535fc265a2260352714fb67332b85e4eb02663146d4479b59"
+  },
+  {
+    "original_relative_path": "runs/detection_improvement/evaluated_methods.json",
+    "packaged_file": "evidence/02_evaluated_methods.json",
+    "sha256": "ca3a9218630a8a00862f5766f96018549a67e88a4e46e82160460baf78c04c24"
+  },
+  {
+    "original_relative_path": "runs/pre_reconstruction/forecast_regions/paired_uncertainty.json",
+    "packaged_file": "evidence/03_paired_uncertainty.json",
+    "sha256": "02b7e2442ea0e5f41066d64aa0da6f53a2bf1e7da27177b442dab886eaf09edc"
+  },
+  {
+    "original_relative_path": "research/research_sprint_20261125_20h/design/FINAL_STATISTICS.json",
+    "packaged_file": "evidence/04_FINAL_STATISTICS.json",
+    "sha256": "1892b7d4e4986859344c18fcc3ae72df7c46048c79a509307a3060b797eb0650"
+  },
+  {
+    "original_relative_path": "research/research_sprint_20261125_20h/execution/source/FINAL_MANIFEST.json",
+    "packaged_file": "evidence/05_FINAL_MANIFEST.json",
+    "sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec"
+  },
+  {
+    "original_relative_path": "output/research_sprint_20261125_20h/RADIAL_PROFILES.json",
+    "packaged_file": "evidence/06_RADIAL_PROFILES.json",
+    "sha256": "7645363eb2e08a3051c4f8dc31d960031de94ea0d718c2c85d9d57b862ae1aad"
+  },
+  {
+    "original_relative_path": "runs/pre_reconstruction/README.md",
+    "packaged_file": "evidence/07_README.md",
+    "sha256": "ba0c4d0c3b59d87594f709a313d8e7c638311029ced3d7b83756387f64dd988f"
+  },
+  {
+    "original_relative_path": "research/research_sprint_20261125_20h/design/CORE_SUPPLEMENT_V2.json",
+    "packaged_file": "evidence/08_CORE_SUPPLEMENT_V2.json",
+    "sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e"
+  },
+  {
+    "original_relative_path": "research/research_sprint_20261125_20h/design/DEVELOPMENT_SELECTION.json",
+    "packaged_file": "evidence/09_DEVELOPMENT_SELECTION.json",
+    "sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef"
+  },
+  {
+    "original_relative_path": "output/ieee_revision_20261126_v2/latex/evidence/CASE_ARRAYS.npz",
+    "packaged_file": "evidence/CASE_ARRAYS.npz",
+    "sha256": "9e34cace85b2cf35ebd443896f629b4a90237a7ab545a3ff559e2ac47ae91af4"
+  },
+  {
+    "original_relative_path": "output/ieee_revision_20261126_v2/latex/evidence/CASE_PROVENANCE.json",
+    "packaged_file": "evidence/CASE_PROVENANCE.json",
+    "sha256": "5ca04d0fb7b790fbc32ed208c5d1f11188a2ceae7ecfcb813af1bb55848c198e"
+  }
+]

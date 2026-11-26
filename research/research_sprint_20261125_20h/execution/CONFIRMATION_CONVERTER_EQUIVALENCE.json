@@ -1,0 +1,29 @@
+{
+  "status": "PASS_PREVIOUS_COHORT_BITWISE_EQUIVALENCE",
+  "checks": [
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182022_GMI_GPM_048670_20220922055345",
+      "ir_scene_sha256": "6fdea952beb2d792a6d4a50d5dd4ddb94baf32cd2bd1713cf37e07cc11d4d122",
+      "bitwise_identical": true
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP362018_GMI_GPM_027570_20190104211410",
+      "ir_scene_sha256": "6ec62096d154b81d4e22f5ca81a5f5b605a0e372f97e1bb08200b58e6e61b452",
+      "bitwise_identical": true
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262022_GMI_GPM_049308_20221102062940",
+      "ir_scene_sha256": "2f3d17da6e65175d33655bf78b29b03d2c3fe94435473a903ccc231aeee9051a",
+      "bitwise_identical": true
+    }
+  ],
+  "converter_dependencies": {
+    "research\\final_round_20261112\\execution\\build_confirmation_inputs.py": "81fd4803648f756ebe06786dd29d85e36ab14d20aecedc9d575f5c8c5eb7f9b1",
+    "research\\problem_research_20261029\\control\\research_v5_temporal\\build_temporal.py": "aaf5601af1dd877f575dba9415ad3e125b55ef7057919676f34b8679ba21e83e",
+    "research\\problem_research_20261029\\control\\research_v5_temporal\\build_wv_temporal.py": "b90df776d9898c7547fce7f1de0c373adefa735f46afb124893df957602e2af4",
+    "research\\problem_research_20261029\\control\\research_v4_benchmarks\\train_scene_unet.py": "e0129226d7f8b284cfab0184e74c54b82a7254d3327c8d1e0e0dc67efdee8c3e",
+    "research\\problem_research_20261029\\control\\research_v6_10h\\build_parallax_geometry.py": "ab57b11f0cf7a24479c6170e0dfb39d3efe87a56279bbf405f00870bc0b56c88"
+  },
+  "target_labels_or_masks_read": false,
+  "audit_scope": "Three deterministic previously exposed scenes: first, middle and last"
+}

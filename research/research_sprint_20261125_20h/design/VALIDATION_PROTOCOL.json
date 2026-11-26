@@ -1,0 +1,128 @@
+{
+  "status": "FROZEN_VALIDATION_PROTOCOL_BEFORE_NEW_CONFIRMATION_OUTCOMES",
+  "version": "sprint_validation_v1",
+  "created_UTC": "2026-11-25T10:18:00Z",
+  "implementation_contract_sha256": "54acd83a71a685c838eabbd8a353ef78a913ed5274674f0eac6e38a5fea0ff55",
+  "scientific_question": "Can redistribution of calibrated cross-fitted microwave teacher supervision beyond radar geometry improve an IR-only tropical-cyclone precipitation-type composition model beyond equal-update continuation and within-support distillation?",
+  "reference": "DPR-derived precipitation type stored in KuGMI combined-product group. Not a GMI-derived target merely because of its group. Satellite product agreement, not independent surface truth.",
+  "sample_plan": {
+    "training": "Original107storms/177passes. Same inputs/labels/batches forC/D/E; warm starts trained here so no107-heldout performance claim.",
+    "development": "Prior20storms/35passes, now exposed; no parameter fitting to these data except once-only checkpoint/comparator choice.",
+    "fresh_target_storms": 40,
+    "candidate_limit": 44,
+    "maximum_passes_per_storm": 2,
+    "minimum_pass_spacing_seconds": 21600,
+    "acquisition_deadline_UTC": "2026-11-25T22:03:35Z",
+    "stop_rule": "First40QC-qualified storms in frozen order, candidate exhaustion, or deadline, whichever first. Finish admitted transfer only if deadline-reserve policy already frozen; do not vary with outcome. Report total attempted, missing and reasons, actualN. Never replace a missing storm based on class distribution or score.",
+    "independence": "Exclude every prior raw-label-touch/admitted storm including latest20, all prior physical GPM orbits and retained HSD object identities; add source collisions across newstorms. Freeze membership before any model-score evaluation.",
+    "sample_size_interpretation": "Aim40 rather than20 to strengthen evidence. Neither20 nor40 guarantees detecting5percentG change. No posthoc sample extension, score-based stopping, or calling reused20 new."
+  },
+  "matrix": {
+    "core_training": [
+      "C",
+      "D",
+      "E"
+    ],
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "fits": 9,
+    "epochs_each": 40,
+    "checkpoints": [
+      20,
+      40
+    ],
+    "reference_models": "Three originalB0 checkpoints, zero additional fitting.",
+    "candidate": "E fixed; no C/D/E grid or lambda search.",
+    "teacher": "Five storm-disjoint outer teachers with inner disjoint calibration; no student CV matrix.",
+    "optional_U_R": "Activate both or neither before new outcomes only if <=1extraGPUh, core complete and science reserve safe. Start from originalB0 seed2026111201, same40epoch/lr/batches. Never main candidates. At each pass x100kmring xteacherargmaxclass stratum select floor(n/2), minimum1 ifn>0: Ulowest calibrated entropy; Rfixed SHA256(seed2026112507|pass|cell) rank. Samecounts,totalKDloss,originalDsupport; no coarse32km alteration. Eusesallvalidextension and remains main.",
+    "optional_scope": "U−R isolates entropy ranking conditional on matched predicted class/radius/count, not calibrated uncertainty guarantee outside radar."
+  },
+  "development_selection": {
+    "unit": "Equal3seed probability ensemble, stormmacro fullcellG, sameD4TTA.",
+    "policies": "B0original160; C/D/E continuation checkpoints20 or40 only. All fits still run40.",
+    "baseline_rule": "UseB0 as original MSE reference. AdmitC/D policies only ifMSE<=1.02*B0MSE. LowestG amongB0/admissibleC/D wins; exactG tie preferB0,C,D, then lowerMSE,then20before40. B_star could beD.",
+    "candidate_rule": "AmongE20/E40 policies withMSE<=1.02*selectedB_starMSE choose lowestG, thenMSE thenearliercheckpoint. If none admissible still freeze lowestG Epolicy withdevelopment_guard_passed=false; no exploration onfresh labels.",
+    "freeze": "Freeze comparator identity/policy, candidatepolicy, seeds, input pipeline, teacher outputs, statistical script and mechanisms before any fresh reference-score access.",
+    "no_reselection": "Repeats are already all3seed; no bestseed selection. Newconfirmation never changes choice toC/D/U/R based on observed rank."
+  },
+  "confirmation": {
+    "primary": "LockedE vs lockedB_star, equal3seed probability ensembles, originalfullcellG onsameeligiblecells/rings; pass->storm nested means.",
+    "metrics": "Same classorder[0,1,2,4], G=mean absolute radial class1/2 composition error across eligible5rings0–100..400–500km,>=10cells/ring,last endpoint500inclusive. Preserve old fullcell output definition and reference support.",
+    "bootstrap": {
+      "unit": "paired storm",
+      "replicates": 100000,
+      "seed": 2026112505,
+      "CI": "percentile95",
+      "delta": "candidate minus comparator; lower is better"
+    },
+    "signflip": {
+      "alternative": "lower",
+      "exact_if_N_at_most": 24,
+      "MC_draws": 1000000,
+      "MC_seed": 2026112506,
+      "MC_correction": "(extreme+1)/(draws+1)",
+      "assumption": "Paired sign exchangeability under null; conditional on fitted model ensemble"
+    },
+    "primary_adoption": {
+      "G_CI_upper_below": 0,
+      "relative_G_reduction_at_least": 0.05,
+      "MSE_ratio_at_most": 1.02,
+      "all_required": true,
+      "absolute_G_gate": null,
+      "interpretation": "Explicit new project-adoption rule fixed before freshoutcomes;5percent not a field-validated minimum important difference. Replaces, does not retroactively modify, oldround10percent/.005 rules.",
+      "fallback": "Retain frozenB_star if any gate fails. Report pvalue separately, MSE ratio is mean guard not formal noninferiority."
+    },
+    "mandatory_mechanisms": {
+      "policy": "Common40epoch/D4TTA/3seedprobabilityensemble",
+      "contrasts": [
+        "D-C",
+        "E-D",
+        "E-C"
+      ],
+      "test": "Two-sided pairedstormsignflip using sameexact/MC convention; Holmfamily3; pairedbootstrapCI descriptive and not simultaneous intervals.",
+      "interpretation": "D−C is teacher-supervision package beyond continuation, not isolated causal value of microwaves withoutIR-selfteacher. E−D is reallocation to extension, not keepingDloss unchanged."
+    },
+    "optional_mechanism": "IfU/R actuallyactivated beforefreshoutcomes, preregister fourthHolmcontrastU−R at commonseed0/40tta; allfour reported. No mismatched crossseed pooling.",
+    "descriptive": "Perseed matchedE−B_starG/MSE and signs; observed-support metrics for allcoremodels; classMSE/radialMAE; centeredshape vsamplitude; fixed10bincompositioncalibration; originalsupport/coverage strata; extensioncoverage andteacherOOF calibration/entropy/riskcoverage fromtraining only. No newpvaluefamilies fromdiagnostics.",
+    "estimand_limits": "Fresh result concerns radar-observed eligible reference support on heldoutstorms. Pseudo-labeled off-swath regions lack new groundtruth; cannot claim verified fullcircle or2km type accuracy."
+  },
+  "blindness": {
+    "acquisition_QC": "Rawcategories necessarily accessed mechanically to seal target references; logQC access distinctly fromselection exposure.",
+    "prediction": "IRonlyX andgeometry. Neverreadfreshsupport/reference masks until prediction lock; savefine/full probabilities andmodel/inputhashes.",
+    "unseal": "One controller-authorized hash-bound decode after allrequired predictions/membership/analysis frozen. Analysis authorization separately binds exactreference/input/selection/prediction/implementationhashes. Preserve missingpredictions andfailures rather than selective exclusion."
+  },
+  "timing": {
+    "start_UTC": "2026-11-25T10:03:35Z",
+    "science_hard_stop_UTC": "2026-11-26T03:03:35Z",
+    "final_deadline_UTC": "2026-11-26T06:03:35Z",
+    "reserve_hours": 3,
+    "schedule": "0–2h restore/probe/corelock/teacher/newsource/C;2–6hD/E3seeds andteacherQA;6–9honceold20selection,optionalpairedprobe ifsafe;source continues until12h;12–15h membership+allIRonlypredictions+locks;15–17h authorizedanalysis andstatisticaladjudication;17–20h manuscript/report/figures/package/reproduction.",
+    "throughput_basis": "Actualexecutionprobe0.183s/step,B2,BF16,4.75GBpeak;9x40ep~1.63GPUh puresteps, budget3–4GPUh inclIO/evaluation, not a guarantee."
+  },
+  "one_exploration_slot": {
+    "status": "Notautomaticallyauthorizedtoexecute",
+    "maximum": "One controller-recorded development-guided correction, atmost3 additional40ep fits starting originalB0, beforefreshunseal and before sciencehardstop.",
+    "requirements": "Write scientific diagnosis, exactchange, before/afterhashes, additionalcompute andcandidate-selection rule before executing correction; preserve andreport allcoreC/D/E results. Ifextraepochs used, add equal-update control rather than pretendcompute-matched. No seriesofweights/grids orfresh-outcome adaptation."
+  },
+  "field_provenance_correction": "Earlier product-group-level concern was overbroad: officialTCPRIMED type isradar-derived; do notclaimdirectGMIlabelcircularity. Correct newtext, preserveoldartifactevidence unchanged.",
+  "literature_boundaries": [
+    {
+      "title": "Knowledge Distillation as Semiparametric Inference",
+      "url": "https://arxiv.org/abs/2104.09732",
+      "relevance": "CrossfittingKD alreadyestablished; noveltycannotbeclaimedforcrossfittingitself."
+    },
+    {
+      "title": "Unifying distillation and privileged information",
+      "url": "https://arxiv.org/abs/1511.03643",
+      "relevance": "Training-onlyprivilegedteacher framework priorart."
+    },
+    {
+      "title": "TC PRIMED Data Sources",
+      "url": "https://rammb-data.cira.colostate.edu/tcprimed/documentation.html",
+      "relevance": "Field-levelradar-derivedprecipitationtype provenance."
+    }
+  ]
+}

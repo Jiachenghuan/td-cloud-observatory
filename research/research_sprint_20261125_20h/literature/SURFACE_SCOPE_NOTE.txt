@@ -1,0 +1,31 @@
+Surface-domain check — 2026-11-25
+
+DECISION
+Yes: existing exposed raw files contain a useful map-based auxiliary field for descriptive surface-domain checks. Prefer passive_microwave/S1/surface_type for comparing D and expanded E support. No new model inputs, model arms, filters or p-values are proposed.
+
+NEAREST PRIOR'S SCOPE
+Razin et al. (2026), section 2b, restrict model development to water, including oceans AND lakes, identified using TC PRIMED surface type. Land is excluded to avoid variable land emissivity; their paper does not establish over-land skill for that model. It is inaccurate to describe the scope as strictly ocean-only, or to infer demonstrated land bias in our locally trained teacher from their restriction.
+Primary source: https://journals.ametsoc.org/view/journals/aies/aop/AIES-D-25-0086.1/AIES-D-25-0086.1.xml ; DOI 10.1175/AIES-D-25-0086.1. Publisher-indexed methods text inspected; direct page remains HTTP 403.
+
+RECOMMENDED PRIMARY FIELD
+Path: /passive_microwave/S1/surface_type (S2 counterpart also exists).
+Coding: 0 = ocean or lake; 1 = land; missing/fill = -99.
+Origin: Julia GeoDatasets v0.1.8, 5-arcminute map, sampled at the IFOV center; local coverage_content_type = auxiliaryInformation. This is a geographic ancillary classification, not a precipitation retrieval. It cannot distinguish ocean from lake or quantify within-footprint land fraction. A water center can have land elsewhere in the footprint. Official v01r01 PDF page index 24 / printed page 25 specifies this limitation.
+
+SECONDARY FIELDS (DO NOT INTERCHANGE CODES)
+/radar_radiometer/KuGMI/surfaceType: 0–99 ocean; 100–199 land; 200–299 coast; 300–399 inland water; local missing/fill -9999. Local metadata calls it auxiliaryInformation for the radar IFOV. It is an accompanying product surface category, not a precipitation-type prediction. TC PRIMED identifies its coding but the detailed upstream map-generation provenance was not traced in this compact check; do not call it the same pure geographic mask as the GMI center field. Useful for D-only reference-support strata, unavailable outside radar coverage.
+/GPROF/S1/surfaceTypeIndex: local auxiliaryInformation; documented classes 1 ocean, 2 sea ice, 3–7 vegetation classes, 8–11 snow classes, 12 standing water, 13–15 water/coast mixtures, 16 sea-ice edge, 17 mountain rain, 18 mountain snow; missing -99. It is algorithm ancillary surface-regime information, not retrieved precipitation rate. GPROF's surface classification incorporates emissivity-based classes and other ancillary inputs, so it should not be presented as a simple independent static land mask. Local valid_range says 1–99 while TC PRIMED documents 1–18; retain unexpected codes as unknown.
+/overpass_storm_metadata/distance_to_land: storm-center distance in km to nearest major land mass; negative over land. It is not a pixel surface classifier and cannot substitute for the fields above.
+
+LOCAL VERIFICATION
+SURFACE_FIELD_AUDIT.json records source SHA256, complete relevant attributes and native-value counts for the three previously exposed additional_development passes ending 20190726075226, 20190726173543 and 20200818020037. Their storms WP072019 and WP082020 occur in the original FOLDS.json. S1 water/land native counts are respectively 27744/2754, 27622/5307 and 22980/15032. These are cropped-swath counts only, not final D/E eligibility counts or an all-107 surface census. Only these old files were opened; no current-sprint raw observations or labels were inspected.
+
+DESCRIPTIVE USE WITHOUT CHANGING THE LOCKED EXPERIMENT
+Reuse the existing GMI-to-query correspondence to carry the categorical S1 flag to each query; do not interpolate its numeric code. On the actual D and E eligibility masks, report mapped center-land, center-water and missing fractions, with storm/pass counts. At analysis-cell scale, a mean of valid binary flags is the fraction of mapped query centers labeled land, NOT an observed physical land-area fraction. Preserve mixed-center cells explicitly rather than naming them pure land/ocean.
+For D-only error tables, use the same eligible cells and predeclared aggregation, showing cell MSE/MAE and class composition alongside support counts. A surface-associated error difference is descriptive and may reflect class, radius, intensity, sampling, or footprint composition; it does not identify emissivity as its cause. Expanded-support surface composition can reveal covariate shift, but without reference labels cannot establish an expanded-domain error or land bias. Water/land differences across distinct masks should not be called an improvement caused by expanding coverage.
+
+OTHER PRIMARY DOCUMENTATION
+TC PRIMED v01r01: https://rammb-data.cira.colostate.edu/tcprimed/TCPRIMED_v01r01_documentation.pdf
+GPROF ancillary classification, sections 3.1–3.1.1: https://gpm.nasa.gov/sites/default/files/2022-06/ATBD_GPM_V7_GPROF.pdf
+
+Joint-teacher probe boundary remains unchanged: conditioning on 27 IR summary statistics is not conditioning on the full IR input, so it does not inherit the full-input tower-property statement. Any probe result is a training-domain diagnostic under the agreed fixed core protocol.

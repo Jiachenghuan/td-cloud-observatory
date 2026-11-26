@@ -1,0 +1,19 @@
+{
+  "status": "METHODS_WORDING_REVIEW_CORRECTIONS_APPLIED",
+  "UTC": "2026-11-25T12:11:32.660058+00:00",
+  "review_sha256": "59bf5db5e15530c6d0312b5878dbf2bc760e0f5f91b856dae1a6108475842aad",
+  "changes": [
+    "Operational teacher incompletion is distinguished from an evaluated false scientific trigger",
+    "Development trigger reports both G values and the MSE guard with the exact OR rule",
+    "J is a separately reported secondary exploration using the same confirmation cohort, not an extra independent cohort",
+    "Actual confirmation23\u201345kt and2016\u20132022 scope replaces eligibility10\u201345kt where describing realized observations"
+  ],
+  "current_sources": {
+    "manuscript_text.py": "abebbd4161a8475e6a0ba3cdda96a9a0d82659f485691e0e1f29ef17b8c0b83b",
+    "exploration_report.py": "a44b6640d2283c8cb5c3ef37511dd2e02a02d1396230c54c897aebeae39f8fd7",
+    "build_publication.py": "67335fa2d42c3342eaa9271614375cd1e30bdbbd73800bf643d981ee9cbb85fd",
+    "build_project_report.py": "1b8166f7b9f4fd022b98005864e6b081ebb043f276597e65875def9031a8892e"
+  },
+  "new_confirmation_outcomes_read": false,
+  "scope": "Methods/template review; final real-result claims still await completed analysis"
+}

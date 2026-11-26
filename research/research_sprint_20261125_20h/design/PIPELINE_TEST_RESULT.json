@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "UTC": "2026-11-25T10:38:53.653968+00:00",
+  "checks": [
+    "Complete synthetic27-prediction selection and exact rerun",
+    "15 required blind jobs and immutable lock",
+    "Hash-authorized three-storm confirmation through full file interface",
+    "PMW common-support pass exclusion does not change primary support",
+    "Tampered prediction rejected"
+  ],
+  "new_confirmation_labels_read": false,
+  "all_confirmation_fixtures_synthetic": true,
+  "test_code_sha256": "82fde6628b0d379521a03970baa1d283e690689ddecd4cc0b93cc50a01af4b51",
+  "analysis_code_hashes": {
+    "evaluation_core.py": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7",
+    "reference_operators.py": "7d77a111b2948d02973f561bfd5a50749ff3aece20571bf568fb1def5335784e",
+    "select_development.py": "a06df9c74da25fe0bf140c7527c970e00d02183b2846169beff723d288ab7660",
+    "analyze_confirmation.py": "ab2acb9f89014ca115889f8f3fcc2370109ed5352db460081266aa22ab85e73a"
+  }
+}

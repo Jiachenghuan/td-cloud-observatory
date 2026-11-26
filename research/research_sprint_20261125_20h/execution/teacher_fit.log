@@ -1,0 +1,26 @@
+{"status": "READY_FOR_TEACHER", "S1_center_tolerance_km": 8, "S2_center_tolerance_km": 8, "DPR_clock_seconds": 180, "nominal_AHI_clock_seconds": 900, "min_queries": 52, "feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47", "audit_sha256": "6b67ec712bdaeaf3be875a73f73be6ad9c0b96342f41ebc84c3b0a3f36179373", "builder_sha256": "ae15dcfbb1c282ce1928e45b6a523198c039d1e7cdde5517b7e5eab5b0ad808b", "supplement_sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e", "D_cell_quantiles": [162.0, 603.0, 754.0, 850.0, 951.0], "extension_cell_quantiles": [934.0, 1054.0, 1204.0, 1473.0, 1756.0], "passes_D_below10": 0, "passes_extension_below10": 0, "original_class_mapping_mismatches": 0, "geometry_repair_before_teacher_fit": true, "no_confirmation_labels_read": true}
+TEACHER 0 1 1.05774 2.4
+TEACHER 0 26 0.28861 4.3
+TEACHER 0 51 0.2796 6.1
+TEACHER 0 76 0.27546 8.0
+TEACHER 0 101 0.27423 9.9
+TEACHER 0 126 0.2711 11.9
+TEACHER 0 151 0.27116 13.9
+TEACHER 0 176 0.26908 15.8
+Traceback (most recent call last):
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\fit_teacher.py", line 47, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\fit_teacher.py", line 40, in main
+    record=dict(fold=fold,fit_storms=fit,calibration_storms=cal,heldout_storms=held,fit_cells=len(fi),calibration_cells=len(ci),mean=mean.tolist(),std=std.tolist(),temperature=T,calibration_softCE_before=objective(1),calibration_softCE_after=objective(T),seconds=time.perf_counter()-t,trace=trace,target_storm_excluded_from_fit_and_calibration=True)
+                                                                                                                                                                                                            ^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\fit_teacher.py", line 35, in objective
+    def objective(T):return float((-(cy*(logits/float(T)).log_softmax(1)).sum(1)*cw_t).sum())
+                                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: The size of tensor a (17521) must match the size of tensor b (4225) at non-singleton dimension 0
+Traceback (most recent call last):
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\prepare_and_fit_teacher.py", line 17, in <module>
+    subprocess.run([sys.executable,str(HERE/'fit_teacher.py')],check=True)
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\.tools\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\.venv-sam31\\Scripts\\python.exe', 'C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\fit_teacher.py']' returned non-zero exit status 1.

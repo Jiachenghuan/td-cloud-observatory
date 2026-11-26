@@ -1,0 +1,22 @@
+Source-access and implementation notes — 2026-11-25
+
+PRE-Net: primary arXiv HTML inspected, including sections 4.1.2 and teacher appendix. DOI 10.1145/3711896.3736971. Official code https://github.com/Zjut-MultimediaPlus/PRE-Net . Do not reproduce its table's implied 1.5-hour GPM repeat frequency as revisit at a fixed storm; an orbital period is not a local revisit schedule. Similarly, its general product taxonomy is not authority for labeling satellite precipitation products as NWP.
+
+GPROF-IR: primary arXiv v2 full HTML inspected, https://arxiv.org/html/2605.07167v2 . Sections 2.1, 2.4, 3.1 are relevant. Comparisons against different training-target products in its test-set scatter plots are not an isolated effect of changing reference coverage; independent evaluations are separate. Do not infer coverage causality merely from a lower error against smoother targets.
+
+Razin 2026: primary publisher search-indexed sections 2, 3, 5 and data availability inspected. Publisher direct page/PDF and NOAA PDF returned HTTP 403 here. Thus full local PDF access was not achieved. Published-model DOI from the article: https://doi.org/10.5281/zenodo.18928703 . Zenodo access also failed in the web tool; no archive files or weights inspected. Public pretrained weights may overlap local confirmation storms, so they should not be substituted for the locally partitioned teacher without a training-membership audit. Useful implementation choices from the paper are already stated in the brief; do not call a locally simplified teacher an exact replication.
+
+TC PRIMED: official current documentation page and 79-page v01r01 PDF text inspected. Pages identified in REFERENCE_PROVENANCE.txt. Native local mainprecipitationType attributes checked on a pre-existing exposed development overpass. No new confirmation labels were opened. Local standard_name=predominant_precipitation_type_at_surface; flag_meanings=no_rain stratiform convective other shallow_rain; references=Awaka et al. 2016, DOI 10.1175/JTECH-D-16-0016.1. This establishes the local field identity in addition to official provenance.
+
+Physical motivation: Didlake and Houze (2013) primary author-hosted PDF abstract/introduction inspected at https://atmos.uw.edu/MG/PDFs/JAS13_DidlakeHouze_Stratiform.pdf . Zagrodnik and Jiang (2014) primary author-hosted PDF and publisher-indexed abstract/results inspected at https://faculty.fiu.edu/~hajian/Jiang/research/Zagrodnik_and_Jiang_JAS_2014.pdf and https://doi.org/10.1175/JAS-D-13-0314.1 . One subsequent PDF fetch timed out; claims use previously retrieved text. These support scientific relevance, not a claim that the current model retrieves heating or forecasts intensification.
+
+Statistical theory: Menon et al. ICML proceedings abstract and metadata inspected. Dao et al. primary arXiv HTML inspected, including cross-fitting section and official implementation link. Cross-fitting and calibration are prior methods. No new theoretical guarantee is claimed.
+
+Work products at this checkpoint:
+DECISION_BRIEF.txt — actionable design and falsification criteria, current C/D/E protocol.
+REFERENCE_PROVENANCE.txt — correction of product-level versus field-level GMI-dependence claim.
+MANUSCRIPT_ARGUMENT.txt — result-neutral title, introduction, related work, discussion and references.
+TRANSFER_ASSUMPTIONS.txt — conditional-expectation rationale and failure modes.
+
+Pending for final scientific review after results:
+Check exact locked configuration and training-membership hashes; teacher calibration diagnostics; primary endpoint and confidence intervals; reference-supported radial comparisons; new-cohort flow/count and exclusions; stage of orbit/footprint distributions; class mapping; candidate selection before confirmation; whether conclusion matches the sign and precision of actual evidence. Do not revise scientific success criteria after seeing new-confirmation results.

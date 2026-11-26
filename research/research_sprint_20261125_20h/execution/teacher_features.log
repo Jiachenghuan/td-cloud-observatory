@@ -1,0 +1,19 @@
+FEATURES 1 177 5 1088 0.7
+FEATURES 21 177 2 709 20.1
+Traceback (most recent call last):
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\build_teacher_features.py", line 44, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\research_sprint_20261125_20h\execution\build_teacher_features.py", line 27, in main
+    with h5py.File(raw,'r') as f:
+         ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\problem_research_20261029\control\sprint5h_v1\optional_environment_probe_v1\deps\h5py\_hl\files.py", line 566, in __init__
+    fid = make_fid(name, mode, userblock_size, fapl, fcpl, swmr=swmr)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\problem_research_20261029\control\sprint5h_v1\optional_environment_probe_v1\deps\h5py\_hl\files.py", line 241, in make_fid
+    fid = h5f.open(name, flags, fapl=fapl)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5f.pyx", line 104, in h5py.h5f.open
+FileNotFoundError: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\Chenghuan Jia\Desktop\随机信号分析Project\research\problem_research_20261029\execution\sprint5h_v1\B_precipitation_data_v1\raw\TCPRIMED_v01r01-final_WP072016_GMI_GPM_013891_20160808120636.nc', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)

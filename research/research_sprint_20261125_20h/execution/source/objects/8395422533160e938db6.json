@@ -1,0 +1,37 @@
+{
+  "key": "AHI-L1b-FLDK/2022/08/12/0440/HS_H08_20220812_0440_B13_FLDK_R20_S0210.DAT.bz2",
+  "size_bytes": 2268160,
+  "ETag": "\"cd9e1a80948a7496b5cb5203e452f0d4\"",
+  "window_center_latlon": [
+    30.790000915527344,
+    136.64999389648438
+  ],
+  "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+  "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20220812_0440_B13_FLDK_R20_S0210.DAT.bz2",
+  "sha256": "b3ea055658810b9470b9200c90bcc011733e7c9a5a555c7bf1307f25b1202a01",
+  "kind": "HSD",
+  "storm": "WP092022",
+  "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\8395422533160e938db6\\manifest.json",
+  "prefix_bytes_reused": 0,
+  "disjoint_pieces": [
+    {
+      "start": 2097152,
+      "end": 2268159,
+      "sha256": "361993c391068de51057e08ca7d6d41e46d2b02e4b6183a3880654c652170fb7",
+      "bytes": 171008
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "sha256": "0ae2446fa2643c33d40b71cac46f051b7acca55556982735f67550c09dfffdf1",
+      "bytes": 1048576
+    },
+    {
+      "start": 0,
+      "end": 1048575,
+      "sha256": "82cbae716a0806bfd1653d218a832221713452d2a6a0de184a626c0fb1b87cf6",
+      "bytes": 1048576
+    }
+  ],
+  "HTTP_total_bound": 4
+}

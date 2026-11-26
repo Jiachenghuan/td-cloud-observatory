@@ -1,0 +1,331 @@
+{
+  "status": "PASS_FINAL_SOURCE_METADATA_INDEPENDENCE",
+  "UTC": "2026-11-25T12:01:26Z",
+  "storms": 38,
+  "passes": 66,
+  "years": {
+    "2016": 4,
+    "2017": 8,
+    "2018": 10,
+    "2019": 5,
+    "2020": 2,
+    "2021": 4,
+    "2022": 5
+  },
+  "ordered_storms": [
+    "WP222016",
+    "WP122017",
+    "WP042018",
+    "WP262019",
+    "WP182020",
+    "WP152021",
+    "WP142022",
+    "WP092016",
+    "WP132018",
+    "WP022020",
+    "WP052021",
+    "WP092022",
+    "WP132016",
+    "WP152017",
+    "WP112018",
+    "WP022019",
+    "WP032022",
+    "WP242017",
+    "WP242018",
+    "WP222019",
+    "WP132021",
+    "WP122022",
+    "WP122016",
+    "WP262017",
+    "WP082019",
+    "WP242021",
+    "WP222022",
+    "WP102017",
+    "WP272018",
+    "WP032019",
+    "WP092017",
+    "WP052018",
+    "WP192017",
+    "WP162018",
+    "WP142017",
+    "WP062018",
+    "WP182018",
+    "WP122018"
+  ],
+  "perstorm": [
+    {
+      "storm": "WP222016",
+      "passes": 2,
+      "pass_spacing_seconds": 47907.0
+    },
+    {
+      "storm": "WP122017",
+      "passes": 2,
+      "pass_spacing_seconds": 47862.0
+    },
+    {
+      "storm": "WP042018",
+      "passes": 2,
+      "pass_spacing_seconds": 124282.0
+    },
+    {
+      "storm": "WP262019",
+      "passes": 2,
+      "pass_spacing_seconds": 41112.0
+    },
+    {
+      "storm": "WP182020",
+      "passes": 2,
+      "pass_spacing_seconds": 172190.0
+    },
+    {
+      "storm": "WP152021",
+      "passes": 2,
+      "pass_spacing_seconds": 34969.0
+    },
+    {
+      "storm": "WP142022",
+      "passes": 2,
+      "pass_spacing_seconds": 35253.0
+    },
+    {
+      "storm": "WP092016",
+      "passes": 2,
+      "pass_spacing_seconds": 83268.0
+    },
+    {
+      "storm": "WP132018",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP022020",
+      "passes": 2,
+      "pass_spacing_seconds": 172115.0
+    },
+    {
+      "storm": "WP052021",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP092022",
+      "passes": 2,
+      "pass_spacing_seconds": 35076.0
+    },
+    {
+      "storm": "WP132016",
+      "passes": 2,
+      "pass_spacing_seconds": 54138.0
+    },
+    {
+      "storm": "WP152017",
+      "passes": 2,
+      "pass_spacing_seconds": 261056.0
+    },
+    {
+      "storm": "WP112018",
+      "passes": 2,
+      "pass_spacing_seconds": 88875.0
+    },
+    {
+      "storm": "WP022019",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP032022",
+      "passes": 2,
+      "pass_spacing_seconds": 41269.0
+    },
+    {
+      "storm": "WP242017",
+      "passes": 2,
+      "pass_spacing_seconds": 47845.0
+    },
+    {
+      "storm": "WP242018",
+      "passes": 2,
+      "pass_spacing_seconds": 48025.0
+    },
+    {
+      "storm": "WP222019",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP132021",
+      "passes": 2,
+      "pass_spacing_seconds": 47972.0
+    },
+    {
+      "storm": "WP122022",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP122016",
+      "passes": 2,
+      "pass_spacing_seconds": 137131.0
+    },
+    {
+      "storm": "WP262017",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP082019",
+      "passes": 2,
+      "pass_spacing_seconds": 131178.0
+    },
+    {
+      "storm": "WP242021",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP222022",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP102017",
+      "passes": 2,
+      "pass_spacing_seconds": 88842.0
+    },
+    {
+      "storm": "WP272018",
+      "passes": 2,
+      "pass_spacing_seconds": 47933.0
+    },
+    {
+      "storm": "WP032019",
+      "passes": 2,
+      "pass_spacing_seconds": 41399.0
+    },
+    {
+      "storm": "WP092017",
+      "passes": 2,
+      "pass_spacing_seconds": 35009.0
+    },
+    {
+      "storm": "WP052018",
+      "passes": 2,
+      "pass_spacing_seconds": 41129.0
+    },
+    {
+      "storm": "WP192017",
+      "passes": 2,
+      "pass_spacing_seconds": 47914.0
+    },
+    {
+      "storm": "WP162018",
+      "passes": 2,
+      "pass_spacing_seconds": 35053.0
+    },
+    {
+      "storm": "WP142017",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP062018",
+      "passes": 1,
+      "pass_spacing_seconds": null
+    },
+    {
+      "storm": "WP182018",
+      "passes": 2,
+      "pass_spacing_seconds": 172134.0
+    },
+    {
+      "storm": "WP122018",
+      "passes": 2,
+      "pass_spacing_seconds": 309310.0
+    }
+  ],
+  "unique_GPM_orbits": 66,
+  "unique_HSD_objects": 984,
+  "historical_excluded_storm_count": 187,
+  "historical_GPM_orbits": 271,
+  "historical_HSD_objects": 4888,
+  "overlap_storms": 0,
+  "overlap_GPM_orbits": 0,
+  "overlap_HSD_objects": 0,
+  "source_plan_sha256": "0339a3e1601b988f5c56506cb7f16502ffc557d6dfb6f9b18fe400afcc0bd510",
+  "final_manifest_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "source_ready_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "dependency_index_sha256": "38f3fac9d0340e41faa9d6fc756f9244df447b05002d4480c1277defa44563ea",
+  "input_receipt_hashes": {
+    "input_scenes\\TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820.json": "9cb807b5ab0922ace6e85c5a8af32cc697962a01249c84475fb908ad4f0624f8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647.json": "30d844764f789ab140a1cfffa316f6bf0b0deb73c6dd3be5b2cb1380bb0c9f1f",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122017_GMI_GPM_019400_20170728162254.json": "4424f8ce4cb5aaf956eb100d3c7abda02aa4f351ef975ff60d9d53d0efe7d4ac",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122017_GMI_GPM_019409_20170729054036.json": "a5fe31ea1a9f38d3ec950e261a88603dc4b5a24792ed46e26934c282d7750884",
+    "input_scenes\\TCPRIMED_v01r01-final_WP042018_GMI_GPM_023864_20180511151633.json": "c54bc12e5f31ad4c93ecc7edb1f68c1780a059b54fc5efb327c63484cabe8ba9",
+    "input_scenes\\TCPRIMED_v01r01-final_WP042018_GMI_GPM_023886_20180513014755.json": "b5c0d1de8efe31a62825f3b6d679b60e7ca6c9562a234aa913b628e4ab44dd5c",
+    "input_scenes\\TCPRIMED_v01r01-final_WP262019_GMI_GPM_032408_20191111213839.json": "38f9f26fd7a8837752f19de17fe25c4385c3d506e4f91e5bb0e70ce871b746eb",
+    "input_scenes\\TCPRIMED_v01r01-final_WP262019_GMI_GPM_032415_20191112090351.json": "ec9577a64df1626fe07c58cdb48ad7ad93b8735351e63093dbfb411567dae57b",
+    "input_scenes\\TCPRIMED_v01r01-final_WP182020_GMI_GPM_037620_20201011230240.json": "6616428f8e8c09fb759627bdd61760f847c64ee191d40c915716d8cdd65377fc",
+    "input_scenes\\TCPRIMED_v01r01-final_WP182020_GMI_GPM_037651_20201013225230.json": "18e1f5138aad6fa602c72f40ac1d42ba0cc73ed613ac0fd25130e4273d32be60",
+    "input_scenes\\TCPRIMED_v01r01-final_WP152021_GMI_GPM_042245_20210805062813.json": "697141819a6d8f2512670a3da34b004bb98434207085dd739fbc760a63b5ac69",
+    "input_scenes\\TCPRIMED_v01r01-final_WP152021_GMI_GPM_042251_20210805161102.json": "81d2b96f2155cf3561457bf22f9961c4517e063a594c7082ee3f99110ed84dd8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423.json": "af6f12ef84a0ffef76b78cf4c17a2d0a9579bc671e026cb660824c42df8ab380",
+    "input_scenes\\TCPRIMED_v01r01-final_WP142022_GMI_GPM_048415_20220905210156.json": "a2629602964ba3cd1de018d3be5d6320b3bc4d0dbdb1da7de156416f1b3260b6",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092016_GMI_GPM_013959_20160812213244.json": "d5a3b5f9e06c2ccdc432748a6d3775dfd77e6255433e9892b5355f2e613dcf54",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092016_GMI_GPM_013974_20160813204032.json": "235ee6e4fabb5d911df4bee4cac4341f7f7a79ea919acfc69a96ece93067fa2d",
+    "input_scenes\\TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818.json": "62fe641115ece53d11dbd61eb38ff591fa09382d4f5262363a0c5f3ed97fd49f",
+    "input_scenes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.json": "09e01aa8b994e8c9c811a91170d773830d20442848fc3c4b12ee54e5294fdc2a",
+    "input_scenes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.json": "a62640d42935c8eac1b956cfae4710f9c7672872845800da829f7bb8d7691ab8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP052021_GMI_GPM_041401_20210612002031.json": "23836a1b73eab906eb0440b974af567daf8cfe2e66a86cc72054177053c3f09a",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092022_GMI_GPM_048025_20220811185644.json": "4ed8a3003ebbe638dbc25e1853218314780cd663f0ceee66129e88b7f1b6d48e",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092022_GMI_GPM_048031_20220812044120.json": "3e3be1c663abbe0ef5412855f37acacbd608925349b1991caded1042b33603c1",
+    "input_scenes\\TCPRIMED_v01r01-final_WP132016_GMI_GPM_014081_20160820174037.json": "b1b7a747073cf644a8f662e544158ace8b2222b0d04ca66a5c551eb33b700cb4",
+    "input_scenes\\TCPRIMED_v01r01-final_WP132016_GMI_GPM_014091_20160821084255.json": "06bd64d6a852db59e36349a573fc2436141ff4a1c9f2f08ad1e44712162d304b",
+    "input_scenes\\TCPRIMED_v01r01-final_WP152017_GMI_GPM_019762_20170820221751.json": "0654fab250d080dc6d1dc53400f410263541cc0dc319eaa2c3ffecd67a4cd28f",
+    "input_scenes\\TCPRIMED_v01r01-final_WP152017_GMI_GPM_019809_20170823224847.json": "96120f72cca5c8d405d93a45ff226ff4cb6906720489cfe59d3ab842bf56755c",
+    "input_scenes\\TCPRIMED_v01r01-final_WP112018_GMI_GPM_024848_20180713213815.json": "c854a0c307b02f9a959d004c7d1be5d5cd9cca93f03704369c2dc0f92c5af977",
+    "input_scenes\\TCPRIMED_v01r01-final_WP112018_GMI_GPM_024864_20180714221930.json": "2392dd0dabcbbb08962cd1e3ce5fdddae2df7adf8193481fab5433bd917030e4",
+    "input_scenes\\TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519.json": "08a5832a6b0a791bd89d068d6708fc933e93cc178628da439f3d7b036012e3a6",
+    "input_scenes\\TCPRIMED_v01r01-final_WP032022_GMI_GPM_046103_20220410063418.json": "72273348d22dd7ec13a1ca1bf3a09e2b0e49f5f3d0a5ddfac49848c8b5f65ca8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207.json": "55a5b85fcdae25774649010b29f57168e7d877fffd6395908b8c7a1efede10e8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP242017_GMI_GPM_020583_20171012174014.json": "16a2ca2d74432175ce1fe10cc4398388593ad4ffd9847b5d4bccdf6522f7daaf",
+    "input_scenes\\TCPRIMED_v01r01-final_WP242017_GMI_GPM_020592_20171013065739.json": "655de62d9fd56c7033dff72a1981f3e590ef6fcd57a071107add1b2b516dfa36",
+    "input_scenes\\TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947.json": "d54af2df3db116c24335fa868925cfaa73eb0cf08da854a3fb5f372074ab9e68",
+    "input_scenes\\TCPRIMED_v01r01-final_WP242018_GMI_GPM_025479_20180823111012.json": "5a677d947e612ff49606dd8d4a707e85e80595027abe7a4b402b7947da90556e",
+    "input_scenes\\TCPRIMED_v01r01-final_WP222019_GMI_GPM_032031_20191018163558.json": "75635f8f9776d8c09c5cdc40896b464cd09f98aa4ea3bb30fd99b633a2abbb1a",
+    "input_scenes\\TCPRIMED_v01r01-final_WP132021_GMI_GPM_042222_20210803193009.json": "5a5f4d1b0a0e101b3f55d48ae8424b495b59987918e3aafdba7510b83808ef9f",
+    "input_scenes\\TCPRIMED_v01r01-final_WP132021_GMI_GPM_042231_20210804084941.json": "8939db2c875f4bd92a3c2545ddedee65143169b3a292b308dc8d395d7f260820",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122022_GMI_GPM_048270_20220827124833.json": "933f15f399dfa0d78c7228a087b51cfece30f55879f7d5d63b4e9f27f9218677",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442.json": "024a64350049bfd1622dcdeb722eb301bd1bfc8e74af90ac29127e29822481f9",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122016_GMI_GPM_014060_20160819085013.json": "16da0ff3592db06b34ff03b48b26fe50296169a62fc1a0d5e0e8a0dc55353933",
+    "input_scenes\\TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248.json": "06fc5495fcc3929c493bf740d1838e8a5274423c9d82c55b20c8223a545f4b36",
+    "input_scenes\\TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149.json": "71084dccdd92b3580aa23f39a9ed8ec16e0a5dc0dc15b2b6cd84251337e02ce8",
+    "input_scenes\\TCPRIMED_v01r01-final_WP082019_GMI_GPM_030812_20190801071807.json": "6bdf210d1ce2600d579d44281fa35ac4a2558f42049cfcdb2dc29380d6969b0a",
+    "input_scenes\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.json": "4cc9197c8432fe878c6d35559e3f27c4a2735cab38668fc43a38f633b07ee0f2",
+    "input_scenes\\TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259.json": "b9475ef87a1f6e2cc73d15b3125014c004aa77005283e0951b46db8f7a8e0741",
+    "input_scenes\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019292_20170721174333.json": "73fd063670cbc2477367ca06eb91f69fa114817b4652a6fee73e6b7934e897cc",
+    "input_scenes\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.json": "9ca3a495ce4c52a659c3d11352911bf329c23c7854e77098bf18b2a428c8956a",
+    "input_scenes\\TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227.json": "123b6f09736a849b164c556d619de337f8f280b6b34eb06649558b85d8102e8c",
+    "input_scenes\\TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120.json": "0e7cdd2582a87edcf865660a3684332e0929d4e2a307675d6f41189a7b491683",
+    "input_scenes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.json": "5b269a909e3d60d9a6a8e75d0b09b22e73e5008a6e409f3f8410961443226433",
+    "input_scenes\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.json": "e68f747b3d6957ff1b7c2e3397b95b4a85a21767359e660d0d661bea7c753720",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.json": "406f0deb8b970d8dbf27160968c1c220bfc3346096fcc7a3b8f4a5efc7e509b1",
+    "input_scenes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.json": "797df8e2416cfd738a6fddc5053fdee92f19d891f502042b37b4cbc26b5ab1fd",
+    "input_scenes\\TCPRIMED_v01r01-final_WP052018_GMI_GPM_024219_20180603110409.json": "3ec1e151afb56481aaa69f4e6af4b9dfc4a96eb7b7016f7c9ca96a7d7b532394",
+    "input_scenes\\TCPRIMED_v01r01-final_WP052018_GMI_GPM_024226_20180603222938.json": "82f9ba8c096f0a5cb6771d5100c3d636a6112cd6e2b6b39ad8d7838e96d9757c",
+    "input_scenes\\TCPRIMED_v01r01-final_WP192017_GMI_GPM_019999_20170905043021.json": "189b82554261d80994e453216b05d7e046c4636d283f72049239fe8d6787d917",
+    "input_scenes\\TCPRIMED_v01r01-final_WP192017_GMI_GPM_020008_20170905174855.json": "7b60efcfad1eda332fc7a0de03a2b9e7d94fd1dd95e4106f990599c408cbc27f",
+    "input_scenes\\TCPRIMED_v01r01-final_WP162018_GMI_GPM_025109_20180730162015.json": "0f19bf24b3f43cfa388432b75a5789f26fb8b67544c5cc927d415ec5dd502583",
+    "input_scenes\\TCPRIMED_v01r01-final_WP162018_GMI_GPM_025115_20180731020428.json": "c2a47c83f91718e6e6bd7f169d6ab40b34f7223df7644a17b618b92093cfde39",
+    "input_scenes\\TCPRIMED_v01r01-final_WP142017_GMI_GPM_019613_20170811090248.json": "594a0422cfc89d92f83dd2ff97e5b84bbddc400a7dd4255bb7f5daf7e05ddc86",
+    "input_scenes\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.json": "62896f6ff7c198c0459c6b228a5d24a080832553576b771885e4f2a0e20ce867",
+    "input_scenes\\TCPRIMED_v01r01-final_WP182018_GMI_GPM_025239_20180808012357.json": "bf0ad5a76967d0b03f7606b8572dce71a452bf705128ddbf0f2435a5b68947c1",
+    "input_scenes\\TCPRIMED_v01r01-final_WP182018_GMI_GPM_025270_20180810011251.json": "ed85dbfe2d8226ef73ef6b1bf4fc66045216867601382bd7fdd6c7a047253240",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122018_GMI_GPM_024947_20180720065546.json": "4ecf86af4d98fa8871f5d4caf65f74d96ab0952cfd84dc75bd074833a1b598b7",
+    "input_scenes\\TCPRIMED_v01r01-final_WP122018_GMI_GPM_025003_20180723205056.json": "d980a41c00d9193983434d6f51cc071bad33a2f9433be0e615d3cf2f988c254e"
+  },
+  "script_sha256": "a6417ecf7f4197f79bd67cc7f0bb9803b63b48ad794dfe976f730bc37a7a4927",
+  "reference_payloads_opened": false,
+  "model_predictions_opened": false,
+  "scope": "Metadata-only independence audit; acquisition mechanical support QC is separately disclosed and is not claimed label-blind"
+}

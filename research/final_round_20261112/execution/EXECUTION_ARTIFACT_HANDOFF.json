@@ -1,0 +1,89 @@
+{
+  "status": "EXECUTION_COMPLETE_ANALYSIS_HANDOFF_READY",
+  "UTC": "2026-11-19T20:26:38.856008+00:00",
+  "completed_cv_fits": 50,
+  "completed_full_fits": 10,
+  "completed_blind_prediction_jobs": 10,
+  "confirmation_storms": 20,
+  "confirmation_passes": 35,
+  "confirmation_rows": 24334,
+  "artifact_sha256": {
+    "TRAINING_LOCK.json": "28230e56092156ca8c3ca11ac44bd5ef121f9771f956bb29a6ed139b35913765",
+    "TRAINING_LOCK_SUPPLEMENT.json": "7e3913112083adbe0f51d0376e73d185d6e4bce57d0a0abda9f289d4cb0e78e5",
+    "QUEUE_LOCK.json": "7db4d58791c89ea6bc602d214ecc3ee16bd0e6d03c9b29334867d775a98ceb63",
+    "MODEL_SELECTION_LOCK.json": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+    "CV_MATRIX_COMPLETE.json": "9962b1014f86a1484f161727f2b35ab8bc74c2f4d47530dfe2af5d6a7b8b70a6",
+    "FULL_RUN_LOCK.json": "4d5e8c43fcf2bc9ffcdb9fb17dd33eeda6304bd527ecfe537ceaa5ddf52f65b6",
+    "FULL_MATRIX_COMPLETE.json": "c8f134bad33eb6c47d6671cddd6a4472116a045c7d767afd99eb3f49c0b8371e",
+    "CONFIRMATION_PREDICTIONS_LOCK.json": "b624f34f2fbdefd4edd97f9de814c898d2ac0980a2cc3bec38969e0bcf0cad47",
+    "UNSEAL_AUTHORIZATION_20261120.json": "61cd2a34326de7f4129923e2e1ecfc3f4c723cf47e20138db9c4b36efb08ac06",
+    "confirmation_inputs/READY.json": "7db6103aae2feef5e63909f51749b7b26b0d6e6c5696b16126a4f97443922b1a",
+    "confirmation_reference/READY.json": "6443be2710972074550969d3790ac88b4b4f523422fd88e45364c580bb129036",
+    "confirmation_reference/REFERENCE.npz": "10a21637b77c1a2cfdc779d8b903e93e7f7b6dadfeb022dff1ba2e3b018980c1",
+    "COMPUTE_FINAL_ACCOUNTING.json": "4631e5cd476f2dbb1a5212a763942dbff3026d1eebf9dcbd4fbb8d712308f317",
+    "BLIND_PREDICTION_AUDIT_20261120.json": "90b3c85def36c3e21283a1adfc4f66d6202853f123919daffb80754e75b411e0",
+    "source/FINAL_MANIFEST.json": "60f8e151b84585a6263064dad252d105b64a48245a48e9c4f60ca080c9c24bf0"
+  },
+  "production_trainer_sha256": "8229ef250a8e594d235c05536fdbcef7c294156783f30b474f869b4a20c414f7",
+  "production_queue_sha256": "6713d0e07f3841a5efedc1fbdbfd46fc1361c2e9cc8766e94bc0df2b36fad20a",
+  "new_F_storage_bytes": {
+    "new_confirmation": 4209265445,
+    "shared_bank": 2430700430,
+    "models": 9257487924,
+    "confirmation_inputs": 139445018,
+    "confirmation_predictions": 366817320,
+    "confirmation_reference": 1481120
+  },
+  "active_C_bank_bytes": 2430753132,
+  "new_combined_storage_bytes": 18835950389,
+  "new_combined_storage_GiB": 17.542345811612904,
+  "C_free_bytes": 68142100480,
+  "F_free_bytes": 29526523904,
+  "compute": {
+    "status": "FIXED_COMPUTATION_FINISHED_WITHIN_HARD_BUDGET",
+    "UTC": "2026-11-19T20:24:54.690763+00:00",
+    "ledger_sha256": "96ca63c9179c124fac2743c4d8200dd6e7cb2a29397405c43c01ea2b26b50954",
+    "groups": {
+      "cross_validation": {
+        "attempts": 50,
+        "training_seconds": 107035.13298089104,
+        "prediction_seconds": 1250.9646697030403,
+        "reserved_seconds": 0.0
+      },
+      "historical_interruption": {
+        "attempts": 2,
+        "training_seconds": 1605.5572466994636,
+        "prediction_seconds": 15.163946500048041,
+        "reserved_seconds": 120.0
+      },
+      "full_training": {
+        "attempts": 10,
+        "training_seconds": 25898.879889302887,
+        "prediction_seconds": 0.0,
+        "reserved_seconds": 0.0
+      },
+      "confirmation_prediction": {
+        "attempts": 10,
+        "training_seconds": 0.0,
+        "prediction_seconds": 108.2827833998017,
+        "reserved_seconds": 0.0
+      }
+    },
+    "total_measured_phase_seconds": 135913.98151649628,
+    "historical_interruption_reserved_seconds": 120.0,
+    "total_charged_seconds": 136033.98151649628,
+    "total_charged_hours": 37.787217087915636,
+    "hard_limit_hours": 40,
+    "remaining_hours": 2.2127829120843643,
+    "completed_cv_fits": 50,
+    "completed_full_fits": 10,
+    "completed_prediction_jobs": 10,
+    "historical_active_entries_explanation": "Two interrupted attempts retain original ledger status for evidence; no training or prediction worker remains. The OOM attempt retains 120 seconds conservative reserve. Do not treat these historical ACTIVE records as running processes.",
+    "targets_unsealed": false
+  },
+  "new_reference_unsealed_after_all_predictions_locked": true,
+  "model_selection_label_exposure_before_prediction_lock": false,
+  "acquisition_QC_label_access": true,
+  "scientific_selection_changed_after_initial_lock": false,
+  "next_stage": "Coordinator-issued separate analysis authorization, frozen confirmation analysis, final report; no new training or search."
+}

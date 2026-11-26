@@ -1,0 +1,52 @@
+{
+  "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025270_20180810011251",
+  "storm": "WP182018",
+  "allocation": "sealed_external_test",
+  "offset_minutes": 0,
+  "nominal_UTC": "2018-08-10T01:10:00+00:00",
+  "needed_segments": [
+    3,
+    4
+  ],
+  "objects": [
+    {
+      "key": "AHI-L1b-FLDK/2018/08/10/0110/HS_H08_20180810_0110_B08_FLDK_R20_S0101.DAT.bz2",
+      "size_bytes": 9850313,
+      "ETag": "\"e95a9573d7c24e4855d736dd0ad706ef-2\"",
+      "window_center_latlon": [
+        22.850000381469727,
+        132.1699981689453
+      ]
+    },
+    {
+      "key": "AHI-L1b-FLDK/2018/08/10/0110/HS_H08_20180810_0110_B10_FLDK_R20_S0101.DAT.bz2",
+      "size_bytes": 17613801,
+      "ETag": "\"f3e118a6799afd2d76cb8f3d2976944d-3\"",
+      "window_center_latlon": [
+        22.850000381469727,
+        132.1699981689453
+      ]
+    },
+    {
+      "key": "AHI-L1b-FLDK/2018/08/10/0110/HS_H08_20180810_0110_B13_FLDK_R20_S0101.DAT.bz2",
+      "size_bytes": 24475066,
+      "ETag": "\"3ca181106340d3871cc0b1d552b44578-3\"",
+      "window_center_latlon": [
+        22.850000381469727,
+        132.1699981689453
+      ]
+    },
+    {
+      "key": "AHI-L1b-FLDK/2018/08/10/0110/HS_H08_20180810_0110_B15_FLDK_R20_S0101.DAT.bz2",
+      "size_bytes": 23810889,
+      "ETag": "\"b2a424aa7cd5b2189041bce58ac68804-3\"",
+      "window_center_latlon": [
+        22.850000381469727,
+        132.1699981689453
+      ]
+    }
+  ],
+  "exact_fourband_available": true,
+  "listing_URL": "https://noaa-himawari8.s3.amazonaws.com/?list-type=2&prefix=AHI-L1b-FLDK%2F2018%2F08%2F10%2F0110%2F&max-keys=1000",
+  "listing_sha256": "40dba030abcc325274324cc5b51c5da60b360b251c7ef94a438acbc1b4afcf94"
+}

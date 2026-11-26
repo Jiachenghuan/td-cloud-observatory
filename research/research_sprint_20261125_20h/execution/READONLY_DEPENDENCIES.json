@@ -1,0 +1,10 @@
+{
+  "status": "READONLY_DEPENDENCY_SNAPSHOT",
+  "UTC": "2026-11-25T11:01:12Z",
+  "files": {
+    "research/center_structure/autoresearch_v6/B08_current_source_pilot_v1/reader.py": "4e1b027206cc6bef4cd7e50d71d9bc5bfa5b188f8349c269599a43eb79716742",
+    "research/final_round_20261112/execution/shared_model.py": "9cccd6434113ae483ad72423b84162a27d9f6b5957feed50b235b8074b301ddf",
+    "research/problem_research_20261029/control/research_v6_10h/gprof_backbone.py": "f0075e42b0e704b901f0ebb5645e22a881f6f1de795d6039f54f8d30ce240b0a"
+  },
+  "scope": "Inherited immutable HSD decoding and shared student architecture; no edits to old files; additive provenance snapshot during active sprint"
+}

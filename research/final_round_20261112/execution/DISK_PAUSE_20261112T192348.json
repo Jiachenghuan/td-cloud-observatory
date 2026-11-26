@@ -1,0 +1,52 @@
+{
+  "status": "PAUSED_REQUIRES_POST_LATCH_EXPLICIT_HUMAN_RESUME",
+  "UTC": "2026-11-12T11:25:35.809291+00:00",
+  "latch_path": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\auto_research\\PAUSED_DISK_LATCH.json",
+  "latch_sha256": "6d9cb023b8b2379e880d5c3e9d6467042d54340f5121e72859fc5f9f75dd827e",
+  "latch": {
+    "paused": true,
+    "reason": "AvailableFreeSpace below50GiB",
+    "free_bytes": 51778846720,
+    "automatic_resume": false,
+    "explicit_human_resume_required": true
+  },
+  "failure_file": "QUEUE_FAILURE_1794482629346764500.json",
+  "stopped_session": 45291,
+  "complete_fold_jobs": [
+    "B0/seed2026111201/fold0",
+    "F/seed2026111201/fold0",
+    "P/seed2026111201/fold0",
+    "O/seed2026111201/fold0"
+  ],
+  "interrupted_job": "S/seed2026111201/fold0",
+  "interrupted_artifact_archive": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\final_round_20261112\\execution\\models\\_interrupted\\S_seed2026111201_fold0_20261112T192348",
+  "archived_files": [
+    {
+      "file": "PLAN.json",
+      "sha256": "80285134cbfd8f30f34c3265c05e7f7da659dddeda486c9581503a5dc993346f",
+      "bytes": 2052
+    },
+    {
+      "file": "MODEL_epoch40.pt",
+      "sha256": "efa03fccd7a9bf4b1103123b744fe7a572fdfec4f2267fee110d17ac882be299",
+      "bytes": 40537415
+    },
+    {
+      "file": "PRED_epoch40.npz",
+      "sha256": "ddfbfb056e0f95f268f932037c9f129bf1d26b05b7baa8c28b2318a23e2101f8",
+      "bytes": 2292216
+    },
+    {
+      "file": "TRAJECTORY.json",
+      "sha256": "6702ce0e19eff0f0db8512a5d1eba0457d46c211d97b259a19e319ed09ad947b",
+      "bytes": 342703
+    }
+  ],
+  "GPU_ledger_charged_seconds": 9401.77766269166,
+  "ledger_unchanged": true,
+  "latch_cleared": false,
+  "automatic_restart": false,
+  "current_C_free_bytes": 68813099008,
+  "current_F_free_bytes": 38566363136,
+  "recovery_plan": "After new explicit human resume: archive and clear latch with receipt; restart dispatch_remaining.ps1. Frozen runner skips four complete fits and reruns interrupted S fold0 from its original fixed seed; old attempt GPU charge remains. No model policy or training code changes."
+}

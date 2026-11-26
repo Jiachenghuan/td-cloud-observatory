@@ -1,0 +1,23 @@
+{
+  "status": "REVIEWED_RESULT_INTERPRETATION",
+  "UTC": "2026-11-25T13:06:38.406034+00:00",
+  "statistics_sha256": "1892b7d4e4986859344c18fcc3ae72df7c46048c79a509307a3060b797eb0650",
+  "independent_replay_sha256": "2693a266bb97b3790d0d80dc80d9f78d42abcbf90311c40512d0fe065d8292c8",
+  "spatial_statistics_sha256": "e344044e30861ff271e78d8d2b750307f4696af8a28a9a322ab2e2695d46634f",
+  "english_discussion": [
+    "The frozen confirmation supports a targeted improvement in infrared-only precipitation organization estimates. Expanded PMW supervision reduced mean radial error by 5.75% relative to the development-selected D40 comparator, with a paired difference of -0.002013 and a 95% storm interval [-0.002895, -0.001167]. Mean cell MSE decreased by 4.38%, and 28 of 38 storms improved. All three paired-seed primary differences have the same favorable direction. E40 therefore meets the prespecified project adoption rule. The 5% condition applies to the point estimate; this result does not establish that the population improvement exceeds 5% throughout a confidence interval.",
+    "The controls distinguish this gain from extra optimization and broad soft supervision alone. All five planned comparisons survive their Holm correction. I improves on C, showing that IR self-distillation itself contributes; E additionally improves on I by 4.70% in radial G (Holm-adjusted p = 0.00313). Although I has lower confirmation G than D, D remains the comparator chosen before confirmation, and the E-I contrast was already in the planned family. The result supports this PMW-supervision package and its redistribution of a fixed KD budget. Differences between teacher capacity, calibration, and within-cell target operators preclude a pure causal attribution to microwave modality or coverage alone.",
+    "The improvement is not uniform over every error measure. Cell MAE increases from 0.078368 to 0.079012 (0.82%), and shallow-rain radial MAE rises from 0.008251 to 0.008369. In contrast, all four class MSE values decrease, soft cross-entropy decreases from 0.447915 to 0.431180, and both the centered radial-shape and radial-amplitude diagnostics improve. Claims should therefore specify the chosen organization and squared-error endpoints, rather than asserting universal retrieval improvement.",
+    "The frozen PMW diagnostic remains substantially more accurate than the IR student on common observed support: G is 0.015976 versus 0.032992 for E across 44,790 cells, all 66 passes and 38 storms. This remaining gap is neither an IR information ceiling nor an off-swath accuracy validation. The spatial residual teacher improves the reused training-cohort diagnostic, but the prospectively defined student-branch condition is false; no J student result is inferred from that teacher gain. The next external validation should test new basins or intensity regimes and obtain independent references within the expanded domain. The present evidence concerns sampled weak-stage composition, not genesis forecasting, heating recovery or operational performance."
+  ],
+  "chinese_interpretation": [
+    "本轮核心结论是：扩展微波监督 E40 在 38 个新风暴上，通过了事前冻结的采用规则。相对开发集选定的 D40，径向误差降低 5.75%，MSE 降低 4.38%，28 个风暴改善。三个配对种子的主比较方向一致。5% 条件约束的是平均改善的点估计，不能说整个置信区间都证明改善超过 5%。",
+    "五项预定对照均通过 Holm 校正。IR 自蒸馏 I 本身优于继续训练 C，说明软标签和自蒸馏确有贡献；E 仍比 I 的 G 低 4.70%，因此收益不能仅由这个强 IR 自教师对照复现。I 在新确认集上也优于 D，但主参照依然保持解封前选定的 D；没有事后改选。教师容量、校准及目标汇总方式不同，结论是方案之间的比较，不是纯模态因果效应。",
+    "结果也有明确代价：格点 MAE 从 0.078368 增至 0.079012，浅雨的径向 MAE 略升；四类 MSE、软交叉熵以及径向形状/幅度指标则改善。因此应说本项目选定的组织误差和平方误差改善，而不是所有类别、所有指标都更好。",
+    "微波教师在新风暴共同支持上仍明显优于 IR 学生，但这不等于 IR 的理论上限，也没有验证雷达以外区域的伪标签准确性。空间教师的训练域改善完整保留；由于预定条件不满足，没有追加 J 学生。模型的适用范围仍是这些西北太平洋弱阶段与卫星参考，不能外推成熟强台风、其他海盆或天气业务。"
+  ],
+  "all_prespecified_contrasts_reported": true,
+  "unfavorable_MAE_and_shallow_radial_diagnostic_disclosed": true,
+  "primary_rule_or_models_changed": false,
+  "journal_acceptance_or_modality_causality_claimed": false
+}

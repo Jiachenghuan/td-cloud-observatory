@@ -1,0 +1,24 @@
+{
+  "status": "EXACT_EXISTING_IR_INPUT_CONTRACT",
+  "input": "NPZ member X, float16 or float32, finite [22,528,528] or [N,22,528,528]",
+  "raw_observations": "Calibrated Himawari AHI brightness temperatures in kelvin, bands B08/B10/B13/B15, nominal times current minus20minutes, minus10minutes, current",
+  "coordinates": "Storm-centered Lambert azimuthal equal-area coordinates in km, with known storm-center metadata; the retrieval does not estimate the storm center",
+  "numerical_grid": "520x520 at2km query spacing, padded8 zeros on bottom and right to528;65x65 analysis cells at16km,3069cell centers within500km",
+  "channels_zero_based": [
+    {"indices": [0,1,2,3], "time_minutes": -20, "values": ["(B13-235)/30", "(B08-B13)/20", "(B13-B15)/5", "joint valid mask ofB08/B13/B15"]},
+    {"indices": [4,5,6,7], "time_minutes": -10, "values": ["(B13-235)/30", "(B08-B13)/20", "(B13-B15)/5", "joint valid mask ofB08/B13/B15"]},
+    {"indices": [8,9,10,11], "time_minutes": 0, "values": ["(B13-235)/30", "(B08-B13)/20", "(B13-B15)/5", "joint valid mask ofB08/B13/B15"]},
+    {"indices": [12,13,14], "time_minutes": [-20,-10,0], "values": "(B08-B10)/20, zero where four-band IR invalid"},
+    {"indices": [15,16,17], "time_minutes": [-20,-10,0], "values": "four-band IR valid mask"},
+    {"indices": [18,19], "values": ["x_km/500", "y_km/500"]},
+    {"indices": [20,21], "values": "HSD projection-derived apparent displacement at18km height divided by36km, x andy components; numerical units are2km pixels perkm cloudheight"}
+  ],
+  "missing_values": "Invalid radiometric features are zero with separate validity channels. The padding is zero. Never encode radar absence as a no-rain observation.",
+  "geometry": "Projection metadata and assumed geometric height18km construct a viewing-geometry feature. This is not a retrieved cloud-height measurement or a claim that all clouds are18km high.",
+  "output": "Four soft area-composition estimates with class codes[0,1,2,4], on65x65 full16km cells. Internal4km logits are averaged in probability space. A2km query grid is not independent2km reference truth.",
+  "input_exclusions": "No GMI brightness temperatures, teacher probabilities, radar labels, reference masks or precipitation retrieval variables at inference",
+  "sampling": "The preprocessed input is required; infer_project.py does not accept ordinary PNG/JPEG images. Source acquisition and feature conversion are separate recorded steps.",
+  "canonical_converter": "research/final_round_20261112/execution/build_confirmation_inputs.py:convert_ir",
+  "new_wrapper": "research/research_sprint_20261125_20h/execution/build_confirmation_inputs.py",
+  "verification": "CONFIRMATION_CONVERTER_EQUIVALENCE.json requires bitwise equality on three existing independently sourced scenes and binds converter dependency hashes"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/gprof_ir/289331776e33ce12ff423e2ff25acaf3ec101913/models/gprof_ir_cmb_1/model.toml",
+    "sha256": "05334c70acd8f09928f63f9b533642f43b5241b20e304212d4f3ed158da41aaf",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\gprof_ir_source\\models\\gprof_ir_cmb_1\\model.toml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/gprof_ir/289331776e33ce12ff423e2ff25acaf3ec101913/models/gprof_ir_cmb_1/training.toml",
+    "sha256": "dda7e4e02d9f59da14e3386a729c77e19537a4193518b602f93af8f4c323db23",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\gprof_ir_source\\models\\gprof_ir_cmb_1\\training.toml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/simonpf/gprof_ir/289331776e33ce12ff423e2ff25acaf3ec101913/pyproject.toml",
+    "sha256": "df5343c2d13e1be89fd971e3a338088f00c3f74a3cc78b034286696f48e352b9",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\gprof_ir_source\\pyproject.toml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Zjut-MultimediaPlus/PRE-Net/667f952de1d476ca400cb05585eb28069312897a/model/unet_model.py",
+    "sha256": "292a7e63604e5cb3db9d7b11e0f7b2dd53a7b8b1a161fb22af8fb20528f27958",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\PRE-Net_source\\model\\unet_model.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Zjut-MultimediaPlus/PRE-Net/667f952de1d476ca400cb05585eb28069312897a/model/unet_parts.py",
+    "sha256": "bf3b2d6278058ab14793235a8f5cb41909d11c29ff916983dfc633d39717be5d",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\PRE-Net_source\\model\\unet_parts.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Zjut-MultimediaPlus/PRE-Net/667f952de1d476ca400cb05585eb28069312897a/model/layers.py",
+    "sha256": "19457916f9a9c676ad0bf7184d85b372b1944b8d7e3ee827d45f9cd9ade8d8d0",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\PRE-Net_source\\model\\layers.py"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Zjut-MultimediaPlus/PRE-Net/667f952de1d476ca400cb05585eb28069312897a/train_swath_distilling.py",
+    "sha256": "270d2f26bc611d43ab4e77456d0041b58e34d6b22b49b7cfacca4ea9a12cc17a",
+    "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\PRE-Net_source\\train_swath_distilling.py"
+  }
+]

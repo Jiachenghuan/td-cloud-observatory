@@ -1,0 +1,69 @@
+完整研究项目使用说明
+
+目的
+检验训练期微波教师和更宽监督支持，是否改善部署期仅依赖红外/几何信息的降水类型组成模型。科学范围是西北太平洋被采样的弱阶段与DPR来源卫星类型参考。最终采用哪个模型由execution/ADOPTED_MODEL_MANIFEST.json和design/FINAL_STATISTICS.json给出，不能只看某个单种子或某张案例图。
+
+项目入口
+output/research_sprint_20261125_20h/完整研究项目.html：中文离线图文报告。
+output/research_sprint_20261125_20h/Research_Manuscript.pdf：英文论文稿，含方法、全部主要结果、原始文献和解释边界。
+research/research_sprint_20261125_20h/design/FINAL_STATISTICS.json：冻结的完整统计值。
+research/research_sprint_20261125_20h/FEATURE_CONTRACT.json：精确22通道输入规范。
+中文报告含全部风暴的径向曲线查看器；RADIAL_PROFILES.json 保留图中数值。每环曲线在可用过境间平均，不能替代逐过境绝对误差 G。
+
+环境
+训练与推理实际使用Python3.12.14、NumPy1.26.4、PyTorch2.10.0+cu128；教师还使用SciPy1.17.1。原始nc读取使用h5py3.15.1。训练硬件为RTX5070 12GiB；CPU推理也可运行，速度较慢。新环境的依赖清单为requirements-inference.txt或requirements-research.txt。安装PyTorch时按本机GPU/驱动选择相应构建；本包不携带整套Python环境、驱动或凭据。
+图文生成另用requirements-artifacts.txt对应环境；它不是训练环境。PDF构建默认读取Windows字体，可按本机已安装字体修改构建脚本中的字体路径；模型推理与数值复算不依赖这些字体。
+保留包内research目录结构。骨干需要本地pytorch_retrieve卷积模块和commit-pinned GPROF-IR TOML，不能只复制infer_project.py与一个pt文件。项目已保留所需依赖和来源说明。
+
+无标签、无微波的示例推理
+先进入解压后的项目根目录，再运行：
+python research/research_sprint_20261125_20h/infer_project.py --input research/research_sprint_20261125_20h/sample/sample_ir_input.npz --output predictions/sample.npz --device cpu
+可将--device改为cuda或auto。默认从ADOPTED_MODEL_MANIFEST.json加载最终三个权重、核对哈希并执行冻结的八变换概率平均。输出NPZ含probability[N,4,65,65]、class_order=[0,1,2,4]和cell_km=16；JSON记录所用输入/模型/输出哈希与运行时间。
+CUDA 推理使用 BF16 autocast，CPU 使用 FP32；不要要求跨设备结果逐位相同。正式确认数字来自冻结 GPU 预测，独立复算直接重算这些保存概率。解压验收另核对同一环境下的 CPU 输出。
+示例输入是此前已暴露风暴的真实预处理IR数据，不包含参考标签或微波，来源见sample/SAMPLE_PROVENANCE.json。它用于演示入口，不是新确认性能证据。
+输入不是普通PNG/JPEG图片，必须包含有限的22×528×528项目特征。输入构建需要已知风暴中心、校准亮温、时间和导航信息。图像补零、缺测掩码、光谱差、几何通道均以FEATURE_CONTRACT为准。内部4km概率场可用--save-fine保存，但不代表已验证4km物理真值。
+输出路径必须不存在，防止覆盖之前的结果。
+execution/MODEL_CATALOG.json 列出所有冻结比较配置及其三种子模型清单。推理命令可加 --manifest research/research_sprint_20261125_20h/execution/MODEL_MANIFEST_E_epoch40.json 运行指定研究对照；J 仅在实际触发并完成时提供。列入清单不代表采用、优于默认模型或重新选模，默认仍严格由 ADOPTED_MODEL_MANIFEST.json 决定。
+
+独立数值复算
+python research/research_sprint_20261125_20h/replay_project.py
+此程序不导入设计端评价器，使用相对路径读取已发布预测和参考，并核对原冻结哈希。它重新计算各政策逐风暴G/MSE/CE、主比较区间与p值、五项机制及Holm校正，逐项与FINAL_STATISTICS比较。无网络、无GPU、无新模型选择。确认完成之前，该入口不会读取新参考。
+python research/research_sprint_20261125_20h/replay_project.py --teacher
+只重算107训练域的风暴外折教师指标。
+如需保存新的复算收据，加--output新路径；原收据不可覆盖。已有收据保留原始机器的历史路径，复算入口不会依赖这些绝对路径。
+
+重新训练本轮学生
+python research/research_sprint_20261125_20h/reproduce_training.py --stage student --config I --seed 2026111201
+默认仅核验所需银行数据、原B0权重、教师概率和科学训练代码，并打印复现计划，不启动GPU。
+加--run实际执行。可用--config C/D/E/I/all；不指定--seed时运行三个冻结种子。每个配置固定40epochs，保存20/40。必须有本包对应的预处理训练数据；若分开提供训练数据档案，应解压到同一个项目根目录，保持research/final_round_20261112/execution/bank_local路径。
+所有输出写入新的reproductions/时间戳目录，或--output指定的新目录。不能把输出放回research或output的冻结证据中，也不能覆盖已有复现目录。
+适配器复用原trainer而不改变损失、划分、种子或超参数，只移除已过期的2026墙钟截止并改为当前输出空间检查。原实验仍保留其当时的时间/空间保护代码。
+学生续训从包内原160epoch B0权重开始。重新生成整个历史基础模型和此前15个IR外折模型不是本次续训入口的一部分；它们的来源、历史训练代码和外折排除证据在附带记录中明确标出，不把已提供的预训练权重称为本轮从零训练。
+交付已真实重跑 I/2026111201 的完整 40epoch，输入、初始权重、训练代码与学习率序列核查一致，但不是逐位复现。epoch20/40 参数最大差为 0.002150/0.002292；40epoch 在三个预定旧输入上的八变换 16km 概率平均绝对差为 0.0005433，最大为 0.0112601。这是运行验证与差异量化，不是预设容差下的等价性检验；原因没有通过受控实验隔离。原模型、选择和确认预测未替换，见 REPRODUCTION_NUMERICAL_REVIEW.json 及 execution/REPRODUCTION_STUDENT_VALIDATION.json。
+
+重新训练本轮PMW教师
+python research/research_sprint_20261125_20h/reproduce_training.py --stage teacher
+加--run实际在CPU重跑五个200epoch教师、独立温度校准和跨风暴伪标签生成，输入为冻结FEATURES.npz。它不重新下载观测。已有验证已用这个入口完成真实重跑，九个伪标签数组逐位一致；见REPRODUCTION_TEACHER_VALIDATION.json。
+
+空间残差教师与条件 J 探索
+这是与核心 E/Bstar 规则分开的固定探索。design/SPATIAL_EXPLORATION_DECISION.json 记录它是否触发 J，SPATIAL_EXPLORATION_STATISTICS.json 保存完整结果或明确的未触发状态；不会据新确认改选默认模型。
+python research/research_sprint_20261125_20h/replay_spatial.py
+独立复算 J 的逐风暴/逐种子 G/MSE/CE 和描述性区间；未触发时只核验终态，不读取新参考。该入口没有新增 p 值或采用规则。
+python research/research_sprint_20261125_20h/reproduce_spatial.py --stage teacher
+默认核对空间教师原始代码、微波基模型、分区与输入；加 --run 在新目录按原配置训练五折各 50 epochs。它移除过期日期限制并使用可配置的输出空间底线，保留原每阶段一小时运行预算。硬件过慢导致预算结束时保留不完整状态，不缩短 epochs 冒充完成。
+只有 J 确实被触发并有正式 STUDENT_LOCK_J 时，才可使用 --stage student --seed 2026111201 --run 重跑相应 40epoch 学生。它仍从原 B0 起点开始，不将探索教师或学生变成新的主候选。
+空间训练入口本身不触发新的模型选择或确认采集；原 55 维摘要探针、S1 输入对照、坐标教师对照及空间探针的所有结果均保留。
+坐标教师只用 x/y，沿用同一 13 通道定义的支持、目标、风暴划分、200epoch 与独立温度校准，参数量 4,612（正式教师 6,276）。其 G=0.106190、MSE=0.070942，固定坐标基线没有复现微波教师的低误差。该描述性结果不是最优径向先验上界，不证明纯模态因果效应，也不改变核心选择或 J 门槛。代码和完整逐风暴/逐类别结果在 execution/probe_geometry_teacher.py 和 execution/teacher_geometry_probe 中。
+
+原始数据与重建边界
+原始来源为TC PRIMED v01r01以及NOAA Himawari8/9公开原始HSD观测。source/PLAN.json记录固定候选次序和排除名单，FINAL_MANIFEST记录实际纳入pass及原对象/标签/输入哈希；source中的采集与配准代码保留实际实现。Teacher FEATURE_AUDIT给出177个原始nc来源与哈希。SOURCE_ACCESS_LOG和REFERENCE_PROVENANCE记录原始文献/字段来源。
+历史数据有三波段与四波段参考支持的差异，不能重写成完全一致；见design/HISTORICAL_CLOCK_PROVENANCE.json。PMW教师另用名义AHI时钟代理，不要和新确认的源HSD行/像元时钟近似门槛混淆。
+原始source脚本记录本轮当时的下载预算、截止和绝对缓存位置；它们作为采集溯源代码保留，不承诺直接运行这些冻结脚本就能在未来同样重建所有网络对象。实际训练/推理/统计复算使用随包预处理数据和相对路径入口。若从原始观测重新生产输入，需按固定对象清单、导航/时钟和支持规范重建，并检查对应数组哈希；不能用任意下载的新版本替换后仍声称同一实验。
+HSD下载有经过原始字节等价核查的必要窗口前缀缓存，不能把缓存前缀误认为完整原始对象。原对象标识、ETag、大小、有效字节区间与窗口证明均保留。任何缺失对象和版本变化都需要单独报告。
+
+结果解释
+E为事前固定主候选；Bstar与checkpoint只在旧20开发集选一次。最终默认模型按冻结的三条件规则采用，不是在新确认上挑分数最低的一行。五个机制对比全部报告，额外描述性诊断不能替换主终点。初始工程失败、负的联合教师探针和上一轮未采用结果全部保留。
+主参考是DPR来源的类型分类，虽在KuGMI联合产品组内，却不能据组名推断类型字段直接包含GMI。没有独立地面类型验证；扩展区伪标签不是真值。空间网格和数值查询不会创造独立细尺度观测。跨风暴验证不等于跨海盆、跨年代或业务适用性验证。
+
+历史与授权
+原项目检测/时序/观测算子研究保留在历史目录及上一轮离线报告，不与本轮新确认数字混算。代码来源与上游提交/轮子哈希保留；不为全部第三方代码或数据声明统一开源许可。本次是本地完整交付，未声称已公开发布、获得DOI或被期刊接受。

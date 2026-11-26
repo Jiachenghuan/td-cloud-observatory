@@ -1,0 +1,136 @@
+{
+  "key": "v01r01/final/2022/WP/03/TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207.nc",
+  "bytes": 20208438,
+  "UTC": "20220410180207",
+  "ETag": "\"262fba61322260e16595309c9fc68c6f-3\"",
+  "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+  "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207.nc",
+  "sha256": "3b3fd43484708b52f6a14072d033bd887ea3225cf9169f9a0642623add43a915",
+  "kind": "GMI",
+  "storm": "WP032022",
+  "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\0d78f02e31703d08a0fd\\manifest.json",
+  "prefix_bytes_reused": 0,
+  "disjoint_pieces": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "sha256": "b0267633cc388f651bcf5f4396a53f2cc733750a657b3412680f1d25c16c3e32",
+      "bytes": 1048576
+    },
+    {
+      "start": 3145728,
+      "end": 4194303,
+      "sha256": "e34ee0aeed29f6644bd8ad14cafbbc11974be5aebb3b350515b85bd72cce3ca9",
+      "bytes": 1048576
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "sha256": "7cfdb8a562d129c2013fa78c52151ea693fb6add2e74317a25ecb7b9cbb23add",
+      "bytes": 1048576
+    },
+    {
+      "start": 2097152,
+      "end": 3145727,
+      "sha256": "6d058c052b0e235d751abfbb1caa6a8abd64cb0e400076967b42e698c6ab08c9",
+      "bytes": 1048576
+    },
+    {
+      "start": 6291456,
+      "end": 7340031,
+      "sha256": "15ea3a064028255570bbf62b153621e4f1a02dd5cfa62b8ce7877c2041e593c6",
+      "bytes": 1048576
+    },
+    {
+      "start": 5242880,
+      "end": 6291455,
+      "sha256": "5f1f9df825f6a671c80568e6dac256406e73e99db2f05e7eacfc2954fcd900b0",
+      "bytes": 1048576
+    },
+    {
+      "start": 4194304,
+      "end": 5242879,
+      "sha256": "2e56034d7fc26e26e29d4e32ceb8b9106c0376f75debd0d216b597daf2a55e16",
+      "bytes": 1048576
+    },
+    {
+      "start": 7340032,
+      "end": 8388607,
+      "sha256": "d03d4765b338ef2df5bae4c9ca87022f04fc4e421756741da00da1953ef1385c",
+      "bytes": 1048576
+    },
+    {
+      "start": 10485760,
+      "end": 11534335,
+      "sha256": "88f6130d16907ba4d8e7f4f3df46d3c5f850346c3f6341072523a1e5697cec21",
+      "bytes": 1048576
+    },
+    {
+      "start": 11534336,
+      "end": 12582911,
+      "sha256": "4e6395e4e0274c401983656e6b9a7dacb730f2984301cff86b522beba591c1b3",
+      "bytes": 1048576
+    },
+    {
+      "start": 9437184,
+      "end": 10485759,
+      "sha256": "b9d09d5f784980f3ddb341902f72c942574e4bdf8a9b462f0fd9fc2328f3620f",
+      "bytes": 1048576
+    },
+    {
+      "start": 12582912,
+      "end": 13631487,
+      "sha256": "e13583792fea33984a49f25391ea6d103cb96f6d89aad97d175ed4fc753d59da",
+      "bytes": 1048576
+    },
+    {
+      "start": 13631488,
+      "end": 14680063,
+      "sha256": "9b6f21fabd3338e6f224f2f2707a3c1386a28099239b870850477aef1ff165b6",
+      "bytes": 1048576
+    },
+    {
+      "start": 8388608,
+      "end": 9437183,
+      "sha256": "69bedf944af7dc9ccf3f392e1e9e98ebad5e64874e80ba4e84a9b3373fca5e73",
+      "bytes": 1048576
+    },
+    {
+      "start": 14680064,
+      "end": 15728639,
+      "sha256": "ab1fd7504be07ca367e256303a0c832761606375b788e6589be4188cdae4198f",
+      "bytes": 1048576
+    },
+    {
+      "start": 15728640,
+      "end": 16777215,
+      "sha256": "81a23b4f632e7bdb2bbdda3b3c91121f10e9edd213235f82ac4785b40eb81a89",
+      "bytes": 1048576
+    },
+    {
+      "start": 16777216,
+      "end": 17825791,
+      "sha256": "83653bd74b4ae0a8229c83e665b2bda2f80686520530d875ab301d54ba69c2c8",
+      "bytes": 1048576
+    },
+    {
+      "start": 18874368,
+      "end": 19922943,
+      "sha256": "3ed08ef60dc39e36d494320a61d3f38408eb50cc3569413e6d9b6e49b8e54085",
+      "bytes": 1048576
+    },
+    {
+      "start": 17825792,
+      "end": 18874367,
+      "sha256": "4d4e8a6255613201797e8696b0651c89abec1f5f5b0de645ff749091d3f0da2a",
+      "bytes": 1048576
+    },
+    {
+      "start": 19922944,
+      "end": 20208437,
+      "sha256": "4984693ca991ea20d09f7055a37053a6a9b3b3b0c674328682a61b688e8b51aa",
+      "bytes": 285494
+    }
+  ],
+  "HTTP_total_bound": 4
+}

@@ -1,0 +1,25 @@
+{
+  "retained_source": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20211013_1210_B15_FLDK_R20_S0410.DAT.bz2",
+  "retained_sha256": "635f9d819b2adb520b565a1237782c416bcb2e9e986152ea98b373c121aab05a",
+  "deleted_duplicate_ranges": [
+    {
+      "path": "transport_range_cache_v7\\0470a0996844536d3589\\0_1048575.part",
+      "bytes": 1048576,
+      "sha256": "a1b56d06ac14dad7bc64c2a8ec6342f13a1969a3dadd2c6b95efd0a18e239348",
+      "retained_start": 0
+    },
+    {
+      "path": "transport_range_cache_v7\\0470a0996844536d3589\\1048576_2097151.part",
+      "bytes": 1048576,
+      "sha256": "efa53eaae69866743814982f7d90172fa4ad57de6e5359531970d74fc5d79d83",
+      "retained_start": 1048576
+    },
+    {
+      "path": "transport_range_cache_v7\\0470a0996844536d3589\\2097152_3021298.part",
+      "bytes": 924147,
+      "sha256": "d839fa44f3967aeed65769f31cf0dbf21c6eb1c842b990ce4f7743832360e753",
+      "retained_start": 2097152
+    }
+  ],
+  "released_bytes": 3021299
+}

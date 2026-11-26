@@ -1,0 +1,14 @@
+{
+  "status": "PASS_EXACT_CROSS_ENVIRONMENT_MONTE_CARLO_AND_BOOTSTRAP",
+  "numpy_versions": [
+    "1.26.4",
+    "2.3.5"
+  ],
+  "synthetic_sample_sizes": [
+    31,
+    40
+  ],
+  "million_draws_each_alternative": true,
+  "results_identical": true,
+  "fresh_reference_read": false
+}

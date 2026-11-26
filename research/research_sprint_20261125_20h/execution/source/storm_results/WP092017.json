@@ -1,0 +1,89 @@
+{
+  "status": "READY",
+  "storm": "WP092017",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 100,
+  "passes": [
+    {
+      "status": "READY",
+      "storm": "WP092017",
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 100,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.npz",
+      "input_sha256": "8f7d954007b1ee0b18adf3657ed96678b0cb5a2a988a1234732f53791f417441",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.npz",
+      "sealed_label_sha256": "4558394d7b332608e3c892fd8b5911624bc94dd9367d0097f34e70bcbce28d8f",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.nc",
+      "raw_reference_sha256": "112a6ad8a7f3308c227bcc837c90296b7282fec545d04c33ca58c1489a83a9f4",
+      "rows": 598,
+      "retained_support_ratio": 1.0,
+      "orbit": 19315,
+      "overpass_epoch": 1500784896.0,
+      "metadata": {
+        "wind_kt": 40.0,
+        "development_level": "TS",
+        "overpass_epoch": 1500784896.0,
+        "center_overpass_latlon": [
+          31.020000457763672,
+          166.44000244140625
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2017-07-23T04:20:00+00:00",
+        "2017-07-23T04:30:00+00:00",
+        "2017-07-23T04:40:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    },
+    {
+      "status": "READY",
+      "storm": "WP092017",
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 100,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.npz",
+      "input_sha256": "34d58df89b98eb9456685c734acf80225c3ca25c8077c48b0f49ca1b1ec4c9f5",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.npz",
+      "sealed_label_sha256": "c8acfbe7102b3d6e051f710e936890b6d4e6eec2d508ea329eb0980663f94ee4",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.nc",
+      "raw_reference_sha256": "2f8b844fc2b04eeca5dff1f10d940a8a6f81bc3f823d38ca9315f0d7e8ac9e2b",
+      "rows": 822,
+      "retained_support_ratio": 1.0,
+      "orbit": 19321,
+      "overpass_epoch": 1500819905.0,
+      "metadata": {
+        "wind_kt": 40.0,
+        "development_level": "TS",
+        "overpass_epoch": 1500819905.0,
+        "center_overpass_latlon": [
+          31.389999389648438,
+          164.6199951171875
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2017-07-23T14:10:00+00:00",
+        "2017-07-23T14:20:00+00:00",
+        "2017-07-23T14:30:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    }
+  ],
+  "issues": []
+}

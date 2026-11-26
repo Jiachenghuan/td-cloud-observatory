@@ -1,0 +1,200 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,cite,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\graphicspath{{figures/}}
+\newcommand{\KD}{\mathcal{K}}
+\newcommand{\CE}{\mathcal{L}_{\mathrm{ref}}}
+\hyphenation{micro-wave geo-stationary pre-cip-i-ta-tion}
+\begin{document}
+\raggedbottom
+\title{From Localization to Precipitation Organization:\\Microwave Supervision for Infrared Monitoring of Weak Tropical Cyclones}
+\author{}
+\maketitle
+\begin{abstract}
+Monitoring weak tropical cyclones requires locating candidate systems and characterizing their internal precipitation. Geostationary infrared observations support frequent monitoring, but cloud-top radiances provide an ambiguous view of precipitation beneath the clouds, while radar-derived type references cover narrow orbital swaths. We investigate these complementary problems through a detection baseline study and a proposed microwave-supervised infrared retrieval. The detection study improves top-five target recall from 65.32\% to 85.48\% on an existing benchmark and quantifies the associated false-alarm cost. For precipitation retrieval, storm-cross-fitted microwave teachers supply four-class composition targets over radar overlap and a wider extension region. The proposed method redistributes a fixed distillation budget between these regions while retaining infrared-only deployment. Matched continuations control for additional optimization, overlap-only microwave supervision, and infrared self-distillation. With 107 training storms, 20 development storms, and 38 fresh confirmation storms, the proposed method reduces radial composition error by 5.75\% and cell mean squared error by 4.38\% relative to the development-selected overlap-only comparator. The paired radial-error difference is $-0.002013$, with a 95\% storm-bootstrap interval of $[-0.002895,-0.001167]$; 28 of 38 storms improve. Cell mean absolute error increases by 0.82\%. The retrieval experiment uses known centers and evaluates radar-observed support. These results demonstrate the value of supervision allocation for infrared precipitation characterization and identify its metric-dependent benefits.
+\end{abstract}
+\begin{IEEEkeywords}
+Tropical cyclones, infrared remote sensing, passive microwave, precipitation type, knowledge distillation.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{W}{eak} tropical cyclones present two linked monitoring challenges: identifying candidate systems in satellite imagery and resolving the meteorological organization within them. A detector supplies locations and candidate regions. Understanding a system's precipitation additionally requires distinguishing stratiform, convective, and shallow rain and describing how their contributions vary with radius. Together, these tasks connect the coverage of a monitoring system to the physical information associated with each observed storm.
+
+Precipitation-type organization is a useful target because the same total rainfall or cold-cloud area can arise from different combinations of precipitation regimes. GPM observations over the western North Pacific show differences in convective and stratiform coverage and radial structure between developing and nondeveloping disturbances \cite{wang2020}. Atlantic formation-period composites likewise associate changes in stratiform contribution primarily with coverage, while convective changes involve both area and intensity \cite{fritz2016}. These observations motivate estimating type composition during weak stages, beyond locating a system or outlining its cloud shield.
+
+The relevant observations have complementary strengths. Geostationary infrared (IR) imagery repeatedly samples cloud-top radiance, radar resolves precipitation type over narrow swaths, and passive microwave (PMW) radiances provide precipitation-sensitive measurements across a wider swath. An IR model trained only where radar labels are available leaves much of the PMW-observed domain unused. This suggests a concrete hypothesis: assigning part of the training supervision to additional PMW-observed locations can improve the precipitation structure recoverable from the deployed IR input.
+
+We examine this hypothesis within a two-part study. The foundational work improves candidate localization and tests whether cloud-region features help a subsequent development classifier. The main method uses a PMW teacher to supervise an IR precipitation-composition student beyond radar overlap. Its defining design is the redistribution of a fixed distillation coefficient between overlap and extension regions. The detection study and retrieval study have separate cohorts and endpoints; the retrieval experiment uses known centers to isolate the supervision question.
+
+The work contributes three results. First, it quantifies the coverage and false-alarm tradeoff of an improved detection configuration. Second, it formulates a support-balanced PMW-to-IR training strategy with storm-cross-fitted teacher targets and unchanged deployment inputs. Third, it tests that strategy against matched optimization and teacher controls on 38 fresh storms, reporting both organization gains and opposing behavior in absolute error. The experiments identify the value of the implemented supervision strategy relative to these controls.
+
+\section{Related Work}
+\subsection{Detection and Cloud Representation}
+YOLOE provides an efficient pretrained foundation for detection with text and visual prompts \cite{yoloe}. We adapt its implementation to a fixed tropical-depression category with supervised box annotations. DINOv3 supplies visual representations for additional fusion comparisons \cite{dinov3}, while frozen SAM~3.1 masks provide cloud-region features for a downstream diagnostic \cite{sam31}. These components establish the localization and representation baselines used in the first part of the study. Their evaluation considers candidate budgets, unmatched detections, and transfer between validation and test years.
+
+\subsection{Cross-Sensor Precipitation Learning}
+PMW-to-IR learning has close precedents. PRE-Net transfers multimodal swath information to an IR precipitation retrieval and uses CLDAS supervision for full-disc adaptation \cite{prenet}. GPROF-IR studies IR rain-rate retrieval using alternative satellite-derived targets, including GMI retrievals \cite{gprofir}. Razin \emph{et al.} estimate radar-derived precipitation types from GMI radiances over water \cite{razin2026}. Our study focuses on four-class composition and radial organization, with PMW pseudo-labels supplying the expanded training support. The comparison holds the student, continuation schedule, and total distillation coefficient fixed while changing where that coefficient is assigned.
+
+\subsection{Teacher Targets and Student Information}
+The statistical properties of distillation and cross-fitting have been studied by Dao \emph{et al.} \cite{dao2021} and Menon \emph{et al.} \cite{menon2021}. Teacher accuracy and successful transfer are distinct: a PMW teacher conditions on information that may be absent from IR. In addition, its behavior can change between radar overlap and the extension domain. These considerations motivate two controls here: overlap-only PMW supervision tests the support allocation, and an IR self-teacher tests the benefit beyond broad soft supervision from the deployed modality. Teacher diagnostics are reported alongside the student confirmation.
+
+\section{Methods}
+\subsection{Foundational Localization Baselines}
+The localization study compares the original YOLO26n with an adapted YOLOE-26s detector on the same images and bounding boxes. YOLOE starts from official segmentation-pretraining weights converted to a detection model and uses a fused ``tropical depression'' text embedding. Checkpoints are selected by validation detection AP. DINO-based fusion and auxiliary-training variants provide additional comparisons. All configurations retain at most five boxes per image. Architecture, pretraining, and realized output counts differ across configurations.
+
+To examine the information supplied by cloud-region refinement, a separate development-prediction diagnostic compares original-image features with original-image plus SAM region features. The region descriptors summarize mask availability, area, center, spread, and IR statistics. Missing masks remain missing. Both alternatives use the same training examples and search budget; validation selects their representation, predictor, calibration, and operating threshold. This diagnostic evaluates downstream predictive utility; pixel-level segmentation labels are unavailable.
+
+\subsection{Proposed IR Composition Retrieval}
+Figure~\ref{fig:overview} summarizes the proposed method. Let $X$ be a storm-centered IR input and $p_\theta(X)_i\in\Delta^3$ the predicted four-class composition at cell $i$. The classes are no rain, stratiform, convective, and shallow rain. A PMW teacher produces a target $q_i$ at locations with valid microwave observations. During student training, the original radar-reference objective is combined with teacher supervision on two masks: radar overlap $D$ and strict off-radar extension $U$.
+
+The student is a convolutional encoder--decoder adapted from GPROF-IR components \cite{gprofir}, with a four-class head. Its 22-channel input contains Himawari B08/B10/B13/B15 at nominal times $-20$, $-10$, and 0 minutes, validity indicators, spectral differences, coordinates, and viewing geometry. The input tensor is $22\times528\times528$, with a 520-pixel modeled crop. The model produces probabilities on an internal 4-km grid; averaging each $4\times4$ block gives a $65\times65$ composition field at 16-km spacing. Original student checkpoints are trained within this study without published rain-rate weights.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{fig01_method_overview.pdf}
+\caption{Proposed expanded PMW supervision. (a) A teacher fitted and calibrated on separate training-storm subsets converts GMI features to four-class targets; its weights are fixed during student optimization. The spatial diagram distinguishes radar overlap $D$ from strict extension $U$. (b) The IR student receives reference cross-entropy and two equally weighted, per-pass-normalized distillation terms. Gradients update the student. (c) Deployment retains the IR/geometry encoder--decoder and composition output. Diagram glyphs, including output maps and profiles, are schematic; the IR thumbnail illustrates a real observation.}
+\label{fig:overview}
+\end{figure*}
+
+\subsection{Storm-Cross-Fitted PMW Teacher}
+The teacher uses 13 GMI brightness-temperature channels: nine S1 and four S2 channels. Within each cell, channel means and population standard deviations over common valid queries, together with normalized $x,y$, form 28 features. A $28\rightarrow64\rightarrow64\rightarrow4$ ReLU multilayer perceptron predicts composition using soft cross-entropy. Feature normalization is estimated on fitting data. Training lasts 200 epochs, followed by scalar temperature calibration over $[0.5,5]$.
+
+Five storm folds generate the teacher targets. For each held-out fold, the remaining storms are divided into fitting and calibration subsets. Thus, every target storm is excluded from both fitting and calibration of its teacher. The calibrated teacher supplies probabilities on overlap and extension within that storm. This procedure makes the student targets out of fold with respect to teacher training.
+
+The shared PMW mask retains 124,091 overlap cells and 227,145 extension cells across 177 training passes. Extension requires zero numerical queries within 4~km of any available radar geolocation, irrespective of class. This excludes partly radar-covered and unclassified radar cells from $U$. Association and timing rules are given in the experimental setup and Supplementary Material~S1.
+
+\subsection{Supervision Allocation and Deployment}
+Let $y_i$ denote the original radar-reference composition. For a mask $A$, define the per-pass normalized teacher loss
+\begin{equation}
+\KD(A)=-\frac{1}{|A|}\sum_{i\in A}\sum_{c=1}^{4}q_{ic}\log p_{\theta,ic}.
+\label{eq:kd}
+\end{equation}
+The proposed expanded-supervision objective is
+\begin{equation}
+\mathcal L_{\mathrm{expanded}}=\CE+0.25\KD(D)+0.25\KD(U),
+\label{eq:proposed}
+\end{equation}
+where $\CE$ is the original reference cross-entropy. Relative to overlap-only distillation with coefficient 0.50, this objective reallocates half of the coefficient to new locations. Per-pass normalization keeps the total coefficient fixed even though $|U|>|D|$. All training passes satisfy the support requirements.
+
+The design expands the locations constraining the student while preserving the original reference targets and update budget. PMW features, teacher probabilities, and radar masks are training quantities. At deployment, the same IR and geometry inputs directly produce the composition field. A radial summary averages these predictions within distance bands around the known storm center. Evaluation uses the subset of each band with an eligible reference.
+
+\section{Experiments}
+\subsection{Datasets and Reference Construction}
+Table~\ref{tab:data} separates the two evaluation settings. The detection benchmark uses 2024 validation and 2025 test scenes. Its test set has been evaluated repeatedly during development, and every scene contains an annotated target. The retrieval bank contains 107 training storms, 20 previously exposed development storms, and 38 fresh confirmation storms. Models and confirmation predictions are fixed before extracting references for scoring. Data-availability quality control occurs during acquisition.
+
+\begin{table}[t]
+\caption{Evaluation Cohorts}\label{tab:data}\centering\footnotesize
+\begin{tabular}{llrr}\toprule
+Task & Split & Events/storms & Images/passes\\\midrule
+Detection & Train & 147 & 862\\
+ & Validation & 18 & 98\\
+ & Test & 21 & 121\\\midrule
+Composition & Train & 107 & 177\\
+ & Development & 20 & 35\\
+ & Confirmation & 38 & 66\\\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{.97\columnwidth}{\scriptsize Detection has 911/104/124 annotated targets. Composition has 124,105/24,334/44,834 reference-eligible cells.}
+\end{table}
+
+Confirmation acquisition follows a fixed list of 44 unused storms after excluding previously accessed storms, shared GPM orbits, and shared Himawari objects. Exhausting that list yields 38 eligible storms and six without eligible source data. The stopping rule also permits a 40-storm target or the acquisition deadline. Eligibility depends on fixed source-quality rules. Selected overpasses span 2016--2022 and 23--45~kt within the predefined 10--45~kt range. The split provides fresh storms within the archive, rather than a future-year holdout.
+
+The type reference is the Ku-radar-derived \texttt{mainprecipitationType} field in TC PRIMED v01r01 \cite{tcprimed,tcprimeddoc}. Codes 0, 1, 2, and 4 define the four retained classes; other and missing values are excluded from the composition denominator. A storm-centered Lambert azimuthal equal-area grid has 16-km cells and a 500-km evaluation radius. Each cell contains 64 numerical queries at 2-km spacing and requires at least 52 known matched queries. Queries may share a native footprint, so this target describes the sampled reference composition rather than independent 2-km measurements.
+
+Fresh reference queries match a valid radar center within 4~km and approximate HSD row/pixel times within 900~s for all four current IR bands. PMW association uses an 8-km nearest-center tolerance for S1 and S2, a 180-s PMW--radar window on overlap, and a 900-s nominal AHI window. Historical training labels retain a three-band/four-band timing difference. The complete rules and class-support construction appear in Supplementary Material~S1.
+
+\subsection{Baselines, Controls, and Training}
+The retrieval comparison uses four continuations from each of three original 160-epoch student checkpoints. The original model B0 is retained without further updates. Table~\ref{tab:controls} names each continuation and its role. The proposed method E is fixed as the primary candidate before development evaluation.
+
+\begin{table*}[t]
+\caption{Retrieval Methods and the Question Addressed by Each Control}\label{tab:controls}\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lp{.28\textwidth}p{.47\textwidth}}\toprule
+Method & Added teacher supervision & Role in the comparison\\\midrule
+Original IR (B0) & None; original checkpoint & Starting point before continuation.\\
+CE continuation (C) & None; 40 more reference-only epochs & Controls for extra optimization.\\
+Overlap PMW (D) & $0.50\KD_{\mathrm{PMW}}(D)$ & Tests PMW transfer within radar support.\\
+IR self-teacher (I) & $0.25\KD_{\mathrm{IR}}(D)+0.25\KD_{\mathrm{IR}}(U)$ & Controls for broad soft supervision from IR.\\
+Expanded PMW (E) & $0.25\KD_{\mathrm{PMW}}(D)+0.25\KD_{\mathrm{PMW}}(U)$ & Proposed allocation of PMW supervision across both regions.\\\bottomrule
+\end{tabular}
+\end{table*}
+
+All continuations use 40 epochs, paired batches and geometric augmentations, fresh AdamW, cosine learning rate $3\times10^{-5}$ to $3\times10^{-6}$, weight decay $10^{-3}$, batch size two, BF16, and gradient clipping at five. Twelve fits cover four methods and three seeds. Prediction averages eight dihedral transforms and three seeds.
+
+The IR self-teacher averages three archived baseline models from the appropriate held-out storm fold, using 15 fold/seed models in total and temperature one. It has full-domain predictions on the same $D/U$ masks. Its targets average whole-cell $4\times4$ probabilities; the PMW teacher is fitted to the valid radar--microwave query intersection. Accordingly, E--I compares teacher strategies that differ in capacity, calibration, and target operator as well as sensing input.
+
+Development evaluates epochs 20 and 40 and selects the lowest-$G$ admissible comparator from B0/C/D/I using the predefined MSE guard. The E checkpoint is selected within its fixed method. The resulting policies are overlap PMW D40 and expanded PMW E40. Selection is performed once after all 27 development predictions are available. The exact guard and tie rules are specified in Supplementary Material~S3.
+
+\subsection{Metrics and Statistical Analysis}
+Detection uses one-to-one IoU $\geq0.5$ matching. Top-five recall $R_5$ is the matched fraction of annotated targets; false positives per image (FPI) count unmatched retained boxes. AP101 uses 101-point precision interpolation at IoU 0.5. Saved-score threshold sweeps describe the recall--FPI tradeoff.
+
+The primary retrieval endpoint is radial composition error. For pass $p$ of storm $s$, let $\mathcal R_{sp}$ contain eligible 100-km annuli within 500~km; each requires ten reference-eligible cells. Prediction and reference means use identical cells. Define
+\begin{align}
+g_{sp}&=\frac{1}{2|\mathcal R_{sp}|}\sum_{r\in\mathcal R_{sp}}\sum_{c\in\{\mathrm{strat},\mathrm{conv}\}}|\bar p_{sprc}-\bar y_{sprc}|,\\
+G&=\frac{1}{S}\sum_s\frac{1}{P_s}\sum_p g_{sp}.
+\label{eq:g}
+\end{align}
+Cell MSE and MAE average the four class errors with the same pass-then-storm weighting. Primary predictions use whole-cell probability means. A secondary operator averages only known reference queries.
+
+Paired uncertainty resamples storms 100,000 times for a percentile 95\% interval. The primary one-sided sign-flip test uses $10^6$ fixed-seed Monte Carlo draws with a $+1$ correction. Five common-40-epoch contrasts---D--C, E--D, E--C, I--C, and E--I---use two-sided sign-flip tests with Holm correction. Sign-flip inference assumes sign exchangeability under the null. Seeds provide training sensitivity checks and are not additional storm samples. Contrast intervals are descriptive and not simultaneous.
+
+\subsection{Foundational Detection Results}
+The YOLOE configuration covers 106/124 test targets (85.48\%) compared with 81/124 (65.32\%) for YOLO26n, a 20.16-point increase under the common top-five ceiling (Fig.~\ref{fig:det}). Mean output counts increase from 3.02 to 4.98 boxes per image, and YOLOE produces 497 unmatched boxes (4.107 FPI). DINO fusion achieves higher validation recall and test AP101 but lower test top-five recall. Table~\ref{tab:detection} reports the full comparison.
+
+\input{tables/detection.tex}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{fig02_detection_tradeoff.pdf}
+\caption{Detection baseline study. (a) Recall versus unmatched boxes per image from saved-score sweeps. (b) Top-five recall on validation and test sets. These outcomes characterize the existing benchmark and its operating tradeoffs; all settings use IoU $\geq0.5$ matching.}\label{fig:det}
+\end{figure*}
+
+Adding SAM region features changes development-prediction AP from 0.7686 to 0.7712. The paired difference is 0.002516, with interval $[-0.058418,0.066048]$ over 19 connected storm/overlapping-hour groups. Validation AP decreases from 0.7795 to 0.7671. The selected original-image model therefore remains the deployed head. The two alternatives use validation-selected temporal representations, so this is a package comparison. Together, the localization and region results establish candidate coverage and motivate evaluating physical characterization with its own reference target.
+
+\subsection{Confirmation of the Proposed Retrieval}
+Expanded PMW supervision achieves $G=0.032977$ against the selected overlap-PMW comparator's $0.034990$ (Table~\ref{tab:policies}). The difference is $-0.002013$, with 95\% interval $[-0.002895,-0.001167]$ and one-sided $p=1.90\times10^{-5}$. Radial error falls by 5.75\%, and 28/38 storms improve. Cell MSE falls from 0.028911 to 0.027646, a 4.38\% reduction. Figure~\ref{fig:confirmation} shows all fixed methods and the paired storm distribution.
+
+\input{tables/policies.tex}
+\input{tables/mechanisms.tex}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{fig04_confirmation_named.pdf}
+\caption{Fresh-storm retrieval results. (a) All fixed methods, with lower $G$ indicating better radial composition. (b) One point per storm; points below the diagonal favor expanded PMW. (c) Paired contrasts and 95\% percentile intervals. The intervals are descriptive; Holm-adjusted tests are given in Table~\ref{tab:mechanisms}. Here pp denotes percentage points of composition.}\label{fig:confirmation}
+\end{figure*}
+
+All five planned contrasts survive Holm correction. IR self-distillation improves over CE continuation, while expanded PMW further reduces $G$ by 4.70\% relative to the IR self-teacher ($p_{\mathrm{Holm}}=0.003129$). Expanded PMW also improves over both CE continuation and overlap-only PMW. Thus, extra optimization and broad IR-generated soft labels do not fully account for its gain. Although IR self-distillation has lower confirmation $G$ than overlap PMW, the primary comparator remains the one selected on development data.
+
+\subsection{Error Tradeoffs and Spatial Behavior}
+The improvement depends on the error measure (Fig.~\ref{fig:tradeoffs}). All four class MSEs decrease, and soft cross-entropy improves from 0.447915 to 0.431180. Radial amplitude and centered-shape errors also decrease. Cell MAE increases from 0.078368 to 0.079012 (0.82\%), with small increases in all four class MAEs; shallow-rain radial MAE increases from 0.008251 to 0.008369. The proposed method therefore better matches the radial and squared-error endpoints while incurring a small absolute-error cost.
+
+\begin{figure*}[p]\centering
+\includegraphics[width=\textwidth]{fig05_metric_tradeoffs.pdf}
+\caption{Expanded PMW relative to overlap PMW. Negative changes indicate lower error. Aggregate metrics and class-specific changes distinguish the improvement in MSE and radial organization from the increase in cell MAE.}\label{fig:tradeoffs}
+\end{figure*}
+
+The three paired-seed $G$ differences are $-0.001931$, $-0.001991$, and $-0.002102$. The known-query prediction operator yields a difference of $-0.002009$, with interval $[-0.002890,-0.001163]$. These diagnostics support consistency across fitted seeds and within-cell averaging choices.
+
+Figure~\ref{fig:cases} illustrates the first, middle, and last lexicographic confirmation storms using their earliest eligible passes. Its difference maps expose where expanded supervision improves or worsens cell MSE. They complement the complete storm-level analysis by showing that local gains and losses coexist within a scene. The same storm cases were selected by this fixed rule before the writing revision.
+
+\begin{figure*}[p]\centering
+\includegraphics[width=\textwidth]{fig06_spatial_errors.pdf}
+\caption{Fixed spatial examples. The first three columns show convective composition on identical reference-eligible cells. The fourth shows the change in four-class cell MSE, expanded minus overlap PMW: blue favors expansion and red favors overlap. A common scale is used across storms; gray is missing reference support. This display includes all eligible reference cells and does not require PMW-teacher validity.}\label{fig:cases}
+\end{figure*}
+
+\subsection{Teacher and Support Diagnostics}
+On held-out training storms, the calibrated PMW teacher has $G=0.014178$ and MSE $=0.007940$, compared with $0.035894$ and $0.027736$ for the IR self-teacher. A coordinate-only MLP under the same partition and support has $G=0.106190$. On common confirmation support, the PMW ensemble has descriptive $G=0.015976$ versus the expanded student's $0.032992$, retaining 44,790 cells across all 66 passes. The teacher advantage supplies a useful source of supervision, but substantial sensor-dependent information remains beyond the student's current predictions.
+
+Overlap plus extension provides 2.83 times as many cells as overlap alone. Extension has higher teacher entropy (0.3274 versus 0.2735) and more samples with a standardized TB feature beyond $|z|=3$ (0.1878 versus 0.1569). Confidence filtering also changes class balance: the lowest-entropy quarter of overlap targets is 92.14\% no rain and 0.075\% convective. These diagnostics favor explicit support controls over assuming that confident pseudo-labels represent all regimes equally.
+
+Additional fixed probes give $G=0.014689$ for S1-only inputs and $0.014199$ after appending direct IR summaries. A spatial-IR residual teacher reaches $0.013469$ on the training-storm folds. Its conditional student branch is not activated because the prespecified development trigger is false. Supplementary Material~S2 reports these exploratory teacher results, including adverse class-specific changes.
+
+\clearpage
+\section{Conclusion and Discussion}
+The study connects candidate coverage with precipitation characterization through two separately evaluated tasks. The foundational detector improves top-five recall while exposing a substantial false-alarm cost. The main retrieval experiment demonstrates that reallocating a fixed PMW-distillation coefficient to wider observation support reduces IR radial composition error by 5.75\% and cell MSE by 4.38\% on 38 fresh storms. Matched continuation and IR self-teacher controls make the result more informative than a comparison against an unchanged starting model alone.
+
+The mechanism supported by these comparisons is the implemented combination of teacher targets and supervision allocation. Expanded supervision changes training locations and their class/radiance distributions, while reducing the coefficient assigned to overlap. The PMW and IR teachers also differ in capacity, calibration, and target construction. Equal loss coefficients consequently identify a matched training strategy, rather than a pure causal effect of microwave sensing. The teacher--student gap and the different outcomes of summary-IR and spatial-IR teachers further suggest that conditioning information and its representation matter for transfer.
+
+The confirmation population comprises availability-filtered weak stages in the western North Pacific archive. Its type reference is a satellite-radar classification, and scoring covers observed portions of radial bands; extension accuracy remains unmeasured. Channel footprints and historical timing rules introduce additional observational heterogeneity. The detection and retrieval cohorts are separate, and retrieval uses known centers. Co-located evaluation of detected-center errors, independent years or basins, and more closely matched teacher operators would directly test the broader scope of the approach.
+
+The practical outcome is a deployable IR/geometry model whose training benefits from wider PMW observations, with improved organization and squared-error metrics and a small MAE increase. This provides a concrete basis for studying how complementary satellite observations should be allocated during learning.
+
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

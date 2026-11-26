@@ -1,0 +1,18 @@
+{
+  "UTC": "2026-11-12T09:01:56.766362+00:00",
+  "new_F_storage_bytes": {
+    "new_confirmation": 277380802,
+    "shared_bank": 2430700430,
+    "models": 43174152,
+    "confirmation_inputs": 0,
+    "confirmation_predictions": 0,
+    "confirmation_reference": 0
+  },
+  "active_C_bank_bytes": 2430753132,
+  "total_new_C_and_F_bytes": 5182008516,
+  "limit_bytes": 30064771072,
+  "C_free_bytes": 59823960064,
+  "F_free_bytes": 43595857920,
+  "F_backup_included": true,
+  "prior_migrated_preserved_caches_excluded": true
+}

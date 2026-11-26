@@ -1,0 +1,18 @@
+{
+  "storm": "WP122018",
+  "allocation": "sealed_external_test",
+  "pass_id": "TCPRIMED_v01r01-final_WP122018_GMI_GPM_025003_20180723205056",
+  "stage": "IR_SOURCE_DOWNLOAD",
+  "metadata": {
+    "wind_kt": 25.0,
+    "development_level": "TD",
+    "overpass_epoch": 1532379056.0,
+    "center_overpass_latlon": [
+      38.369998931884766,
+      117.43000030517578
+    ],
+    "radar_availability": 1.0,
+    "IR_availability": 1.0,
+    "eligible_metadata": true
+  }
+}

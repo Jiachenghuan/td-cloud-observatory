@@ -1,0 +1,46 @@
+{
+  "F_free_bytes": 43895488512,
+  "files": [
+    {
+      "bytes": 2991428,
+      "sha256": "5a18ed26ed62dac4bd6b292af89ced3f452202213b0b7523cf0f83a9bc43ddb8",
+      "name": "M.npy"
+    },
+    {
+      "bytes": 47860928,
+      "sha256": "3cd94d820b8aba3db91bcd3f7984f11bee16a663579e52435c329b7656709e2e",
+      "name": "NC.npy"
+    },
+    {
+      "bytes": 191443328,
+      "sha256": "55dfcc6cb6660c3c0d14a17794c1c7274e54c7300fe1b93645f682798e238c4b",
+      "name": "NID.npy"
+    },
+    {
+      "bytes": 232780,
+      "sha256": "96f5b04ed3120d090cb334ef39715f21056a7aa5b5989634109c6e43b7c7dba4",
+      "name": "READY.json"
+    },
+    {
+      "bytes": 5036718,
+      "sha256": "4afe16e3c38cc1e1de04d86d7ed33387fa51d9436fefd4ecc66a7fee2b70ad50",
+      "name": "ROWS.npz"
+    },
+    {
+      "bytes": 2171169920,
+      "sha256": "4e4d1918c288263f521f57781d88447d31c28a469a5dfbc81925820cd69bf8cc",
+      "name": "X.npy"
+    },
+    {
+      "bytes": 11965328,
+      "sha256": "6982512a930bba34480d0944e52bb3d010e5e2debea4d9b52050138a6545cd4f",
+      "name": "Y.npy"
+    }
+  ],
+  "source": "F:/CodexScratch/random_signal_final_round_20261112/shared_bank",
+  "C_free_bytes": 60008243200,
+  "status": "COMPLETE_HASH_VERIFIED_C_ACTIVE_BANK_F_BACKUP_RETAINED",
+  "backup_counts_against_storage_budget": true,
+  "destination": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\final_round_20261112\\execution\\bank_local",
+  "deletion_policy_rejected": true
+}

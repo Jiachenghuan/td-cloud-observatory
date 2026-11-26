@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE_IR_ONLY_INFERENCE",
+  "samples": 1,
+  "device": "cpu",
+  "seconds": 16.282412400003523,
+  "tta": "tta",
+  "input_sha256": "a22759ba9abec55474caf45856eb0ea5abda453cfa80a65cee31e10acc3853e5",
+  "manifest_sha256": "16a235ca20a07e93e8b031a2cb181c2194a2f76a33c1fc64533e488c530f3334",
+  "checkpoint_sha256": [
+    "1e761bdb1f6cd67eee0b9afb687f36af36b25ac65a86b3361e9306110655862e"
+  ],
+  "output_sha256": "ae8d8c5d7ea3fd1993f0109816ea104c53a842a7000df08ad197116fcc5470bc",
+  "reference_or_microwave_inputs_used": false,
+  "output": "Four-class area composition on the 16 km full-cell grid",
+  "scope": "The output grid is not a reference coverage mask; external accuracy was measured only on eligible reference support."
+}

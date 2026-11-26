@@ -1,0 +1,35 @@
+{
+  "year": 2017,
+  "ATCF_ID": "WP262017",
+  "prefix": "v01r01/final/2017/WP/26/",
+  "hash": "e203329bfbfb5ab1758e8268c1d70f4529d2b33ae4a87038cfc3ab1c47d79fb3",
+  "original_rank_1based": 214,
+  "new_candidate_index": 139,
+  "v6_candidate_rank": 92,
+  "allocation": "sealed_external_test",
+  "final_round_rank": 60,
+  "sprint_rank": 28,
+  "files": [
+    {
+      "key": "v01r01/final/2017/WP/26/TCPRIMED_v01r01-final_WP262017_GMI_GPM_020669_20171018054341.nc",
+      "bytes": 15591859,
+      "UTC": "20171018054341",
+      "ETag": "\"437681aee9a71dcd9a7e62ebbf562625-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/26/TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248.nc",
+      "bytes": 16770665,
+      "UTC": "20171019045248",
+      "ETag": "\"61ac7bd12b7dcf62aa534cc6d7c47fbd-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/26/TCPRIMED_v01r01-final_WP262017_GMI_GPM_020691_20171019162037.nc",
+      "bytes": 13857904,
+      "UTC": "20171019162037",
+      "ETag": "\"e5e3cff1fd724c972546bc3c2a682dc1-2\""
+    }
+  ],
+  "catalog_URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/?list-type=2&prefix=v01r01%2Ffinal%2F2017%2FWP%2F26%2F&max-keys=1000",
+  "listing_sha256": "d1cd44bf2cdb1a7d7037b2709ae20e9cfa6930fc705b62f82dba9badf5f097aa",
+  "class_statistics": "NOT_READ"
+}

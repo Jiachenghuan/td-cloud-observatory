@@ -1,0 +1,19 @@
+{
+  "status": "PASS_STATIC_SPATIAL_SOURCE_AND_EXISTING_BASE_BINDINGS",
+  "UTC": "2026-11-25T11:42:50.144312+00:00",
+  "code_lock_sha256": "aa3508ee93d6292f2f23ced0184904bbf415606486b6ccc99514113a23b8ee76",
+  "checks": [
+    "Actual five source partitions/temperature/checkpoint hashes match original PSEUDO_LOCK records",
+    "Frozen PMW parameters requires_grad false; cached original uncalibrated logits, original normalization, before/after checkpoint hashes",
+    "Only FIT pass indices enter optimizer; same D targets/masks, per-pass mean then inverse storm-pass-count weights",
+    "Fresh fold-seeded CNN,50epoch fixed optimizer/schedule; D4 IR geometry/base-logits/Y/D transformed together",
+    "Calibration inference unaugmented eval; new scalar T optimized solely on original calibration storms with matching per-cell weights",
+    "Outer-heldout inference only after fixed training; each pass assigned once; five required probability versions saved with original identity/support arrays",
+    "Both final heads zero; exact architecture gives52528 parameters,118pixel convolutional path plus global dependencies",
+    "Budget failure or other failure produces explicit incomplete RESULT; no shortened final teacher substituted",
+    "Artifact keys/status conform to frozen decision analyzer; training source and diagnostic scope do not access exposed20 or fresh labels"
+  ],
+  "limitations": "Static review and current-source hash/partition verification; actual GPU fit completion, probability metrics and J trigger will be independently checked only when artifacts finish.",
+  "GPU_started_by_design": false,
+  "new_confirmation_labels_read": false
+}

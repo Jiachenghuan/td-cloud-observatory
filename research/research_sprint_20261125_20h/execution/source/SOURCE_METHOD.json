@@ -1,0 +1,14 @@
+{
+  "class_definition_source": "https://rammb-data.cira.colostate.edu/tcprimed/TCPRIMED_v01r01_documentation.pdf",
+  "classes": {
+    "0": "no rain",
+    "1": "stratiform",
+    "2": "convective",
+    "3": "other/unknown excluded",
+    "4": "shallow rain"
+  },
+  "labels_dataset": "radar_radiometer/KuGMI/mainprecipitationType",
+  "no_rain_rate_target": true,
+  "strict_past_reference": "Historical AHI pixel times before current AHI pixel times, not guaranteed pre-DPR forecast",
+  "selection_rain_statistics": false
+}

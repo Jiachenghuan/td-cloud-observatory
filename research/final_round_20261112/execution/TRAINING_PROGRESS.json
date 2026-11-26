@@ -1,0 +1,15 @@
+{
+  "status": "FULL_TRAINING",
+  "config": "O",
+  "seed": 2026111221,
+  "epoch": 160,
+  "training_seconds": 2631.750553302001,
+  "latest": {
+    "epoch": 160,
+    "loss": 0.5377654376533929,
+    "gradient_norm_mean": 2.005395731899176,
+    "gradient_norm_max": 5.844161033630371,
+    "seconds": 16.38406620034948,
+    "lr": 3e-05
+  }
+}

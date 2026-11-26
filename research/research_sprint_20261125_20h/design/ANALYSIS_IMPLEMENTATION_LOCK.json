@@ -1,0 +1,42 @@
+{
+  "status": "TESTED_AND_FROZEN_BEFORE_CONFIRMATION_ACCESS",
+  "UTC": "2026-11-25T10:39:47.306556+00:00",
+  "code_hashes": {
+    "evaluation_core.py": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7",
+    "reference_operators.py": "7d77a111b2948d02973f561bfd5a50749ff3aece20571bf568fb1def5335784e",
+    "select_development.py": "a06df9c74da25fe0bf140c7527c970e00d02183b2846169beff723d288ab7660",
+    "analyze_confirmation.py": "ab2acb9f89014ca115889f8f3fcc2370109ed5352db460081266aa22ab85e73a"
+  },
+  "contract_hashes": {
+    "IMPLEMENTATION_CONTRACT.json": "54acd83a71a685c838eabbd8a353ef78a913ed5274674f0eac6e38a5fea0ff55",
+    "VALIDATION_PROTOCOL.json": "db911f622d207bf483f57c4143636348ab08673aff66f7cf9e98ead9db900e9e",
+    "CORE_SUPPLEMENT_V2.json": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e"
+  },
+  "test_result_hashes": {
+    "ANALYSIS_TEST_RESULT.json": "e2132794e5e6086b0d9bbb6c016b543b05b034124067bc0874313a58d1ffdbdc",
+    "PIPELINE_TEST_RESULT.json": "815c7848ed6235ef5269f9d8cad88915605e6458814f6b7fe9d4e9dbe5f8bfdd"
+  },
+  "PMW_diagnostic_supplement_sha256": "42b2969005854e680d04baff67192673991233b3197b74a325c792c3556bf713",
+  "bootstrap": {
+    "unit": "paired storm",
+    "replicates": 100000,
+    "seed": 2026112505,
+    "method": "percentile95"
+  },
+  "signflip": {
+    "exact_N_at_most": 24,
+    "MC_draws": 1000000,
+    "MC_seed": 2026112506,
+    "correction": "+1"
+  },
+  "main": "E vs Bstar selected once from B0/C/D/I using all27 exposed-development predictions",
+  "mechanism_family": [
+    "D-C",
+    "E-D",
+    "E-C",
+    "I-C",
+    "E-I"
+  ],
+  "mechanism_policy": "40epoch three-seed probability ensemble; two-sided Holm5",
+  "new_confirmation_labels_read": false
+}

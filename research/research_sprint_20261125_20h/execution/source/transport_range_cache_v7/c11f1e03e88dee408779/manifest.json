@@ -1,0 +1,25 @@
+{
+  "key": "AHI-L1b-FLDK/2022/09/05/2040/HS_H08_20220905_2040_B15_FLDK_R20_S0410.DAT.bz2",
+  "size": 2799699,
+  "ETag": "\"eed2fab59c17a26804bac797c05fd2e0\"",
+  "prefix_file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\c11f1e03e88dee408779\\prefix_1795602994521326500.bin",
+  "prefix_bytes": 0,
+  "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "chunks": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\c11f1e03e88dee408779\\0_1048575.part"
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\c11f1e03e88dee408779\\1048576_2097151.part"
+    },
+    {
+      "start": 2097152,
+      "end": 2799698,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\c11f1e03e88dee408779\\2097152_2799698.part"
+    }
+  ]
+}

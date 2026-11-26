@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_DESCRIPTIVE_DISPLAY_PLAN_BEFORE_FRESH_OUTCOMES",
+  "UTC": "2026-11-25T11:41:10.012829+00:00",
+  "models": "Frozen selected E and Bstar; reference on identical eligible cells",
+  "membership": "All final confirmation storms, lexicographic default first, no outcome-selected examples",
+  "rings": "0\u2013100/100\u2013200/200\u2013300/300\u2013400/400\u2013500km; >=10 eligible cells/pass/ring",
+  "aggregation": "Per-pass mean within each eligible ring, then per-ring mean across available passes. Missing rings remain missing.",
+  "primary_endpoint_unchanged": true,
+  "limitation": "Curve averaging may cancel errors across passes; displayed formal storm deltaG is taken from the original pass-wise endpoint.",
+  "input_labels_read_before_plan": false
+}

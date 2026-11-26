@@ -1,0 +1,47 @@
+{
+  "status": "PASS_INDEPENDENT_SPATIAL_TEACHER_METRIC_REPLAY",
+  "decision_sha256": "c3a43c1a04aca83fa5292a4b94d9884c72d6a186af42b05ee738588dfa45de78",
+  "pseudo_sha256": "49b38e1efb006822fbc5ce166c472117dc82f0aedd59b6ba2e4b51b664ebe1ec",
+  "code_sha256": "e2836aa6f3526d8c21ed42320cae831a4642bc54ec96c06f8b5f8cbb55773322",
+  "independent_evaluator_sha256": "cf0b4b0d6c46d2919f9c21cb4a4a50f3640bc85a4efe5c4bbba43d36f7701017",
+  "results": {
+    "PMW_raw": {
+      "G": 0.014131964985275136,
+      "MSE": 0.007942242559225578,
+      "CE": 0.2724676733546195,
+      "storms": 107,
+      "maximum_perstorm_replay_difference": 1.1102230246251565e-16
+    },
+    "PMW_originalT": {
+      "G": 0.014178190509694232,
+      "MSE": 0.007939899234077678,
+      "CE": 0.27245392244540834,
+      "storms": 107,
+      "maximum_perstorm_replay_difference": 1.1102230246251565e-16
+    },
+    "joint_raw": {
+      "G": 0.01327263036690946,
+      "MSE": 0.007849987429923046,
+      "CE": 0.2717072003738656,
+      "storms": 107,
+      "maximum_perstorm_replay_difference": 1.1102230246251565e-16
+    },
+    "joint_originalT": {
+      "G": 0.01341093417887573,
+      "MSE": 0.007854656168561474,
+      "CE": 0.2717700305712267,
+      "storms": 107,
+      "maximum_perstorm_replay_difference": 1.1102230246251565e-16
+    },
+    "joint_newT": {
+      "G": 0.013468885760581884,
+      "MSE": 0.007855335355901282,
+      "CE": 0.27175956587897204,
+      "storms": 107,
+      "maximum_perstorm_replay_difference": 1.1102230246251565e-16
+    }
+  },
+  "new_confirmation_read": false,
+  "new_fit_or_selection": false,
+  "scope": "Descriptive reuse of107trainingstorms. No additional statistical test, transfer guarantee or new student result."
+}

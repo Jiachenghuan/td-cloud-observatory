@@ -1,0 +1,9 @@
+{
+  "UTC": "2026-11-25T10:28:05Z",
+  "failure": "Calibration objective closure referenced logits name overwritten by heldout inference, causing shape mismatch while writing diagnostics after fold0. No READY pseudo targets or studentKDfit produced.",
+  "repair": "Separate calibration_logits and heldout logits; same initialization/splits/training/calibration; deterministic rerun.",
+  "old_code_sha256": "e1b76f449c5c856f11e82d37898de8523b7d5f0c078b5712a574c2d075f52543",
+  "new_code_sha256": "c9f23a3e309a26332f220cff460b0b46493a5a6e127f9a35f77cde018fab7326",
+  "log": "teacher_fit.log",
+  "completed_teacher_epochs_before_failure": 200
+}

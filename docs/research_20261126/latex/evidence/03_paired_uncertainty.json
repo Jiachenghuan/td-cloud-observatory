@@ -1,0 +1,19 @@
+{
+  "events": 21,
+  "observation_groups": 19,
+  "targets": 124,
+  "method": "Paired percentile bootstrap of storm/overlapping-hour connected groups; 2000 draws, seed 42",
+  "valid_replicates": 2000,
+  "skipped_single_class": 0,
+  "delta_ap_B_minus_A": {
+    "point": 0.002515680057013192,
+    "low": -0.05841783506216471,
+    "high": 0.06604835058997732
+  },
+  "delta_brier_B_minus_A": {
+    "point": -0.0008052448077244236,
+    "low": -0.03443868473299356,
+    "high": 0.030434938117334928
+  },
+  "note": "Uncertainty conditional on the fitted models. Does not include retraining variation; not used for model, threshold or prompt selection."
+}

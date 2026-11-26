@@ -1,0 +1,344 @@
+{
+  "UTC": "2026-11-12T08:14:14.771234+00:00",
+  "files": 211984,
+  "largest_files": [
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\torch_cuda.dll",
+      "bytes": 908187136
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\torch_cuda.dll",
+      "bytes": 908187136
+    },
+    {
+      "path": "research\\problem_research_20261029\\design\\research_v6_10h\\expanded_training_v1\\Xmotion.npy",
+      "bytes": 878821408
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cublasLt64_12.dll",
+      "bytes": 674667520
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cublasLt64_12.dll",
+      "bytes": 674667520
+    },
+    {
+      "path": "output\\temporal_precipitation_v6_evidence.zip",
+      "bytes": 523718503
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_engines_precompiled64_9.dll",
+      "bytes": 513926688
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cudnn_engines_precompiled64_9.dll",
+      "bytes": 513926688
+    },
+    {
+      "path": "research\\problem_research_20261029\\control\\research_v5_temporal\\organization_v1\\current_field.npy",
+      "bytes": 457719728
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusparse64_12.dll",
+      "bytes": 379535872
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cusparse64_12.dll",
+      "bytes": 379535872
+    },
+    {
+      "path": "research\\problem_research_20261029\\design\\research_v6_10h\\catboost_deps\\catboost\\_catboost.pyd",
+      "bytes": 336880128
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_000.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_001.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_002.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_003.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_004.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_005.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_006.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_007.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_008.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_009.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_010.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_011.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_012.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_013.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_014.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_015.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_016.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_017.npy",
+      "bytes": 308281472
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_adv64_9.dll",
+      "bytes": 282445872
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cudnn_adv64_9.dll",
+      "bytes": 282445872
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cufft64_11.dll",
+      "bytes": 276121600
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cufft64_11.dll",
+      "bytes": 276121600
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll",
+      "bytes": 265089024
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll",
+      "bytes": 265089024
+    },
+    {
+      "path": "research\\auto_research\\envs\\cpu_v1\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll",
+      "bytes": 264942080
+    },
+    {
+      "path": "research\\problem_research_20261029\\control\\research_v5_temporal\\translation_inputs_v1\\dev.npz",
+      "bytes": 256666657
+    },
+    {
+      "path": "research\\auto_research\\GDEX_acquisition_only_run_001\\original\\gfs.0p25.2016070100.f012.grib2",
+      "bytes": 231762680
+    },
+    {
+      "path": "research\\development_clock\\tcc_metadata_audit_v1\\development.sqlite",
+      "bytes": 227635200
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusolver64_11.dll",
+      "bytes": 225683456
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cusolver64_11.dll",
+      "bytes": 225683456
+    },
+    {
+      "path": "research\\problem_research_20261029\\control\\research_v5_temporal\\translation_inputs_v1\\test.npz",
+      "bytes": 202547650
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v8\\spatial_token_data_v1\\cache_after_cleanup_v2\\tokens_018.npy",
+      "bytes": 182741120
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusolverMg64_11.dll",
+      "bytes": 157071360
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cusolverMg64_11.dll",
+      "bytes": 157071360
+    },
+    {
+      "path": "research\\problem_research_20261029\\execution\\research_v3\\IR_subcell_statistics_v1\\confirmation_bank_v1.npz",
+      "bytes": 146139915
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_ops64_9.dll",
+      "bytes": 126508576
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cudnn_ops64_9.dll",
+      "bytes": 126508576
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\triton\\_C\\libtriton.pyd",
+      "bytes": 119854592
+    },
+    {
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\parallax_geometry_v1\\DEV.npz",
+      "bytes": 115100862
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cublas64_12.dll",
+      "bytes": 113716224
+    },
+    {
+      "path": ".venv-sam31\\Lib\\site-packages\\torch\\lib\\cublas64_12.dll",
+      "bytes": 113716224
+    },
+    {
+      "path": "research\\motion_evolution\\reliability_v2_completed\\measurements.json",
+      "bytes": 105092911
+    }
+  ],
+  "groups": [
+    [
+      "research/problem_research_20261029/control/research_v5_temporal",
+      21730233759
+    ],
+    [
+      "research/problem_research_20261029/control/research_v6_10h",
+      10275454492
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v5_temporal",
+      6510746999
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v6_10h",
+      6503032992
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v5_short_temporal",
+      6119649987
+    ],
+    [
+      "research/development_clock/autoresearch_v8/spatial_token_data_v1",
+      5748937901
+    ],
+    [
+      "research/auto_research/envs/gpu_v1",
+      4726655885
+    ],
+    [
+      ".venv-sam31/Lib/site-packages/torch",
+      4522199307
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v3",
+      4465351963
+    ],
+    [
+      "research/problem_research_20261029/execution/sprint5h_v1",
+      3627496954
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v5_short_wv",
+      2693242521
+    ],
+    [
+      "research/problem_research_20261029/execution/sprint3h_v2",
+      2156262739
+    ],
+    [
+      "research/problem_research_20261029/design/research_v3",
+      1983648973
+    ],
+    [
+      "research/problem_research_20261029/design/research_v6_10h",
+      1768278606
+    ],
+    [
+      "research/center_structure/supervision_gpu_v1/runs",
+      1447430330
+    ],
+    [
+      "research/motion_evolution/autoresearch_v8/spatial_execution_recovery_v1",
+      1166821580
+    ],
+    [
+      "research/problem_research_20261029/design/research_v5_temporal",
+      953582811
+    ],
+    [
+      "research/task_uncertainty/autoresearch_v8/spatial_temporal_eval_v1",
+      897232445
+    ],
+    [
+      "research/problem_research_20261029/control/research_v4_benchmarks",
+      869093224
+    ],
+    [
+      "research/problem_research_20261029/design/sprint3h_v2",
+      739803128
+    ],
+    [
+      "research/auto_research/envs/cpu_v1",
+      661752783
+    ],
+    [
+      "research/center_structure/autoresearch_v6/WV_full_source_preparation_v1",
+      593639399
+    ],
+    [
+      "research/center_structure/autoresearch_v6/WV_full_training_source_v5_meter_cache_v3",
+      584295302
+    ],
+    [
+      "research/problem_research_20261029/control/research_v3",
+      525038972
+    ],
+    [
+      "output/temporal_precipitation_v6_evidence.zip",
+      523718503
+    ],
+    [
+      "research/center_structure/supervision_gpu_v1/datasets",
+      340430942
+    ],
+    [
+      "research/problem_research_20261029/execution/research_v4_baselines",
+      277840181
+    ],
+    [
+      "research/auto_research/GDEX_acquisition_only_run_001/original",
+      231795795
+    ],
+    [
+      "research/development_clock/tcc_metadata_audit_v1/development.sqlite",
+      227635200
+    ],
+    [
+      "research/development_clock/autoresearch_v6/WV_bank_metadata_assembler_preparation_v1",
+      185972668
+    ]
+  ]
+}

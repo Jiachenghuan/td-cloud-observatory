@@ -1,0 +1,31 @@
+{
+  "status": "PASS_READ_ONLY_PAUSED_ARTIFACT_AUDIT",
+  "UTC": "2026-11-12T11:31:01.667699+00:00",
+  "complete_folds": [
+    {
+      "config": "B0",
+      "result_sha256": "128ee55860ab58becd9236dd2dc54d36752c9e6607a16ebf608d81fb0307e9d0",
+      "prediction_files_checked": 4
+    },
+    {
+      "config": "F",
+      "result_sha256": "2d687c2b8a7bbf65ac69032e014819329f8797b73a056b6f33dc31fb1ac049e0",
+      "prediction_files_checked": 4
+    },
+    {
+      "config": "P",
+      "result_sha256": "bb0911f517322a24b7c45c49b011ead91de88ee04032e994871af48db7c24eb1",
+      "prediction_files_checked": 4
+    },
+    {
+      "config": "O",
+      "result_sha256": "ff145f31fb9aa5ea5b70bb9a764eac6905144ed0c719f493492688168025a0c5",
+      "prediction_files_checked": 4
+    }
+  ],
+  "interrupted_archive_files_checked": 4,
+  "latch_unchanged": true,
+  "frozen_trainer_queue_hashes_match": true,
+  "training_restarted": false,
+  "target_payloads_read": false
+}

@@ -1,0 +1,18 @@
+{
+  "start": 2097152,
+  "end": 3145727,
+  "previous_piece_bytes": 0,
+  "attempt": 1,
+  "endpoint_probes": [
+    {
+      "URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/v01r01/final/2016/WP/22/TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647.nc",
+      "status": 200,
+      "region": "us-east-1",
+      "ETag": "\"03df293c2ba06a986d84bf5d20fa97ac-2\"",
+      "seconds": 1.5469999997876585
+    }
+  ],
+  "actual_endpoint_URL": "https://noaa-nesdis-tcprimed-pds.s3.us-east-1.amazonaws.com/v01r01/final/2016/WP/22/TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647.nc",
+  "status": "COMPLETE",
+  "sha256": "fcdcebfd2545ea73fdf25bfb602011422a15740edd13756bdd8660b5591306d0"
+}

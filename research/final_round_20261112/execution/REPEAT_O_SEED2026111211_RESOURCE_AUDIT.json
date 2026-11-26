@@ -1,0 +1,23 @@
+{
+  "status": "REPEAT_O_SEED2026111211_FIVE_FOLD_OOF_COMPLETE",
+  "UTC": "2026-11-19T10:12:11.017628+00:00",
+  "oof_sha256": "043585cbb45f1687de2bcf5c9df72838de04037ebb2ddfbdd37474f6064e4cac",
+  "oof_result_sha256": "bad5760270a18d99f0192480bc43f6d79b9903c76574f93a4cee8f251be275a6",
+  "selection_lock_sha256": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+  "complete_CV_fits": 45,
+  "GPU_charged_plus_reserved_hours": 27.665175524331346,
+  "GPU_hard_budget_remaining_hours": 12.334824475668654,
+  "new_F_storage_bytes": {
+    "new_confirmation": 4209265445,
+    "shared_bank": 2430700430,
+    "models": 7991117774,
+    "confirmation_inputs": 0,
+    "confirmation_predictions": 0,
+    "confirmation_reference": 0
+  },
+  "active_C_bank_bytes": 2430753132,
+  "new_combined_storage_bytes": 17061836781,
+  "C_free_bytes": 69212852224,
+  "F_free_bytes": 31307399168,
+  "new_confirmation_labels_unsealed": false
+}

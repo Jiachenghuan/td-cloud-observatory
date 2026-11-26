@@ -1,0 +1,113 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,cite,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\graphicspath{{figures/}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\Roman{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\begin{document}
+\raggedbottom
+\title{Supplementary Material:\\From Localization to Precipitation Organization}
+\author{}
+\maketitle
+
+\section{Observation Support and Reference Construction}
+\subsection{Confirmation Population}
+The retrieval study retains 107 training storms, 20 exposed development storms, and 38 fresh confirmation storms. The original student checkpoints use all 107 training storms; all continuations preserve this training bank. Confirmation acquisition exhausts a fixed list of 44 candidates, yielding 38 eligible storms and six without eligible sources. Previous storm admissions and attempts, shared GPM orbits, and shared HSD objects are excluded. Source-availability quality control uses a fixed minimum reference support. The realized cohort contains 66 overpasses, with 33 depression and 33 tropical-storm observations at 23--45~kt (Fig.~\ref{fig:cohort}). Weak stages can include weakening systems. This availability-filtered archive sample defines the scope of the confirmation.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figS01_cohort.pdf}
+\caption{Confirmation overpass coordinates and archive years. Each point is a metadata storm center at one selected overpass; a storm can appear twice. Color indicates reported intensity. The coordinate plot shows sampling locations, not trajectories.}\label{fig:cohort}
+\end{figure*}
+
+\subsection{Class and Spatial Support}
+The reference is the Ku-radar-derived \texttt{mainprecipitationType} field in the TC PRIMED combined-product group \cite{tcprimed,tcprimeddoc}. Classes 0, 1, 2, and 4 denote no rain, stratiform, convective, and shallow rain. Other and missing values are excluded from both numerator and denominator. Each 16-km cell requires at least 52 known matches among 64 numerical queries. A pass requires at least 100 eligible cells and the prescribed 80\% geometry/known-query criterion. Repeated queries may share a native footprint.
+
+The original reference composition remains the student cross-entropy target. PMW-teacher fitting instead uses the common radar--microwave query intersection. This removes 14 of the original 124,105 eligible training cells. Among retained cells, 472 compositions differ; mean absolute difference over the full overlap mask is $1.1033\times10^{-5}$ and the maximum is approximately 0.05873. The IR self-teacher averages whole-cell probabilities. These observation operators therefore remain distinct despite shared cell masks.
+
+\subsection{IR Timing and Geometry}
+Inherited labels for 75 training storms (121 passes) use B08/B13/B15 source-derived approximate HSD row times relative to matched radar scans. The remaining 32 storms (56 passes) use all four current bands, including B10. Both use a 900-s threshold. Later B10 and temporal-input additions retain the earlier targets. Fresh confirmation uses finite current-frame times for all four bands within 900~s of the radar observation. Row/pixel times are interpolated from HSD line-time tables.
+
+Earlier $-20$ and $-10$ minute frames follow fixed availability and temporal-order rules; they need not all fall within 900~s of the radar observation. All frames use the same current storm center. Surface displacement under an 18-km height assumption is supplied as geometry, without treating that assumption as an observed cloud height.
+
+\subsection{PMW Association}
+S1 and S2 are matched separately using their own coordinates and scan times, each with an 8-km nearest-center tolerance. Their scan times differ by at most 180~s, and both lie within 900~s of the nearest nominal ten-minute AHI time. On overlap, both must also lie within 180~s of the matched radar time. These tolerances specify center association; they do not represent channel footprint widths. The 8-km setting was fixed before teacher fitting after checking compatibility with the 52-query criterion.
+
+The resulting teacher support has 124,091 overlap and 227,145 strict extension cells across all 177 passes. Extension requires zero queries within 4~km of any available radar geolocation, including unknown-class locations. Every pass has sufficient overlap and extension support for both normalized losses.
+
+\section{Teacher Diagnostics and Exploratory Representations}
+\subsection{Fitting and Distribution Shift}
+The PMW network has 6,276 parameters. Each fold uses AdamW, learning rate $10^{-3}$, weight decay $10^{-4}$, batch size 4,096, and 200 epochs. Normalization uses fit-storm overlap cells. Approximately 20\% of outer-training storms are reserved for temperature calibration; held-out target storms enter neither fitting nor calibration. Temperatures range from 0.968 to 1.099 within the fixed search interval $[0.5,5]$.
+
+Figure~\ref{fig:teachers} reports teacher and support diagnostics. The calibrated PMW teacher has $G=0.014178$, versus $0.014132$ before calibration. Extension entropy is 0.3274, compared with 0.2735 on overlap. The fraction with any standardized TB feature beyond $|z|=3$ is 0.1878 versus 0.1569. The lowest-entropy quarter of overlap targets is 92.14\% no rain and 0.075\% convective. Thus, confidence selection changes the represented precipitation regimes.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figS02_teacher.pdf}
+\caption{Training-cohort teacher diagnostics. Target storms are excluded from their teacher's fit and calibration. The PMW and IR teachers differ in capacity and target operator. Extension composition is teacher-estimated, while the low-entropy class-mixture diagnostic uses overlap references.}\label{fig:teachers}
+\end{figure*}
+
+\subsection{Fixed Feature Probes}
+All feature probes preserve the full teacher's overlap mask, targets, five partitions, 200-epoch schedule, and calibration rule. The coordinate-only MLP uses the same two 64-unit hidden layers with 4,612 parameters. Its $G=0.106190$, MSE $=0.070942$, and CE $=0.740992$ show that this coordinate baseline does not reproduce the low PMW error.
+
+The S1-only probe uses nine channel means, nine standard deviations, and two coordinates. It has $G=0.014689$, MSE $=0.008110$, and CE $=0.273278$. Its shallow-rain MSE is slightly lower than the full teacher's (0.002516 versus 0.002561), despite worse aggregate error. Because support is held fixed, this comparison concerns input features rather than S1-only data availability. The 55-feature probe appends 27 deterministic direct-IR summaries. Its $G=0.014199$, MSE $=0.008010$, and CE $=0.273077$ give no aggregate improvement for that representation.
+
+The static S1 footprint-center flag provides a geographic surface diagnostic. Nested storm/pass/cell averaging gives mapped land-center fractions of 8.10\% on overlap and 8.61\% on extension. Any-land overlap cells occur in 54 training storms; water-center cells occur in all 107. These are center-based summaries with different subgroup composition, rather than footprint-purity or physical land-area measurements.
+
+\subsection{Spatial-IR Residual Teacher}
+A spatial probe adds an IR-dependent residual to each frozen fold-specific PMW raw logit. Three stride-two $4\times4$ convolutions use 24, 32, and 48 channels, followed by two depthwise $3\times3$ residual blocks with dilations two and four. Group normalization and GELU accompany a local $1\times1$ class head and a global-average-pooled $48\rightarrow16\rightarrow4$ head. Both final heads are zero-initialized. The model has 52,528 parameters; its local path spans 236~km, and its global branch supplies wider context.
+
+Fitting preserves the original storm partitions and base weights. It uses 50 epochs, AdamW, batch size four, BF16, gradient clipping five, weight decay $10^{-4}$, and cosine learning rate $3\times10^{-4}$ to $3\times10^{-5}$. Training applies shared dihedral transformations to inputs and targets; calibration and target inference use identity orientation. A new scalar temperature uses the original calibration storms.
+
+The five retained versions---PMW raw, PMW/original temperature, joint raw, joint/original temperature, and joint/new temperature---have $G$ values 0.014132, 0.014178, 0.013273, 0.013411, and 0.013469. Their MSEs are 0.007942, 0.007940, 0.007850, 0.007855, and 0.007855. Calibration does not account for the raw radial improvement. Relative to the original calibrated PMW teacher, mean absolute probability changes are 0.006356 on overlap and 0.007515 on extension.
+
+A conditional student J requires both (i) spatial-teacher $G$ and MSE no greater than the calibrated PMW values plus $10^{-8}$ and (ii) E development $G$ no lower than the selected comparator, or a failed development MSE guard. Condition (i) passes, but condition (ii) fails: E has $G=0.031124$ against D's $0.031830$, with the MSE guard satisfied. Consequently J is not trained. These teacher representations reuse the 107-storm exploration cohort; their out-of-fold outputs support exploratory comparisons, not independent architectural confirmation.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figS03_fixed_radial.pdf}
+\caption{Fixed radial examples on common reference support. Stratiform and convective classes define the primary endpoint. Each displayed ring averages passes containing at least ten eligible cells; missing rings remain missing. The reference describes observed parts of each annulus.}\label{fig:radial}
+\end{figure*}
+
+\section{Development Selection and Confirmation Inference}
+\subsection{Exact Selection Rule}
+Selection begins after all 27 development predictions are available: three seeds for B0 and three seeds at both epochs 20 and 40 for C/D/E/I. Prediction averages the three seeds and eight dihedral transforms. Eligible comparator policies are B0 and C/D/I checkpoints with development MSE at most 1.02 times B0's. The smallest $G$ wins, breaking exact ties by method priority B0, C, D, I, then MSE, then earlier epoch.
+
+Within E, checkpoints with MSE at most 1.02 times the selected comparator's are admissible. The smallest $G$ among these is selected, with MSE and earlier epoch as tie breakers. If none is admissible, the same ordering selects an E checkpoint and records a failed guard. The realized choice is D40 versus E40. Their development MSEs are 0.026873 and 0.026011, respectively, and the guard passes.
+
+Confirmation predictions are fixed before extracting references for scoring. The adoption rule requires a negative upper 95\% paired interval bound, at least 5\% relative reduction in $G$, and candidate MSE at most 1.02 times the comparator's. These are project decision thresholds. The realized 38-storm comparison meets all three. No confirmation result changes the selected policies.
+
+\subsection{Detailed Error Measures}
+Tables~\ref{tab:classes} and \ref{tab:radialclasses} show opposing changes in squared and absolute errors. These descriptive diagnostics do not expand the five-contrast testing family. The primary $G$ averages stratiform and convective radial errors; the shallow-rain result is reported separately.
+\input{tables/classes.tex}
+\input{tables/radial_classes.tex}
+
+The three paired-seed primary $G$ differences are $-0.001931$, $-0.001991$, and $-0.002102$. They describe training sensitivity on the same 38 storms. Under the known-query operator, B0/C/D/E/I have $G=0.035817/0.035408/0.034958/0.032949/0.034567$. The paired E--D difference is $-0.002009$, with 95\% interval $[-0.002890,-0.001163]$.
+
+Figure~\ref{fig:radial} displays the same fixed first/middle/last storms as the main spatial figure. Rings average eligible passes for display, retaining missing rings. Formal $G$ instead takes each pass's absolute errors before averaging over passes and storms. The curves therefore illustrate observed radial structure without substituting for the formal endpoint.
+
+
+
+\section{Localization and Development-Prediction Details}
+The detection benchmark contains 147/18/21 training/validation/test events. Its test results have been evaluated repeatedly. The common top-five comparison reports configuration-level coverage, AP101, and unmatched-box counts on the same data. Different realized output counts contribute to the coverage--false-alarm tradeoff. Independent empty scenes are absent.
+
+For the localization--development pipeline, coverage mode correctly localizes and assigns a development class to 70/124 targets, with class-aware F1 of 0.1926. A validation-selected balanced threshold gives test FPI 0.554, detection recall 46.77\%, and class-aware F1 0.3373. These operating points describe distinct costs and coverage.
+
+The paired image-versus-SAM-feature experiment has 21 test events but 19 connected storm/overlapping-hour resampling groups. A 2,000-draw, seed-42 bootstrap gives the AP-difference interval reported in the main text. Of the 124 targets, 79 are development-positive; an all-positive rule has F1 0.7783 and constant-score AP 0.6371. Learned ranking AP exceeds the constant-score baseline, while selected-threshold F1 does not exceed the all-positive rule. The evidence therefore motivates direct evaluation of physical characterization as a separate task.
+
+\section{Conditional Information and Transfer}
+Teacher accuracy and student transfer depend on different conditional distributions \cite{dao2021,menon2021}. Consider balanced binary $Y=X$, with $M$ obtained by independently flipping $X$ with probability 0.1. The correct PMW posterior is 0.9 when $M=1$ and 0.1 when $M=0$. Its conditional means given $X=1$ and $X=0$ are 0.82 and 0.18, whereas the IR posterior equals 1 and 0. Thus, even a calibrated PMW posterior can soften information available in the student's input.
+
+For a common support distribution and reference/KD weights 1 and $\lambda$, the unrestricted cross-entropy optimum is
+\begin{equation}
+p^*(X)=\frac{\mathbb E[Y\mid X]+\lambda\mathbb E[T\mid X]}{1+\lambda}.
+\end{equation}
+Support-dependent sampling changes the effective weights. Here, target operators also differ between original radar composition, radar--PMW intersections, and IR whole-cell means. Adding an IR summary $S(X)$ to the teacher does not in general give a tower identity conditioned on the full $X$. This motivates evaluating the student rather than treating teacher accuracy as a sufficient transfer criterion.
+
+\section{Computational Reproduction}
+The twelve core continuations use 2.256 hours of summed fit-process wall time on one RTX 5070 with 12~GiB VRAM. Development and confirmation predictions add 8.9 minutes. Including the spatial teacher, one I-student rerun, and a 60-second engineering reserve gives 2.687 recorded GPU-process hours. These timings include CPU/IO within phases and exclude earlier B0 and IR-fold-model training; they are not device-utilization or energy measurements. The five-PMW-teacher fit and calibration take 76.1 CPU seconds.
+
+A CPU rerun reproduces all nine saved PMW pseudo-label arrays bit for bit. The I/seed-2026111201 student rerun completes 40 epochs with verified inputs, initialization, scientific code, and learning-rate sequence. Maximum parameter differences at epochs 20 and 40 are 0.002150 and 0.002292. On three fixed development IR inputs, epoch-40 probabilities differ by mean absolute 0.0005433 and maximum 0.0112601. The cause has not been isolated, and no equivalence margin was specified. These values quantify executable retraining without establishing bitwise or population-performance equivalence. The confirmation models remain the original frozen fits.
+
+\balance
+\bibliographystyle{IEEEtran}\bibliography{references}
+\end{document}

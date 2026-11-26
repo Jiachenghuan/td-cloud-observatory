@@ -1,0 +1,24 @@
+Focused weak-stage motivation check — 2026-11-25
+
+RECOMMENDATION
+Use Wang et al. (2020) as the principal physical-motivation citation; Fritz et al. (2016) is a useful second citation. Replace the current mature-rainband/RI pair in the opening paragraph rather than stacking more references. Both are original satellite-observation studies with directly accessible primary full text.
+
+1. CLOSEST BASIN/SENSOR/STAGE EVIDENCE
+Wang, K., G. Chen, X. Bi, D. Shi, and K. Chen (2020). Comparison of Convective and Stratiform Precipitation Properties in Developing and Nondeveloping Tropical Disturbances Observed by the Global Precipitation Measurement over the Western North Pacific. Journal of the Meteorological Society of Japan, 98, 1051–1067.
+DOI: https://doi.org/10.2151/jmsj.2020-056
+Publisher full text: https://www.jstage.jst.go.jp/article/jmsj/98/5/98_2020-056/_html/-char/en
+Checked sections 2–4. July–October 2014–2016 WNP disturbances are composited before depression formation or dissipation, separating radii below 200 km and 200–400 km. Developing composites exhibit greater stratiform/convective coverage and stronger inner-region convection. This directly motivates observing type composition and location during early organization. It is not an independent predictive test, and its heating estimates use a separate retrieval. Avoid importing the authors' wording about essential preconditions as a proven causal rule.
+
+2. COMPLEMENTARY FORMATION-PERIOD EVIDENCE
+Fritz, C., Z. Wang, S. W. Nesbitt, and T. J. Dunkerton (2016). Vertical structure and contribution of different types of precipitation during Atlantic tropical cyclone formation as revealed by TRMM PR. Geophysical Research Letters, 43, 894–901.
+DOI/full text: https://doi.org/10.1002/2015GL067122
+Primary article PDF mirror: https://homepages.see.leeds.ac.uk/~earjs/TC_formation/Fritz_et_al-2016-Geophysical_Research_Letters.pdf
+Checked methods and results. Atlantic wave-origin systems are composited around formation using TRMM radar. Increasing stratiform contribution primarily reflects expanding coverage, whereas convective contribution involves both coverage and rain-rate changes. This supports distinguishing type coverage from rainfall intensity. The sample concerns systems that formed, not a controlled developing-versus-nondeveloping prediction experiment. Its echo-height subdivision of convection does not equal TC PRIMED's retained four-class target. Cite publication year 2016, despite the December 2015 early-online date.
+
+SCOPE THAT MUST REMAIN EXPLICIT
+These papers strengthen the observational motivation beyond mature-cyclone examples. They do not exactly match our 10–45 kt cohort. Weak intensity at an overpass does not establish early development: weakening systems may also qualify. Unless independently documented in the frozen cohort metadata, call our population weak stages, not pregenesis cases or developing systems. Our radial endpoint is evaluated only on reference-supported ring portions; it is not a validated full-storm organization measure. No genesis label, future intensity endpoint, heating retrieval, or predictive forecast experiment is added by citing these papers.
+
+REPLACEMENT OPENING PARAGRAPH (use these as references [1] and [2])
+Precipitation-type composition is a meaningful observational target during weak tropical-cyclone stages because early storm organization involves changes in both the extent and location of different precipitation regimes. GPM composites of western North Pacific disturbances distinguish developing and nondeveloping systems through convective and stratiform coverage and their inner- versus outer-region structure [1]. Complementary Atlantic radar composites show that changes in stratiform coverage and convective rainfall make distinct contributions around formation [2]. These studies motivate estimating type composition and radial distribution, rather than describing a system only by its total rainfall or cold-cloud area. Here we evaluate agreement with radar-derived composition on observed support in systems sampled at 10–45 kt. This intensity-defined population is not assumed to be uniformly pregenesis or intensifying, and the present retrieval experiment does not test genesis prediction, rapid-intensification prediction, or latent-heating recovery.
+
+No root manuscript edited, no experiments started, and no project confirmation observations or labels accessed during this literature check.

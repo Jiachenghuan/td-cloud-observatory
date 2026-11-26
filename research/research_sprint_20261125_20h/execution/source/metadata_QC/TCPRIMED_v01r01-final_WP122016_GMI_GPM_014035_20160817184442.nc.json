@@ -1,0 +1,50 @@
+{
+  "storm": "WP122016",
+  "allocation": "sealed_external_test",
+  "key": "v01r01/final/2016/WP/12/TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442.nc",
+  "requests": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "sha256": "954c140ea9ea61f3cfbc39fc6c935d0c25aef2d21e3a2cafb096761f9bf24f81"
+    },
+    {
+      "start": 2883584,
+      "end": 3145727,
+      "bytes": 262144,
+      "sha256": "438ab53ca5039329acc5fa2ef85919f0c5f0fbce0de19f0426abe9d411054a1b"
+    },
+    {
+      "start": 3670016,
+      "end": 3932159,
+      "bytes": 262144,
+      "sha256": "d7f1f765eb40e080743b512899985475cc863a837a262132e71a4df939598bbb"
+    },
+    {
+      "start": 9437184,
+      "end": 9699327,
+      "bytes": 262144,
+      "sha256": "5076494c728981c977339fcad48a951cf9c468d65d9940f8738b55d9f3d4b55f"
+    },
+    {
+      "start": 7864320,
+      "end": 8126463,
+      "bytes": 262144,
+      "sha256": "6747ff9a3bfafd43825dd9d490b8244e98cbb767d8dc5b50551c28f45f2913e3"
+    }
+  ],
+  "label_datasets_read": [],
+  "metadata": {
+    "wind_kt": 35.0,
+    "development_level": "TS",
+    "overpass_epoch": 1471459482.0,
+    "center_overpass_latlon": [
+      28.469999313354492,
+      153.58999633789062
+    ],
+    "radar_availability": 1.0,
+    "IR_availability": 1.0,
+    "eligible_metadata": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "status": "RECEIPT_AND_REPORTING_BOUNDARY_AUDITED",
+  "UTC": "2026-11-25T12:56:33.5588759Z",
+  "receipt_sha256": "9cd1adb12535efc508c40d61a77ef082005c8d453442f4510eaa80cc1a43393a",
+  "plan_and_adapter_hashes_match": true,
+  "comparisons": [
+    {
+      "epoch": 20,
+      "all_tensors_bitwise_equal": false,
+      "max_parameter_abs_difference": 0.002149812877178192,
+      "old_development_input_only_prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.014719963073730469,
+        "mean_abs": 0.0006311378092505038,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    },
+    {
+      "epoch": 40,
+      "all_tensors_bitwise_equal": false,
+      "max_parameter_abs_difference": 0.002292037010192871,
+      "old_development_input_only_prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.011260062456130981,
+        "mean_abs": 0.0005433129845187068,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    }
+  ],
+  "independent_parameter_recomputation": false,
+  "new_confirmation_read": false,
+  "interpretation": [
+    "The delivery rerun completed but failed bitwise parameter equality at both fixed checkpoints.",
+    "Prediction differences were measured only on three fixed old-development input scenes with D4, without labels.",
+    "No equivalence margin was prespecified; the observed average difference does not establish numerical or scientific equivalence.",
+    "This is one configuration and one seed, not evidence of full training reproducibility across all policies.",
+    "The cause of divergence is not established by this receipt; do not assert a hardware or BF16 cause without a controlled diagnosis.",
+    "Original frozen models, predictions, selection, and confirmatory comparisons remain unchanged."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": "PASS_READY_WAITING_FOR_COORDINATOR_CLEANUP_COMPLETE",
+  "UTC": "2026-11-18T09:01:16.252293+00:00",
+  "human_resume_source_thread": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "human_resume_message_id": "01a1eddf-418e-7882-9c0e-e2d06f7d0509",
+  "human_resume_text": "请你清理一下这个项目的空间 然后继续完成最后一轮",
+  "complete_folds": [
+    {
+      "config": "B0",
+      "prediction_files_checked": 4,
+      "result_sha256": "128ee55860ab58becd9236dd2dc54d36752c9e6607a16ebf608d81fb0307e9d0"
+    },
+    {
+      "config": "F",
+      "prediction_files_checked": 4,
+      "result_sha256": "2d687c2b8a7bbf65ac69032e014819329f8797b73a056b6f33dc31fb1ac049e0"
+    },
+    {
+      "config": "P",
+      "prediction_files_checked": 4,
+      "result_sha256": "bb0911f517322a24b7c45c49b011ead91de88ee04032e994871af48db7c24eb1"
+    },
+    {
+      "config": "O",
+      "prediction_files_checked": 4,
+      "result_sha256": "ff145f31fb9aa5ea5b70bb9a764eac6905144ed0c719f493492688168025a0c5"
+    }
+  ],
+  "interrupted_S_archive_checked": true,
+  "active_bank_files_checked": [
+    "X.npy",
+    "Y.npy",
+    "M.npy",
+    "NC.npy",
+    "NID.npy",
+    "ROWS.npz"
+  ],
+  "frozen_code_and_protocol_checks_passed": true,
+  "new_reference_payloads_read": false,
+  "source_manifest_unchanged": true,
+  "GPU_seconds_charged_including_interrupted": 9401.77766269166,
+  "GPU_seconds_remaining": 134598.22233730834,
+  "C_free_bytes": 83888578560,
+  "F_free_bytes": 38566363136,
+  "new_F_storage_bytes": {
+    "new_confirmation": 4209265445,
+    "shared_bank": 2430700430,
+    "models": 750565269,
+    "confirmation_inputs": 0,
+    "confirmation_predictions": 0,
+    "confirmation_reference": 0
+  },
+  "active_C_bank_bytes": 2430753132,
+  "total_new_storage_bytes": 9821284276,
+  "storage_limit_bytes": 30064771072,
+  "latch_unchanged": true,
+  "training_restarted": false
+}

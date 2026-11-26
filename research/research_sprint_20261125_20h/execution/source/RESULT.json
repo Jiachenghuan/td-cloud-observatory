@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE_SOURCE_PAIRING",
+  "stage": "sprint_20261125_fresh_confirmation",
+  "storms": 38,
+  "passes": 66,
+  "counts": {
+    "additional_development": {
+      "storms": 0,
+      "passes": 0,
+      "rows": 0
+    },
+    "sealed_external_test": {
+      "storms": 38,
+      "passes": 66,
+      "rows": 44834
+    }
+  },
+  "manifest": "FINAL_MANIFEST.json",
+  "new_test_label_statistics_viewed": false,
+  "model_fits": 0,
+  "parallax_corrected": false,
+  "resources": {
+    "charged_HTTP_upper_bytes": 6728756170,
+    "received_HTTP_bytes": 6723513290,
+    "task_storage_bytes": 10063816431,
+    "CPU_seconds": 1635.609375,
+    "peak_RAM_bytes": 253149184,
+    "peak_HTTP_streams": 4,
+    "logical_CPU_limit": 4,
+    "GPU": 0,
+    "storage_limit_bytes": 64424509440,
+    "download_limit_bytes": 64424509440,
+    "deadline_UTC": 1795644215.0,
+    "combined_new_storage_limit_bytes": 107374182400,
+    "C_minimum_free_bytes": 107374182400
+  }
+}

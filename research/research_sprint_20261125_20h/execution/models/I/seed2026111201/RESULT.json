@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "config": "I",
+  "seed": 2026111201,
+  "epochs": 40,
+  "training_seconds": 658.307023497764,
+  "wall_seconds": 658.6307047000155,
+  "peak_allocated_bytes": 4795659776,
+  "checkpoints": {
+    "MODEL_epoch20.pt": "39e8a44c35032d49eb66219f1ffe9bbfad16c0cec866dab399edbc468ef0d16d",
+    "MODEL_epoch40.pt": "a4c8698a6cce3ee4bb2bb8924e46c8b81070e2a9bb209d9e970b59e12390b5b4"
+  },
+  "new_confirmation_labels_read": false
+}

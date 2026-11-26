@@ -1,0 +1,315 @@
+{
+  "status": "FROZEN_SOURCE_ADMISSIONS_BEFORE_LABEL_BASED_REPLACEMENT",
+  "maximum_full_DPR_storms": 44,
+  "role_caps": {
+    "additional_development": 0,
+    "sealed_external_test": 44
+  },
+  "storms": {
+    "WP222016": {
+      "storm": "WP222016",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 65,
+      "first_reference_key": "v01r01/final/2016/WP/22/TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820.nc",
+      "UTC": "2026-11-25T10:14:49.685307+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP122017": {
+      "storm": "WP122017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 66,
+      "first_reference_key": "v01r01/final/2017/WP/12/TCPRIMED_v01r01-final_WP122017_GMI_GPM_019400_20170728162254.nc",
+      "UTC": "2026-11-25T10:18:17.574362+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP042018": {
+      "storm": "WP042018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 67,
+      "first_reference_key": "v01r01/final/2018/WP/04/TCPRIMED_v01r01-final_WP042018_GMI_GPM_023864_20180511151633.nc",
+      "UTC": "2026-11-25T10:22:34.111279+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP262019": {
+      "storm": "WP262019",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 68,
+      "first_reference_key": "v01r01/final/2019/WP/26/TCPRIMED_v01r01-final_WP262019_GMI_GPM_032408_20191111213839.nc",
+      "UTC": "2026-11-25T10:28:08.677785+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP182020": {
+      "storm": "WP182020",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 69,
+      "first_reference_key": "v01r01/final/2020/WP/18/TCPRIMED_v01r01-final_WP182020_GMI_GPM_037620_20201011230240.nc",
+      "UTC": "2026-11-25T10:31:11.610415+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP152021": {
+      "storm": "WP152021",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 70,
+      "first_reference_key": "v01r01/final/2021/WP/15/TCPRIMED_v01r01-final_WP152021_GMI_GPM_042245_20210805062813.nc",
+      "UTC": "2026-11-25T10:33:42.033715+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP142022": {
+      "storm": "WP142022",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 71,
+      "first_reference_key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423.nc",
+      "UTC": "2026-11-25T10:36:03.396095+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP092016": {
+      "storm": "WP092016",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 72,
+      "first_reference_key": "v01r01/final/2016/WP/09/TCPRIMED_v01r01-final_WP092016_GMI_GPM_013959_20160812213244.nc",
+      "UTC": "2026-11-25T10:39:09.708722+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP132018": {
+      "storm": "WP132018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 74,
+      "first_reference_key": "v01r01/final/2018/WP/13/TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818.nc",
+      "UTC": "2026-11-25T10:42:41.360188+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP022020": {
+      "storm": "WP022020",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 76,
+      "first_reference_key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.nc",
+      "UTC": "2026-11-25T10:43:55.732841+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP052021": {
+      "storm": "WP052021",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 77,
+      "first_reference_key": "v01r01/final/2021/WP/05/TCPRIMED_v01r01-final_WP052021_GMI_GPM_041401_20210612002031.nc",
+      "UTC": "2026-11-25T10:46:29.563875+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP092022": {
+      "storm": "WP092022",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 78,
+      "first_reference_key": "v01r01/final/2022/WP/09/TCPRIMED_v01r01-final_WP092022_GMI_GPM_048025_20220811185644.nc",
+      "UTC": "2026-11-25T10:47:40.962390+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP132016": {
+      "storm": "WP132016",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 79,
+      "first_reference_key": "v01r01/final/2016/WP/13/TCPRIMED_v01r01-final_WP132016_GMI_GPM_014081_20160820174037.nc",
+      "UTC": "2026-11-25T10:50:07.184048+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP152017": {
+      "storm": "WP152017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 80,
+      "first_reference_key": "v01r01/final/2017/WP/15/TCPRIMED_v01r01-final_WP152017_GMI_GPM_019762_20170820221751.nc",
+      "UTC": "2026-11-25T10:53:00.376862+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP112018": {
+      "storm": "WP112018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 81,
+      "first_reference_key": "v01r01/final/2018/WP/11/TCPRIMED_v01r01-final_WP112018_GMI_GPM_024848_20180713213815.nc",
+      "UTC": "2026-11-25T10:56:22.589654+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP022019": {
+      "storm": "WP022019",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 82,
+      "first_reference_key": "v01r01/final/2019/WP/02/TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519.nc",
+      "UTC": "2026-11-25T10:59:54.715872+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP032022": {
+      "storm": "WP032022",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 84,
+      "first_reference_key": "v01r01/final/2022/WP/03/TCPRIMED_v01r01-final_WP032022_GMI_GPM_046103_20220410063418.nc",
+      "UTC": "2026-11-25T11:01:25.864484+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP242017": {
+      "storm": "WP242017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 86,
+      "first_reference_key": "v01r01/final/2017/WP/24/TCPRIMED_v01r01-final_WP242017_GMI_GPM_020583_20171012174014.nc",
+      "UTC": "2026-11-25T11:04:50.594767+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP242018": {
+      "storm": "WP242018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 87,
+      "first_reference_key": "v01r01/final/2018/WP/24/TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947.nc",
+      "UTC": "2026-11-25T11:08:05.202554+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP222019": {
+      "storm": "WP222019",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 88,
+      "first_reference_key": "v01r01/final/2019/WP/22/TCPRIMED_v01r01-final_WP222019_GMI_GPM_032031_20191018163558.nc",
+      "UTC": "2026-11-25T11:11:31.608443+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP132021": {
+      "storm": "WP132021",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 89,
+      "first_reference_key": "v01r01/final/2021/WP/13/TCPRIMED_v01r01-final_WP132021_GMI_GPM_042222_20210803193009.nc",
+      "UTC": "2026-11-25T11:12:51.691601+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP122022": {
+      "storm": "WP122022",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 90,
+      "first_reference_key": "v01r01/final/2022/WP/12/TCPRIMED_v01r01-final_WP122022_GMI_GPM_048270_20220827124833.nc",
+      "UTC": "2026-11-25T11:15:15.779421+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP122016": {
+      "storm": "WP122016",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 91,
+      "first_reference_key": "v01r01/final/2016/WP/12/TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442.nc",
+      "UTC": "2026-11-25T11:17:30.644824+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP262017": {
+      "storm": "WP262017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 92,
+      "first_reference_key": "v01r01/final/2017/WP/26/TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248.nc",
+      "UTC": "2026-11-25T11:20:28.184871+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP082019": {
+      "storm": "WP082019",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 93,
+      "first_reference_key": "v01r01/final/2019/WP/08/TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149.nc",
+      "UTC": "2026-11-25T11:22:12.142059+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP242021": {
+      "storm": "WP242021",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 94,
+      "first_reference_key": "v01r01/final/2021/WP/24/TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.nc",
+      "UTC": "2026-11-25T11:25:10.807628+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP222022": {
+      "storm": "WP222022",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 95,
+      "first_reference_key": "v01r01/final/2022/WP/22/TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259.nc",
+      "UTC": "2026-11-25T11:26:03.959781+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP102017": {
+      "storm": "WP102017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 97,
+      "first_reference_key": "v01r01/final/2017/WP/10/TCPRIMED_v01r01-final_WP102017_GMI_GPM_019292_20170721174333.nc",
+      "UTC": "2026-11-25T11:27:47.140327+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP272018": {
+      "storm": "WP272018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 98,
+      "first_reference_key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227.nc",
+      "UTC": "2026-11-25T11:30:59.294557+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP032019": {
+      "storm": "WP032019",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 99,
+      "first_reference_key": "v01r01/final/2019/WP/03/TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.nc",
+      "UTC": "2026-11-25T11:34:41.927637+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP092017": {
+      "storm": "WP092017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 100,
+      "first_reference_key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.nc",
+      "UTC": "2026-11-25T11:38:27.224231+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP052018": {
+      "storm": "WP052018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 101,
+      "first_reference_key": "v01r01/final/2018/WP/05/TCPRIMED_v01r01-final_WP052018_GMI_GPM_024219_20180603110409.nc",
+      "UTC": "2026-11-25T11:41:34.117499+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP192017": {
+      "storm": "WP192017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 102,
+      "first_reference_key": "v01r01/final/2017/WP/19/TCPRIMED_v01r01-final_WP192017_GMI_GPM_019999_20170905043021.nc",
+      "UTC": "2026-11-25T11:45:06.588866+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP162018": {
+      "storm": "WP162018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 103,
+      "first_reference_key": "v01r01/final/2018/WP/16/TCPRIMED_v01r01-final_WP162018_GMI_GPM_025109_20180730162015.nc",
+      "UTC": "2026-11-25T11:49:05.433720+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP142017": {
+      "storm": "WP142017",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 104,
+      "first_reference_key": "v01r01/final/2017/WP/14/TCPRIMED_v01r01-final_WP142017_GMI_GPM_019613_20170811090248.nc",
+      "UTC": "2026-11-25T11:52:16.463756+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP062018": {
+      "storm": "WP062018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 105,
+      "first_reference_key": "v01r01/final/2018/WP/06/TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.nc",
+      "UTC": "2026-11-25T11:53:59.366678+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP182018": {
+      "storm": "WP182018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 106,
+      "first_reference_key": "v01r01/final/2018/WP/18/TCPRIMED_v01r01-final_WP182018_GMI_GPM_025239_20180808012357.nc",
+      "UTC": "2026-11-25T11:55:58.876375+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    },
+    "WP122018": {
+      "storm": "WP122018",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 108,
+      "first_reference_key": "v01r01/final/2018/WP/12/TCPRIMED_v01r01-final_WP122018_GMI_GPM_024947_20180720065546.nc",
+      "UTC": "2026-11-25T11:59:53.230551+00:00",
+      "admission_basis": "Metadata and exact IR sources/quality passed; admitted before full DPR download and classification pairing. Failed reference QC still consumes this slot."
+    }
+  },
+  "plan_revision_sha256": "0339a3e1601b988f5c56506cb7f16502ffc557d6dfb6f9b18fe400afcc0bd510"
+}

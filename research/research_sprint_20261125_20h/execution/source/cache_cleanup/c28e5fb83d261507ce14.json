@@ -1,0 +1,43 @@
+{
+  "retained_source": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\window_prefix_cache_v8\\c28e5fb83d261507ce14\\required_rows_1727_1795604936404699300.prefix.bz2",
+  "retained_sha256": "ead41d1d13c46fa3f3ca96653ecd235bb01220d1d05e2d113323ca4a590f1a4f",
+  "deleted_duplicate_ranges": [
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\0_1048575.1795604931299117500.part",
+      "bytes": 1048576,
+      "sha256": "1ffd0fd9c255f8dff4147873b866c7c5762e9c51672cea876738ab162b98177c",
+      "retained_start": 0
+    },
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\1048576_2097151.1795604933502379400.part",
+      "bytes": 1048576,
+      "sha256": "36b236102abe816701edcb11211e80ae248e7aad02595b6637a399c1f41e105c",
+      "retained_start": 1048576
+    },
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\2097152_3145727.1795604933503380400.part",
+      "bytes": 1048576,
+      "sha256": "badc29c7434e83595134b8afd082208c3651e13e74159f4b4eb2fca0ab20e8fd",
+      "retained_start": 2097152
+    },
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\3145728_4194303.1795604933503380400.part",
+      "bytes": 1048576,
+      "sha256": "8d4b5ac79a1f39070d5dc709c310e6b4a557bda1efa5d33cf84a9a0beeb26620",
+      "retained_start": 3145728
+    },
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\4194304_5242879.1795604933504385400.part",
+      "bytes": 1048576,
+      "sha256": "8ab720766d7a90869920341677764ac5256a0f8466dc00a6776e335e00f892f8",
+      "retained_start": 4194304
+    },
+    {
+      "path": "window_prefix_cache_v8\\c28e5fb83d261507ce14\\header_1795604933315418000.prefix.bz2",
+      "bytes": 1048576,
+      "sha256": "1ffd0fd9c255f8dff4147873b866c7c5762e9c51672cea876738ab162b98177c",
+      "retained_start": 0
+    }
+  ],
+  "released_bytes": 6291456
+}

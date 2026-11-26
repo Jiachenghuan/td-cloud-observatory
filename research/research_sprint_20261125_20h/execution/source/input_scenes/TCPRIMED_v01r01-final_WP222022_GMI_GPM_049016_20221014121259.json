@@ -1,0 +1,3437 @@
+{
+  "status": "IR_INPUT_SEALED_BEFORE_LABEL_ACCESS",
+  "pass_id": "TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259",
+  "storm": "WP222022",
+  "allocation": "sealed_external_test",
+  "file": "input_scenes\\TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259.npz",
+  "sha256": "ee0f51ab07b2b06b6a3c81b243a593eec9fdb4fbe166c8d2ae55dbff9ce7e281",
+  "shape": [
+    3,
+    4,
+    3069,
+    64
+  ],
+  "IR_valid_fraction": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "all_histories_strictly_past": true,
+  "label_datasets_read": false,
+  "observations": [
+    {
+      "offset_minutes": -20,
+      "nominal_UTC": "2022-10-14T11:50:00+00:00",
+      "objects": [
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1150/HS_H08_20221014_1150_B08_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 1442597,
+          "ETag": "\"dacc5f631cdf8cc9f1e6da21fac8ad95\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1150_B08_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "7e380f72af7ab679668db57ca309bc0c7b847759f962ded452153863b57b0cbc",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\0d1f5c8e7865a9a2af1b\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 1048576,
+              "end": 1442596,
+              "sha256": "8fea2077ceee83e43dcff21ef9588303e2821023075c9444c5398496d920ac70",
+              "bytes": 394021
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "9c8590701ff49cc9bfd43743b819519c1eba46a262d7a0551c908cd9ecbbb768",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1150/HS_H08_20221014_1150_B10_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 2436935,
+          "ETag": "\"7293cbe94f85ba2712a3dfcae57c7ce3\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1150_B10_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "cbf7243089af79bfb5300b1c759f1c3112cc5b5c8c6ca9d2cb24f5225b15cc1c",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\69e9f6999c86e6d2eb14\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 2097152,
+              "end": 2436934,
+              "sha256": "28ee168f815bd4ffd489792d07c2d8a0390898727ed7cc4556b246a0571fd8f5",
+              "bytes": 339783
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "da260aa1064469c08f2a1875f1e78a915a3449d2320e7c55e0a7e0e29c6ce9bf",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "46aeb9b1c5b91541a4c364046a80658470d47298b03b65671a1c29cfc73a5265",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1150/HS_H08_20221014_1150_B13_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3115989,
+          "ETag": "\"dec1c46b24a8b18427022e9a28e789d3\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1150_B13_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "8c50f80422bd7d58b2b5ee847da82887f68d712523c6c239b772f7e5135d470a",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\d2b4b42cb5287f07df6f\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 2097152,
+              "end": 3115988,
+              "sha256": "87da1b02f03059cf5edd800dac296e6ccf4943a1d21ecd136147ae45386cee6b",
+              "bytes": 1018837
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "2f9429ef89ae8ab3b7d1e1ee36e234a57bbd280ada555cebb2ce564dc86f22b3",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "819abcf223ea6d3a261b9520e572a41d0f9254420d29d85ba068945b3a1fe8ec",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1150/HS_H08_20221014_1150_B15_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3038720,
+          "ETag": "\"bba44a08f058377aa45895b17c276491\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1150_B15_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "4daa237ad8cd5cbc495cc666fa824cf080057063770b6bf5de2e24891b01b911",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\5992c0bb7622effce3d9\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "33ad78ed9f6e9754ada44633f96e9918046134ac7e4f3e76aa9bb099950234eb",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "b62c560dfea57261bdc7491a86286df946aad053fd19f8f73f021730af40e25a",
+              "bytes": 1048576
+            },
+            {
+              "start": 2097152,
+              "end": 3038719,
+              "sha256": "37b90d671a071e0bc1dc1ecd91573a42d3b81288b66e63f7281e7ffc25bf9410",
+              "bytes": 941568
+            }
+          ],
+          "HTTP_total_bound": 4
+        }
+      ],
+      "bands": [
+        {
+          "band": 8,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1150,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1150_B08_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.49487690137,
+              "observation_end_MJD": 59866.495875429726,
+              "observation_start_UTC": "2022-10-14T11:52:37.364279+00:00",
+              "observation_end_UTC": "2022-10-14T11:54:03.637128+00:00",
+              "file_creation_UTC": "2022-10-14T11:57:32+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 8,
+              "valid_bits": 11,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T11:52:30.446813+00:00",
+                "SSP_longitude": 140.67220181608383,
+                "SSP_latitude": 0.007330776066410133,
+                "distance_km": 42166.89657185658,
+                "nadir_longitude": 140.30583935948593,
+                "nadir_latitude": 0.04655142036115546
+              },
+              "calibration": {
+                "wavelength_um": 6.2429,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.004786268337364802,
+                "offset": 9.57253667483107,
+                "rad_to_BT_coefficients": [
+                  -1.66181773517431,
+                  1.00833317342379,
+                  -8.21171822712067e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  1.64907635949243,
+                  0.991747004371335,
+                  8.08874073723478e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.49487690137,
+                  "UTC": "2022-10-14T11:52:37.364279+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.495205604646,
+                  "UTC": "2022-10-14T11:53:05.764241+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.495538875664,
+                  "UTC": "2022-10-14T11:53:34.558857+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.495875429726,
+                  "UTC": "2022-10-14T11:54:03.637128+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.495875429726,
+                  "UTC": "2022-10-14T11:54:03.637128+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 8.526512829121202e-14,
+              "forward_exact_inverse_relative_error": 4.4942258925990525e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                184.29947235541144,
+                240.94308131633062
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748357.3642786,
+            1665748443.6371284
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 10,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1150,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1150_B10_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.49487007833,
+              "observation_end_MJD": 59866.49586860667,
+              "observation_start_UTC": "2022-10-14T11:52:36.774768+00:00",
+              "observation_end_UTC": "2022-10-14T11:54:03.047616+00:00",
+              "file_creation_UTC": "2022-10-14T11:57:32+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 10,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T11:52:29.857302+00:00",
+                "SSP_longitude": 140.67220458731208,
+                "SSP_latitude": 0.0073320893090907426,
+                "distance_km": 42166.89634960038,
+                "nadir_longitude": 140.30571426292423,
+                "nadir_latitude": 0.04605446679273114
+              },
+              "calibration": {
+                "wavelength_um": 7.3467,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0030648299741629146,
+                "offset": 12.412561399356445,
+                "rad_to_BT_coefficients": [
+                  -0.0629963638914248,
+                  1.00036473371143,
+                  -4.40798392336393e-07
+                ],
+                "BT_to_rad_coefficients": [
+                  0.0629765710865876,
+                  0.999635406028706,
+                  4.40558074697166e-07
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.49487007833,
+                  "UTC": "2022-10-14T11:52:36.774768+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.49519878166,
+                  "UTC": "2022-10-14T11:53:05.174735+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.495532052635,
+                  "UTC": "2022-10-14T11:53:33.969348+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.49586860667,
+                  "UTC": "2022-10-14T11:54:03.047616+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.49586860667,
+                  "UTC": "2022-10-14T11:54:03.047616+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 4.024957790017026e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                183.4564780227572,
+                260.28954672868736
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748356.7747676,
+            1665748443.047616
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 13,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1150,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1150_B13_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.49488084094,
+              "observation_end_MJD": 59866.49587936929,
+              "observation_start_UTC": "2022-10-14T11:52:37.704657+00:00",
+              "observation_end_UTC": "2022-10-14T11:54:03.977507+00:00",
+              "file_creation_UTC": "2022-10-14T11:57:32+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 13,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T11:52:30.794586+00:00",
+                "SSP_longitude": 140.6722000970606,
+                "SSP_latitude": 0.0073300012721361435,
+                "distance_km": 42166.896720729426,
+                "nadir_longitude": 140.30584640420525,
+                "nadir_latitude": 0.0466010753009394
+              },
+              "calibration": {
+                "wavelength_um": 10.4073,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.003752547757067497,
+                "offset": 15.197821038469975,
+                "rad_to_BT_coefficients": [
+                  -0.116127314573644,
+                  1.00099153832169,
+                  -1.76961091570947e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.116079655393932,
+                  0.999008899733133,
+                  1.76866871321032e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.49488084094,
+                  "UTC": "2022-10-14T11:52:37.704657+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.49520954426,
+                  "UTC": "2022-10-14T11:53:06.104624+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.49554281527,
+                  "UTC": "2022-10-14T11:53:34.899239+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.49587936929,
+                  "UTC": "2022-10-14T11:54:03.977507+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.49587936929,
+                  "UTC": "2022-10-14T11:54:03.977507+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 2.4914388009881886e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                180.94602675417173,
+                292.9589531386676
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748357.704657,
+            1665748443.9775069
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 15,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1150,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1150_B15_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.49487033523,
+              "observation_end_MJD": 59866.49586886358,
+              "observation_start_UTC": "2022-10-14T11:52:36.796964+00:00",
+              "observation_end_UTC": "2022-10-14T11:54:03.069813+00:00",
+              "file_creation_UTC": "2022-10-14T11:57:33+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 15,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T11:52:29.852373+00:00",
+                "SSP_longitude": 140.67220460674693,
+                "SSP_latitude": 0.007332100286980106,
+                "distance_km": 42166.89634723671,
+                "nadir_longitude": 140.30570886923869,
+                "nadir_latitude": 0.04608094452478917
+              },
+              "calibration": {
+                "wavelength_um": 12.3806,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0031173660762858673,
+                "offset": 12.625358694541692,
+                "rad_to_BT_coefficients": [
+                  -0.351246565658671,
+                  1.00362253127952,
+                  -7.75884766838175e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.351270959805342,
+                  0.996377667115062,
+                  7.75759663159395e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.49487033523,
+                  "UTC": "2022-10-14T11:52:36.796964+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.49519903857,
+                  "UTC": "2022-10-14T11:53:05.196932+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.49553230955,
+                  "UTC": "2022-10-14T11:53:33.991545+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.49586886358,
+                  "UTC": "2022-10-14T11:54:03.069813+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.49586886358,
+                  "UTC": "2022-10-14T11:54:03.069813+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 2.276257059188886e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                180.76725731193355,
+                286.33431697349243
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748356.7969637,
+            1665748443.0698135
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        }
+      ]
+    },
+    {
+      "offset_minutes": -10,
+      "nominal_UTC": "2022-10-14T12:00:00+00:00",
+      "objects": [
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1200/HS_H08_20221014_1200_B08_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 1439982,
+          "ETag": "\"169aaf31266edc6fa336d81c8eb1df9f\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1200_B08_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "8e3cece41689f9a586bceb9cd8ffb14e456d0aff191f4b0e53d099272c10299c",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\02e52294ea6b63b0cf79\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "35fcb208761aa850ae5797427b484c9b0e6f4e76f0b86579d3673508b2912da3",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 1439981,
+              "sha256": "99852c088210f7061899e1d2841c5b8412d758935e4995eb81436f0e498764c2",
+              "bytes": 391406
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1200/HS_H08_20221014_1200_B10_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 2433629,
+          "ETag": "\"55fec4c9a80fe14e3bf2714c3671933b\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1200_B10_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "55fa1d69a0418ecbdf7d79001943f9f01a47afffec92d22145ea27ac0e98d665",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\decff73042e679b3d2d4\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 2097152,
+              "end": 2433628,
+              "sha256": "9ec5e31acf20c52a3e53b11872ae1af360379ce4e824a71839e4d578374e1613",
+              "bytes": 336477
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "06d9372b169bda49381978f19a0e85dd4dd87e182e86dd078be3b4f1bc2766b4",
+              "bytes": 1048576
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "bc76b9d1c2304bfbe35dbf3c81abfa9d9b41e28af30b80669555ac035eddee5e",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1200/HS_H08_20221014_1200_B13_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3115236,
+          "ETag": "\"0ae7553eae743b2b3e72d3e9a6d877da\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1200_B13_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "62cc83ecbefabdad432c9a11ee97d6b965c0decca6f2bb1c0759c29ee103f006",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\13cf7f9b67630b1f4633\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 2097152,
+              "end": 3115235,
+              "sha256": "cb3ea23f33345e0b445ce5a2471cb2baea50164c672cec8bb818559e61db2564",
+              "bytes": 1018084
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "e42f2263d6d5f2cce6e2f53eb763eba6bfbeb9550f59e165faa4805e64342161",
+              "bytes": 1048576
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "dee805bafa1b163abf238660422e6aae4e14a446bf622d3be9e8f61fc376ddde",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1200/HS_H08_20221014_1200_B15_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3037056,
+          "ETag": "\"8517f12d19dac1f2fa0da327c0fbb3b9\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1200_B15_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "493da6948b288955cc4a8bebbbfe4de5ad54f948037353e5593cf8045ce52f41",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\b6eb1ce5e8ec0933267b\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "0244eb1203e27fc359e56a4f0b944d5d50a5dbd016d828a83c7569949416170e",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "8c66ef0ef8e8d9bbd355b78c904fa61d3d70da647f0bc7c3c062ce198fea375f",
+              "bytes": 1048576
+            },
+            {
+              "start": 2097152,
+              "end": 3037055,
+              "sha256": "20b6b90b189e4a855dea6487c6b593405c55956a65d1df56aea930362bc6ef98",
+              "bytes": 939904
+            }
+          ],
+          "HTTP_total_bound": 4
+        }
+      ],
+      "bands": [
+        {
+          "band": 8,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1200,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1200_B08_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.501821236976,
+              "observation_end_MJD": 59866.50281973687,
+              "observation_start_UTC": "2022-10-14T12:02:37.354875+00:00",
+              "observation_end_UTC": "2022-10-14T12:04:03.625265+00:00",
+              "file_creation_UTC": "2022-10-14T12:07:34+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 8,
+              "valid_bits": 11,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:02:30.437409+00:00",
+                "SSP_longitude": 140.67194171760502,
+                "SSP_latitude": 0.005989368311113753,
+                "distance_km": 42167.10460583158,
+                "nadir_longitude": 140.30450090534805,
+                "nadir_latitude": 0.04712160158780338
+              },
+              "calibration": {
+                "wavelength_um": 6.2429,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.004786268337364802,
+                "offset": 9.57253667483107,
+                "rad_to_BT_coefficients": [
+                  -1.66181773517431,
+                  1.00833317342379,
+                  -8.21171822712067e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  1.64907635949243,
+                  0.991747004371335,
+                  8.08874073723478e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.501821236976,
+                  "UTC": "2022-10-14T12:02:37.354875+00:00"
+                },
+                {
+                  "line": 1654,
+                  "MJD": 59866.50214991173,
+                  "UTC": "2022-10-14T12:03:05.752373+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.50248321133,
+                  "UTC": "2022-10-14T12:03:34.549459+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50281973687,
+                  "UTC": "2022-10-14T12:04:03.625265+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50281973687,
+                  "UTC": "2022-10-14T12:04:03.625265+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 8.526512829121202e-14,
+              "forward_exact_inverse_relative_error": 4.4942258925990525e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                184.29947235541144,
+                241.07968336298475
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748957.3548746,
+            1665749043.6252654
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 10,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1200,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1200_B10_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50181441392,
+              "observation_end_MJD": 59866.50281291382,
+              "observation_start_UTC": "2022-10-14T12:02:36.765362+00:00",
+              "observation_end_UTC": "2022-10-14T12:04:03.035754+00:00",
+              "file_creation_UTC": "2022-10-14T12:07:34+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 10,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:02:29.847897+00:00",
+                "SSP_longitude": 140.67194436679827,
+                "SSP_latitude": 0.005990694256768905,
+                "distance_km": 42167.10438596885,
+                "nadir_longitude": 140.30445933464642,
+                "nadir_latitude": 0.046987363093658106
+              },
+              "calibration": {
+                "wavelength_um": 7.3467,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0030648299741629146,
+                "offset": 12.412561399356445,
+                "rad_to_BT_coefficients": [
+                  -0.0629963638914248,
+                  1.00036473371143,
+                  -4.40798392336393e-07
+                ],
+                "BT_to_rad_coefficients": [
+                  0.0629765710865876,
+                  0.999635406028706,
+                  4.40558074697166e-07
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50181441392,
+                  "UTC": "2022-10-14T12:02:36.765362+00:00"
+                },
+                {
+                  "line": 1654,
+                  "MJD": 59866.50214308874,
+                  "UTC": "2022-10-14T12:03:05.162867+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.5024763883,
+                  "UTC": "2022-10-14T12:03:33.959949+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50281291382,
+                  "UTC": "2022-10-14T12:04:03.035754+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50281291382,
+                  "UTC": "2022-10-14T12:04:03.035754+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 4.024957790017026e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                183.4564780227572,
+                260.7804821591253
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748956.7653625,
+            1665749043.0357542
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 13,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1200,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1200_B13_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50182517656,
+              "observation_end_MJD": 59866.502823676456,
+              "observation_start_UTC": "2022-10-14T12:02:37.695255+00:00",
+              "observation_end_UTC": "2022-10-14T12:04:03.965646+00:00",
+              "file_creation_UTC": "2022-10-14T12:07:33+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 13,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:02:30.785182+00:00",
+                "SSP_longitude": 140.67194033421222,
+                "SSP_latitude": 0.005988586093175787,
+                "distance_km": 42167.10475206789,
+                "nadir_longitude": 140.30448689025596,
+                "nadir_latitude": 0.047113223900353995
+              },
+              "calibration": {
+                "wavelength_um": 10.4073,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.003752547757067497,
+                "offset": 15.197821038469975,
+                "rad_to_BT_coefficients": [
+                  -0.116127314573644,
+                  1.00099153832169,
+                  -1.76961091570947e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.116079655393932,
+                  0.999008899733133,
+                  1.76866871321032e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50182517656,
+                  "UTC": "2022-10-14T12:02:37.695255+00:00"
+                },
+                {
+                  "line": 1654,
+                  "MJD": 59866.50215385134,
+                  "UTC": "2022-10-14T12:03:06.092756+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.50248715094,
+                  "UTC": "2022-10-14T12:03:34.889841+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.502823676456,
+                  "UTC": "2022-10-14T12:04:03.965646+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.502823676456,
+                  "UTC": "2022-10-14T12:04:03.965646+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 2.9438551027336355e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                180.56490602308807,
+                293.195281274719
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748957.6952546,
+            1665749043.9656458
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 15,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1200,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1200_B15_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50181467083,
+              "observation_end_MJD": 59866.50281317073,
+              "observation_start_UTC": "2022-10-14T12:02:36.787560+00:00",
+              "observation_end_UTC": "2022-10-14T12:04:03.057951+00:00",
+              "file_creation_UTC": "2022-10-14T12:07:34+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 15,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:02:29.842968+00:00",
+                "SSP_longitude": 140.6719443962636,
+                "SSP_latitude": 0.005990705343934651,
+                "distance_km": 42167.10438364296,
+                "nadir_longitude": 140.30447046339827,
+                "nadir_latitude": 0.04697484858934651
+              },
+              "calibration": {
+                "wavelength_um": 12.3806,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0031173660762858673,
+                "offset": 12.625358694541692,
+                "rad_to_BT_coefficients": [
+                  -0.351246565658671,
+                  1.00362253127952,
+                  -7.75884766838175e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.351270959805342,
+                  0.996377667115062,
+                  7.75759663159395e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50181467083,
+                  "UTC": "2022-10-14T12:02:36.787560+00:00"
+                },
+                {
+                  "line": 1654,
+                  "MJD": 59866.50214334565,
+                  "UTC": "2022-10-14T12:03:05.185064+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.50247664521,
+                  "UTC": "2022-10-14T12:03:33.982146+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50281317073,
+                  "UTC": "2022-10-14T12:04:03.057951+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50281317073,
+                  "UTC": "2022-10-14T12:04:03.057951+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 1.1368683772161603e-13,
+              "forward_exact_inverse_relative_error": 2.23164651050323e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                180.63459154494677,
+                286.6041948597973
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665748956.7875597,
+            1665749043.057951
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        }
+      ]
+    },
+    {
+      "offset_minutes": 0,
+      "nominal_UTC": "2022-10-14T12:10:00+00:00",
+      "objects": [
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1210/HS_H08_20221014_1210_B08_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 1438275,
+          "ETag": "\"1b585e7bec69eb3d6f0088e4dd34b951\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1210_B08_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "c2d20e7db28787c173a05bfcf8dfb0b8624fe1b40713a1aa0cae52559e3e3eff",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\70a6950824169122caf5\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "8f2a453e4e5203a1f40ab5becfdad072a0acca3ba51e5fa2bda8da589bb3d1b1",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 1438274,
+              "sha256": "d20b5aa9815fdcc9320de796e72e8efd694ea1c46388c3b6b9d72827e100917c",
+              "bytes": 389699
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1210/HS_H08_20221014_1210_B10_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 2431550,
+          "ETag": "\"8c3d3747fd64e0e66745fcacc02a809c\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1210_B10_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "32aa6ac1dc8cf581a058e9763f70713afe9ec3029e567aa27f40321195ede09c",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\be704852ac04b54970d9\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 2097152,
+              "end": 2431549,
+              "sha256": "b0a25993cac668677436e378973a3c16aa3b17e8b4a4cdd86f3d1ce86047e314",
+              "bytes": 334398
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "5c203764761b869e4c975a9e47369cc7b29d4c672a0d3e5424477dec456dbb47",
+              "bytes": 1048576
+            },
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "59452d12b364dde85602bdf809aa1ab46759170dd5c386a2de628bd5f8b9d460",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1210/HS_H08_20221014_1210_B13_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3113390,
+          "ETag": "\"517e3597598f383b08410ec7cc90dace\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1210_B13_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "e27e740211b648f48f2a7a6de53878fbb5fce3fbab94be7211737be1ecf0c9b5",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\ecd58c868a6f1f1d3333\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "bbb54330a5ea85b062e01f3c83964eb0913fdbbbef81c60a409edb261bbf5eb1",
+              "bytes": 1048576
+            },
+            {
+              "start": 2097152,
+              "end": 3113389,
+              "sha256": "390f5f9fe10f80d754d38cd61d9b87c3147d86dd16afa952f5f79dd64456b408",
+              "bytes": 1016238
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "2f3b29c128319559fec9b9cb8efc1fb4280addd01776e7bcb74475fb7b2bab4e",
+              "bytes": 1048576
+            }
+          ],
+          "HTTP_total_bound": 4
+        },
+        {
+          "key": "AHI-L1b-FLDK/2022/10/14/1210/HS_H08_20221014_1210_B15_FLDK_R20_S0410.DAT.bz2",
+          "size_bytes": 3036566,
+          "ETag": "\"c80d06e487f1fc3caddea95165edc94e\"",
+          "window_center_latlon": [
+            14.920000076293945,
+            109.8499984741211
+          ],
+          "status": "DOWNLOADED_PARALLEL_RANGE_V7",
+          "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\raw_HSD\\HS_H08_20221014_1210_B15_FLDK_R20_S0410.DAT.bz2",
+          "sha256": "6006acacb67a301d0f2ab2c60b46f23895c16913888e20b990c05fe9de299827",
+          "kind": "HSD",
+          "storm": "WP222022",
+          "transport_manifest": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\633dc5e05aff33435218\\manifest.json",
+          "prefix_bytes_reused": 0,
+          "disjoint_pieces": [
+            {
+              "start": 0,
+              "end": 1048575,
+              "sha256": "d92428e6039fd84f49d7fb9c19ce9df151bea09aec537d52d770d23f1360af68",
+              "bytes": 1048576
+            },
+            {
+              "start": 1048576,
+              "end": 2097151,
+              "sha256": "df1fed8386f99fad2b0a10c5ce442bb9e54fcaf9f0669d96024a3a215e832869",
+              "bytes": 1048576
+            },
+            {
+              "start": 2097152,
+              "end": 3036565,
+              "sha256": "2351991bdba6404251615d572e6f922790ff36162072b2ea90131dd1e5551435",
+              "bytes": 939414
+            }
+          ],
+          "HTTP_total_bound": 4
+        }
+      ],
+      "bands": [
+        {
+          "band": 8,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1210,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1210_B08_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50876554425,
+              "observation_end_MJD": 59866.50976407258,
+              "observation_start_UTC": "2022-10-14T12:12:37.343023+00:00",
+              "observation_end_UTC": "2022-10-14T12:14:03.615871+00:00",
+              "file_creation_UTC": "2022-10-14T12:17:34+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 8,
+              "valid_bits": 11,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:12:30.425557+00:00",
+                "SSP_longitude": 140.67160304612037,
+                "SSP_latitude": 0.004635984623303981,
+                "distance_km": 42167.3057693987,
+                "nadir_longitude": 140.30202042546247,
+                "nadir_latitude": 0.04813616886550318
+              },
+              "calibration": {
+                "wavelength_um": 6.2429,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.004786268337364802,
+                "offset": 9.57253667483107,
+                "rad_to_BT_coefficients": [
+                  -1.66181773517431,
+                  1.00833317342379,
+                  -8.21171822712067e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  1.64907635949243,
+                  0.991747004371335,
+                  8.08874073723478e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50876554425,
+                  "UTC": "2022-10-14T12:12:37.343023+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.50909424751,
+                  "UTC": "2022-10-14T12:13:05.742985+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.509427518526,
+                  "UTC": "2022-10-14T12:13:34.537601+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50976407258,
+                  "UTC": "2022-10-14T12:14:03.615871+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50976407258,
+                  "UTC": "2022-10-14T12:14:03.615871+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 8.526512829121202e-14,
+              "forward_exact_inverse_relative_error": 4.4942258925990525e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                184.29947235541144,
+                241.35115360846578
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665749557.343023,
+            1665749643.615871
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 10,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1210,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1210_B10_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50875872118,
+              "observation_end_MJD": 59866.50975724953,
+              "observation_start_UTC": "2022-10-14T12:12:36.753510+00:00",
+              "observation_end_UTC": "2022-10-14T12:14:03.026359+00:00",
+              "file_creation_UTC": "2022-10-14T12:17:32+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 10,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:12:29.836045+00:00",
+                "SSP_longitude": 140.67160599989248,
+                "SSP_latitude": 0.004637321178679782,
+                "distance_km": 42167.305551833866,
+                "nadir_longitude": 140.3021444551225,
+                "nadir_latitude": 0.048063180172559374
+              },
+              "calibration": {
+                "wavelength_um": 7.3467,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0030648299741629146,
+                "offset": 12.412561399356445,
+                "rad_to_BT_coefficients": [
+                  -0.0629963638914248,
+                  1.00036473371143,
+                  -4.40798392336393e-07
+                ],
+                "BT_to_rad_coefficients": [
+                  0.0629765710865876,
+                  0.999635406028706,
+                  4.40558074697166e-07
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50875872118,
+                  "UTC": "2022-10-14T12:12:36.753510+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.50908742452,
+                  "UTC": "2022-10-14T12:13:05.153479+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.5094206955,
+                  "UTC": "2022-10-14T12:13:33.948091+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50975724953,
+                  "UTC": "2022-10-14T12:14:03.026359+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50975724953,
+                  "UTC": "2022-10-14T12:14:03.026359+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 4.024957790017026e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                182.19128848138902,
+                260.745584221618
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665749556.7535102,
+            1665749643.0263593
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 13,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1210,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1210_B13_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.508769483815,
+              "observation_end_MJD": 59866.509768012154,
+              "observation_start_UTC": "2022-10-14T12:12:37.683402+00:00",
+              "observation_end_UTC": "2022-10-14T12:14:03.956250+00:00",
+              "file_creation_UTC": "2022-10-14T12:17:33+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 13,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:12:30.773330+00:00",
+                "SSP_longitude": 140.6716013035882,
+                "SSP_latitude": 0.00463519613976139,
+                "distance_km": 42167.30591269271,
+                "nadir_longitude": 140.30255466635066,
+                "nadir_latitude": 0.04816381342008004
+              },
+              "calibration": {
+                "wavelength_um": 10.4073,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.003752547757067497,
+                "offset": 15.197821038469975,
+                "rad_to_BT_coefficients": [
+                  -0.116127314573644,
+                  1.00099153832169,
+                  -1.76961091570947e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.116079655393932,
+                  0.999008899733133,
+                  1.76866871321032e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.508769483815,
+                  "UTC": "2022-10-14T12:12:37.683402+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.50909818712,
+                  "UTC": "2022-10-14T12:13:06.083367+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.50943145814,
+                  "UTC": "2022-10-14T12:13:34.877983+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.509768012154,
+                  "UTC": "2022-10-14T12:14:03.956250+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.509768012154,
+                  "UTC": "2022-10-14T12:14:03.956250+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 5.684341886080802e-14,
+              "forward_exact_inverse_relative_error": 2.9438551027336355e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                179.98453776229397,
+                293.0115167075253
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665749557.6834016,
+            1665749643.9562502
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        },
+        {
+          "band": 15,
+          "headers": [
+            {
+              "endian": "<",
+              "header_bytes": 1533,
+              "total_data_bytes": 6050000,
+              "block_layout": [
+                {
+                  "block": 1,
+                  "offset": 0,
+                  "length": 282
+                },
+                {
+                  "block": 2,
+                  "offset": 282,
+                  "length": 50
+                },
+                {
+                  "block": 3,
+                  "offset": 332,
+                  "length": 127
+                },
+                {
+                  "block": 4,
+                  "offset": 459,
+                  "length": 139
+                },
+                {
+                  "block": 5,
+                  "offset": 598,
+                  "length": 147
+                },
+                {
+                  "block": 6,
+                  "offset": 745,
+                  "length": 259
+                },
+                {
+                  "block": 7,
+                  "offset": 1004,
+                  "length": 47
+                },
+                {
+                  "block": 8,
+                  "offset": 1051,
+                  "length": 81
+                },
+                {
+                  "block": 9,
+                  "offset": 1132,
+                  "length": 95
+                },
+                {
+                  "block": 10,
+                  "offset": 1227,
+                  "length": 47
+                },
+                {
+                  "block": 11,
+                  "offset": 1274,
+                  "length": 259
+                }
+              ],
+              "satellite": "Himawari-8",
+              "processing_center": "MSC",
+              "area": "FLDK",
+              "timeline": 1210,
+              "format_version": "1.3",
+              "file_name": "HS_H08_20221014_1210_B15_FLDK_R20_S0410.DAT",
+              "observation_start_MJD": 59866.50875897809,
+              "observation_end_MJD": 59866.50975750644,
+              "observation_start_UTC": "2022-10-14T12:12:36.775707+00:00",
+              "observation_end_UTC": "2022-10-14T12:14:03.048557+00:00",
+              "file_creation_UTC": "2022-10-14T12:17:34+00:00",
+              "shape": [
+                550,
+                5500
+              ],
+              "bits_per_pixel": 16,
+              "compression_flag": 0,
+              "band": 15,
+              "valid_bits": 12,
+              "segment_total": 10,
+              "segment_sequence": 4,
+              "first_line_1based": 1651,
+              "projection": {
+                "sub_lon": 140.7,
+                "cfac": 20466275,
+                "lfac": 20466275,
+                "coff": 2750.5,
+                "loff": 2750.5,
+                "H": 42164.0,
+                "a": 6378.137,
+                "b": 6356.7523
+              },
+              "actual_navigation": {
+                "time_UTC": "2022-10-14T12:12:29.831116+00:00",
+                "SSP_longitude": 140.67160602458745,
+                "SSP_latitude": 0.0046373323527823815,
+                "distance_km": 42167.305549548946,
+                "nadir_longitude": 140.3021356219558,
+                "nadir_latitude": 0.04806217044994326
+              },
+              "calibration": {
+                "wavelength_um": 12.3806,
+                "error_count": 65535,
+                "outside_count": 65534,
+                "gain": -0.0031173660762858673,
+                "offset": 12.625358694541692,
+                "rad_to_BT_coefficients": [
+                  -0.351246565658671,
+                  1.00362253127952,
+                  -7.75884766838175e-06
+                ],
+                "BT_to_rad_coefficients": [
+                  0.351270959805342,
+                  0.996377667115062,
+                  7.75759663159395e-06
+                ],
+                "speed_of_light": 299792458.0,
+                "Planck": 6.62606957e-34,
+                "Boltzmann": 1.3806488e-23
+              },
+              "GSICS": {
+                "intercept": -10000000000.0,
+                "slope": -10000000000.0,
+                "quadratic": -10000000000.0,
+                "applied": false
+              },
+              "quality_flags_raw": [
+                0,
+                0,
+                77,
+                1
+              ],
+              "operation_flag_decoded": {
+                "flag_invalid": false,
+                "sun_degradation_possible": false,
+                "moon_degradation_possible": false,
+                "test_operation": false,
+                "maneuvering": false,
+                "unloading": false,
+                "solar_calibration": false,
+                "solar_eclipse": false
+              },
+              "other_flags": "flag2 spare; flags3/4 processing-center use, not interpreted as public pixel quality",
+              "navigation_rotation_urad": 0.0,
+              "navigation_rotation_center": [
+                1.0,
+                1.0
+              ],
+              "navigation_shifts": [
+                {
+                  "line": 1651,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                },
+                {
+                  "line": 2200,
+                  "column_shift": 0.0,
+                  "line_shift": 0.0
+                }
+              ],
+              "line_time_records": [
+                {
+                  "line": 1651,
+                  "MJD": 59866.50875897809,
+                  "UTC": "2022-10-14T12:12:36.775707+00:00"
+                },
+                {
+                  "line": 1655,
+                  "MJD": 59866.50908768143,
+                  "UTC": "2022-10-14T12:13:05.175675+00:00"
+                },
+                {
+                  "line": 1898,
+                  "MJD": 59866.50942095241,
+                  "UTC": "2022-10-14T12:13:33.970288+00:00"
+                },
+                {
+                  "line": 2141,
+                  "MJD": 59866.50975750644,
+                  "UTC": "2022-10-14T12:14:03.048557+00:00"
+                },
+                {
+                  "line": 2200,
+                  "MJD": 59866.50975750644,
+                  "UTC": "2022-10-14T12:14:03.048557+00:00"
+                }
+              ],
+              "error_line_records": []
+            }
+          ],
+          "calibration": [
+            {
+              "segment": 4,
+              "independent_algebra_BT_max_error_K": 1.1368683772161603e-13,
+              "forward_exact_inverse_relative_error": 2.23164651050323e-15,
+              "samples": 1869,
+              "invalid_count": 0,
+              "error_sentinel_pixels": 0,
+              "outside_sentinel_pixels": 0,
+              "nonpositive_radiance_pixels": 0,
+              "valid_fraction": 1.0,
+              "BT_valid_minmax_K": [
+                179.96465435386347,
+                286.3643311372948
+              ],
+              "GSICS_or_user_correction_applied": false
+            }
+          ],
+          "projection": {
+            "sub_lon": 140.7,
+            "cfac": 20466275,
+            "lfac": 20466275,
+            "coff": 2750.5,
+            "loff": 2750.5,
+            "H": 42164.0,
+            "a": 6378.137,
+            "b": 6356.7523
+          },
+          "geometry_distance_km_quantiles": [
+            0.0029857974759834615,
+            0.9414439624845949,
+            1.4725259710356418,
+            1.9970343411219236
+          ],
+          "navigation_roundtrip_max_degrees": 4.831690603168681e-13,
+          "line_table_range": [
+            1651,
+            2200
+          ],
+          "line_table_epoch_range": [
+            1665749556.7757068,
+            1665749643.0485566
+          ],
+          "sample_row_range": [
+            1733.9448335504887,
+            2197.083445076404
+          ],
+          "clock_supported_fraction": 1.0,
+          "valid_fraction": 1.0,
+          "time_records_checked_within_original_header_ranges": true,
+          "cross_segment_real_clock_jumps": [],
+          "boundary_bilinear_time_approximation": "Fractional-row line-table interpolation retains real intersegment or whole-disk internal scan jumps; time-weighted approximation for boundary mixed pixels, not exact detector instant; no MJD sorting or nominal-time fill"
+        }
+      ]
+    }
+  ]
+}

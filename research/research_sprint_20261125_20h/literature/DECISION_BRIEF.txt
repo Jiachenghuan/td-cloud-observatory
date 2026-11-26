@@ -1,0 +1,44 @@
+20-hour sprint: scientific decision brief
+Prepared 2026-11-25; preliminary literature decision, not an experimental result.
+
+DECISION
+Proceed with training-only microwave supervision, provided its benefit is tested against matched continuation and its coverage contribution is isolated. Distillation, privileged information, probability calibration, and teacher cross-fitting are established methods. Their combination is an implementation choice, not a defensible invention claim.
+
+SCIENTIFIC QUESTION
+Can wider-swath microwave observations improve the IR-only estimation of tropical-cyclone precipitation-type composition and radial organization on unseen storms, beyond what additional training on the original reference support achieves? This asks whether physically different training observations and additional sampled cloud regimes improve a practical retrieval, not whether a new loss recovers information absent from IR.
+
+WHY THIS IS SCIENCE, NOT ONLY A TRAINING TRICK
+Convective and stratiform precipitation are associated with different vertical heating/cooling and circulation structures. Their placement within a tropical cyclone therefore matters beyond total raining area. Airborne Doppler observations of Hurricane Rita document organized outflow, inflow, heating and cooling within a stratiform rainband sector (Didlake and Houze 2013). This motivates composition and spatial-organization diagnostics; it does NOT make retrieved class fractions measurements of heating, intensification, or causality.
+IR primarily senses cloud tops, while PMW has emission/scattering sensitivity to hydrometeors. The practical opportunity is to learn the predictable part of their statistical relationship at IR inference time. Wider GMI coverage can sample additional portions of the same storms; it does not multiply the number of independent storms or create additional reference truth.
+
+NEAREST PRIOR ART AND CLAIM BOUNDARIES
+PRE-Net (Wang et al., KDD 2025) already transfers multimodal swath information to an IR student. Its full-disc stage also uses CLDAS supervision. Do not claim first microwave-to-IR distillation. Our proposed distinction is the precipitation-type/composition target and an explicit information-versus-coverage experiment without full-domain reference labels.
+GPROF-IR (Pfreundschuh et al., arXiv v2, 22 September 2026) already studies IR precipitation retrieval with radar-radiometer versus GPROF GMI training targets. Do not claim that broad PMW-derived IR supervision itself is new. The scientific target, storm-independent assessment, and mechanism controls must carry the contribution.
+Razin et al. (AIES 2026) already classify TC precipitation types using GMI brightness temperatures, texture and a calibrated random forest. They use the nine S1 channels and pre-November-2023 orbital-boost data. A nine-channel teacher is consequently well motivated; all 13 channels are not required for a credible first experiment. Our implementation is not a replication unless reference mapping, surfaces, splits and calibration match.
+Dao et al. (ICLR 2021) already introduce cross-fitting for distillation. Menon et al. (ICML 2021) explain why probability-estimation quality, rather than teacher accuracy alone, matters for student learning. Better ECE alone also does not establish better conditional probabilities.
+
+MINIMUM FALSIFIABLE CONTRASTS
+Current controller protocol (updated): warm-start B0 trained on the original 107 storms; continue students on those same 107; use exposed old 20 for development. Confirmation acquisition targets the first 40 eligible storms in a fixed sequence of 44 candidates, with a 12-hour acquisition cutoff; if exhausted, use all eligible cases without stopping based on results. Preserve original B0 as an anchor, but matched continued training is the primary method control.
+C: matched supervised continuation. D: add PMW teacher probabilities on existing reference support. E: same teacher and controlled distillation mass, using all valid expanded support. C/D/E receive three seeds. Optional single-seed random/uncertainty-selection arms are exploratory. D-C tests the added teacher-supervision package; E-D tests expanded support conditional on its allocation and normalization. D-C alone does not isolate PMW information from generic smoothing; an IR-only self-teacher control would address that residual ambiguity. A selection comparison, if run, needs matched sample counts and total KD weight.
+Fix teacher, probability mapping, main coefficient, eligibility, primary metric and checkpoint selection before new-confirmation access. Report reference-supported and GMI-only sample counts, effective/distinct footprints, radial coverage, surface and class distributions, and KD weight per pass. Avoid equating interpolated query count with new observations.
+Teacher fit, calibration and pseudo-target storms must be separated within the original 107. A teacher's held-out target storm cannot re-enter its calibration fit. Old development and new confirmation labels must not train teachers. The earlier outer-CV warning is unnecessary if the agreed fixed split is preserved.
+
+WHAT WOULD FALSIFY THE MOTIVATION
+If the teacher has poor held-out probability/composition quality, its confidence is not useful evidence of supervision quality. If D improves but E does not, support expansion has not demonstrated benefit. If E improves only by predicting more no-rain or shifting composition toward common classes, the scientific organization claim is unsupported. If U fails to improve E, confidence selection should not be sold as a mechanism. A new-confirmation interval spanning material benefit and harm requires an inconclusive claim, not a success claim based on development results.
+
+REFERENCE AND OBSERVATION LIMITS
+FIELD-LEVEL CORRECTION VERIFIED AFTER INITIAL BRIEF: Although KuGMI/CORRA precipitation profiles combine radar and GMI, TC PRIMED v01r01 documentation explicitly identifies mainprecipitationType as derived solely from Ku-band radar. Its identical occurrence in KuGMI and KuKaGMI does not make it a GMI-derived target. Describe this task as evaluated against a radar-derived precipitation-type reference stored in the combined-product group; do not allege direct GMI-label circularity from the group name. It remains a satellite retrieval reference, not independent surface truth or error-free physical classification. See REFERENCE_PROVENANCE.txt for decisive official evidence.
+GMI channels have different footprints; low-frequency footprints can exceed the 16-km analysis cell. Resampling cannot create new fine-scale precipitation truth. Report analysis-grid resolution separately from observational/effective resolution.
+Three earlier raw-pass audits suggested roughly three times the eligible GMI spatial support relative to radar reference support. This is a screening observation, not a global coverage guarantee or an independent sample-size increase. Re-estimate on the locked training set with the final eligibility rule.
+After-November-2023 data have changed footprints due to the GPM orbit boost. If fresh confirmation uses later storms, treat this as a documented distribution shift; do not silently apply pre-boost geometry assumptions.
+
+PRIMARY SOURCES
+Didlake and Houze (2013), Dynamics of the Stratiform Sector of a Tropical Cyclone Rainband: https://atmos.uw.edu/MG/PDFs/JAS13_DidlakeHouze_Stratiform.pdf
+PRE-Net: https://arxiv.org/html/2506.07050v1 ; https://doi.org/10.1145/3711896.3736971
+GPROF-IR: https://arxiv.org/html/2605.07167v2
+Razin et al.: https://doi.org/10.1175/AIES-D-25-0086.1
+Dao et al.: https://arxiv.org/abs/2104.09732
+Menon et al.: https://proceedings.mlr.press/v139/menon21a.html
+
+ACCESS NOTE
+Razin publisher-indexed primary-source sections were inspected, including methods and calibration. Direct publisher and NOAA PDF fetches returned HTTP 403 in this session; no claim of a locally downloaded complete PDF is made. Further source/provenance checks and manuscript wording follow separately.

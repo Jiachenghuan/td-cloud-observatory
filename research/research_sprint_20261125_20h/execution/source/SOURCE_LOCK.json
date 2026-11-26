@@ -1,0 +1,52 @@
+{
+  "UTC": "2026-11-25T10:13:18Z",
+  "plan_sha256": "0339a3e1601b988f5c56506cb7f16502ffc557d6dfb6f9b18fe400afcc0bd510",
+  "files": [
+    {
+      "name": "acquire_pairs.py",
+      "source_sha256": "cd7aebb2e8abf7dde28f129cfe02ae0fe354d4dc63fdfbd200e03eb5d6f7b0fe",
+      "new_sha256": "cd7aebb2e8abf7dde28f129cfe02ae0fe354d4dc63fdfbd200e03eb5d6f7b0fe"
+    },
+    {
+      "name": "runtime_v6.py",
+      "source_sha256": "1e4cb7892129550143bf86e6e2cac2ca1ef08659ce014b246b8ec68994f59595",
+      "new_sha256": "14381dfadc488a94b4647941b297d89102ac603c43888333265b85a16c4a9f7a"
+    },
+    {
+      "name": "catalog_and_metadata.py",
+      "source_sha256": "067412d6559ab2377d5cac40714af1cac862f1319f52fac45fa0500b245f0c72",
+      "new_sha256": "067412d6559ab2377d5cac40714af1cac862f1319f52fac45fa0500b245f0c72"
+    },
+    {
+      "name": "c_grid.py",
+      "source_sha256": "5e61c12c13ecbea6312c0f111ad9dfad89209d76f9917123175c7cf64507b5a4",
+      "new_sha256": "5e61c12c13ecbea6312c0f111ad9dfad89209d76f9917123175c7cf64507b5a4"
+    },
+    {
+      "name": "original_band.py",
+      "source_sha256": "eb0c766dd1288c20eaf47e6747911f05919a8909f4c6e01431abb0273ec8cac6",
+      "new_sha256": "eb0c766dd1288c20eaf47e6747911f05919a8909f4c6e01431abb0273ec8cac6"
+    },
+    {
+      "name": "parallel_range_download_v7.py",
+      "source_sha256": "c9e55dabe82e3920723857989fa639d5d34fac1b4cd41b39772a86034dfe17fa",
+      "new_sha256": "c9e55dabe82e3920723857989fa639d5d34fac1b4cd41b39772a86034dfe17fa"
+    },
+    {
+      "name": "range_download_v5.py",
+      "source_sha256": "dd3a8d68687808e3c0dd04ce2d7d9cfce7191aec5294b21e7d67be9a3745e071",
+      "new_sha256": "dd3a8d68687808e3c0dd04ce2d7d9cfce7191aec5294b21e7d67be9a3745e071"
+    },
+    {
+      "name": "window_prefix_download_v8.py",
+      "source_sha256": "f15c7f6bc1eab37994427ebbdc0d2d591cc59aeaf286d541242639032832fbff",
+      "new_sha256": "f15c7f6bc1eab37994427ebbdc0d2d591cc59aeaf286d541242639032832fbff"
+    }
+  ],
+  "old_source_unchanged": true,
+  "destination_drive": "C",
+  "fresh_candidates": 44,
+  "no_fresh_label_read_yet": true,
+  "revision_reason": "Human-authorized coordinator decision: resource probe improved feasible independent evidence; target first40 qualifying storms, or all qualifying at candidate exhaustion/fixed12h cutoff; no model results inspected",
+  "previous_lock_sha256": "5578b9fe9511220ca5fbc9c96623fd1f22263d485b993cfc7c17a833997222bc"
+}

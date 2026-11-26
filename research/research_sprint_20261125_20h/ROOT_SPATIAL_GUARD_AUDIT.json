@@ -1,0 +1,9 @@
+{
+  "status": "PASS_CONTROLLER_STATIC_SPATIAL_GUARD_AMENDMENT",
+  "scientific_module_body_AST_unchanged": true,
+  "change": "Failure receipt preserved separately; existing completed result and pseudo lock never overwritten",
+  "old_source_sha256": "f926182db1015e4ac806f07017db1dbb2cac586d750aae9634c57b5d182be453",
+  "new_source_sha256": "e71e5d421ba7e5626fd79ba36e64adf7960504f65f0d8234478476644565cebd",
+  "code_lock_sha256": "be10533b0103b7e67a42e9189bda8fa6fb68123206d7efed4ecad5598234aba5",
+  "new_reference_read": false
+}

@@ -1,0 +1,300 @@
+{
+  "start": "2026-11-18T08:59:38.043600+00:00",
+  "before_C": 83463757824,
+  "compressed": [
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cublas64_12.dll",
+      "sha256": "9513540e4ec4c51ee9e7304138c2cc255c29a8c181f9e80c38efa25738becd99",
+      "before": 113716224,
+      "after": 110018560
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cublasLt64_12.dll",
+      "sha256": "b199d1ff892a81b7fd3d57ba1781549609b41500b36008fef326038393ad46c7",
+      "before": 674667520,
+      "after": 589324288
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cudnn_adv64_9.dll",
+      "sha256": "f202e8ff36209ac4292fe2ef79d4539487495b3b948f0c978cc63298f43a1850",
+      "before": 282445872,
+      "after": 269225984
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cudnn_engines_precompiled64_9.dll",
+      "sha256": "ebc2c1f74366b029a4350f7f9a3b109ccd5aa9b4ae02527950793dd29f7b74fb",
+      "before": 513926688,
+      "after": 486780928
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cudnn_engines_runtime_compiled64_9.dll",
+      "sha256": "93ab6351ca0f2b6ca842f83d284e56c427525778c14657229801a13cf8121bd8",
+      "before": 20201008,
+      "after": 14684160
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cudnn_heuristic64_9.dll",
+      "sha256": "458175f12771a35de0ea39c04250d727c2424d42a7ffe0bc987ae81204748fba",
+      "before": 56823328,
+      "after": 32047104
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cudnn_ops64_9.dll",
+      "sha256": "851d8f4191a24b322b0be738d191a3159455f0da4db47a19f5cc7ad6e55edf61",
+      "before": 126508576,
+      "after": 122880000
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cufft64_11.dll",
+      "sha256": "f4fea9227b14843894ad5436725f9638b172171142c95291fc6ae7a493248221",
+      "before": 276121600,
+      "after": 258215936
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\curand64_10.dll",
+      "sha256": "3465fd1b46e551339b8f44c455756a0f2cba8bd846562eb659040d48edb7aaac",
+      "before": 71955968,
+      "after": 69767168
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cusolver64_11.dll",
+      "sha256": "3d4f7a66b5f352db56d4bb5962bb453a42d5feb2d831779f4a0bebc9971c36fb",
+      "before": 225683456,
+      "after": 210296832
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cusolverMg64_11.dll",
+      "sha256": "c3377f10606ff0606be2f08401d54aff6c37f137b78d6b6e21be356a5b4d6cc2",
+      "before": 157071360,
+      "after": 137670656
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\cusparse64_12.dll",
+      "sha256": "f4688daa6163c47a0b5293926ec7ae367de6b4af54ea201638b308831b322a0e",
+      "before": 379535872,
+      "after": 368898048
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\nvJitLink_120_0.dll",
+      "sha256": "959d3cb44527ec884db8dc20772520b584dbe7d622d11b0530e6326417078b3e",
+      "before": 77860352,
+      "after": 50569216
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\nvperf_host.dll",
+      "sha256": "473b14252a2927607090cba4f12f06436842310245e8e9f5747548813eaff215",
+      "before": 21641792,
+      "after": 7704576
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\nvrtc64_120_0.alt.dll",
+      "sha256": "5464ea01b079d78042374dc7819684910c8e9d5c63000e2d2d5aa02298ecf2ae",
+      "before": 86794240,
+      "after": 55685120
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\nvrtc64_120_0.dll",
+      "sha256": "02d2d7ef4690bf1a55dda1d3ac94c86ce8d16920071c87bcd3e70e94ef346e93",
+      "before": 86728192,
+      "after": 55635968
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll",
+      "sha256": "7534126a52e645936e34b27805b30abbe52388a445ca2eb4628255eb0dd40ddb",
+      "before": 265089024,
+      "after": 154509312
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\torch_cuda.dll",
+      "sha256": "0a51ec85f590025a436a26da5aeed1b546519e392991d212a1c0f6c021ae1529",
+      "before": 908188672,
+      "after": 840695808
+    },
+    {
+      "path": ".venv\\Lib\\site-packages\\torch\\lib\\torch_python.dll",
+      "sha256": "d9294931f1e85207c37d2d6deabb4a8f2bbb19b0bdb156b89903d9b30a151a7f",
+      "before": 18899968,
+      "after": 10620928
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cublas64_12.dll",
+      "sha256": "9513540e4ec4c51ee9e7304138c2cc255c29a8c181f9e80c38efa25738becd99",
+      "before": 113716224,
+      "after": 110018560
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cublasLt64_12.dll",
+      "sha256": "b199d1ff892a81b7fd3d57ba1781549609b41500b36008fef326038393ad46c7",
+      "before": 674667520,
+      "after": 589324288
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_adv64_9.dll",
+      "sha256": "f202e8ff36209ac4292fe2ef79d4539487495b3b948f0c978cc63298f43a1850",
+      "before": 282445872,
+      "after": 269225984
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_engines_precompiled64_9.dll",
+      "sha256": "ebc2c1f74366b029a4350f7f9a3b109ccd5aa9b4ae02527950793dd29f7b74fb",
+      "before": 513926688,
+      "after": 486780928
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_engines_runtime_compiled64_9.dll",
+      "sha256": "93ab6351ca0f2b6ca842f83d284e56c427525778c14657229801a13cf8121bd8",
+      "before": 20201008,
+      "after": 14684160
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_heuristic64_9.dll",
+      "sha256": "458175f12771a35de0ea39c04250d727c2424d42a7ffe0bc987ae81204748fba",
+      "before": 56823328,
+      "after": 32047104
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cudnn_ops64_9.dll",
+      "sha256": "851d8f4191a24b322b0be738d191a3159455f0da4db47a19f5cc7ad6e55edf61",
+      "before": 126508576,
+      "after": 122880000
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cufft64_11.dll",
+      "sha256": "f4fea9227b14843894ad5436725f9638b172171142c95291fc6ae7a493248221",
+      "before": 276121600,
+      "after": 258215936
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\curand64_10.dll",
+      "sha256": "3465fd1b46e551339b8f44c455756a0f2cba8bd846562eb659040d48edb7aaac",
+      "before": 71955968,
+      "after": 69767168
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusolver64_11.dll",
+      "sha256": "3d4f7a66b5f352db56d4bb5962bb453a42d5feb2d831779f4a0bebc9971c36fb",
+      "before": 225683456,
+      "after": 210296832
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusolverMg64_11.dll",
+      "sha256": "c3377f10606ff0606be2f08401d54aff6c37f137b78d6b6e21be356a5b4d6cc2",
+      "before": 157071360,
+      "after": 137670656
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\cusparse64_12.dll",
+      "sha256": "f4688daa6163c47a0b5293926ec7ae367de6b4af54ea201638b308831b322a0e",
+      "before": 379535872,
+      "after": 368898048
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\nvJitLink_120_0.dll",
+      "sha256": "959d3cb44527ec884db8dc20772520b584dbe7d622d11b0530e6326417078b3e",
+      "before": 77860352,
+      "after": 50569216
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\nvperf_host.dll",
+      "sha256": "473b14252a2927607090cba4f12f06436842310245e8e9f5747548813eaff215",
+      "before": 21641792,
+      "after": 7704576
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\nvrtc64_120_0.alt.dll",
+      "sha256": "5464ea01b079d78042374dc7819684910c8e9d5c63000e2d2d5aa02298ecf2ae",
+      "before": 86794240,
+      "after": 55685120
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\nvrtc64_120_0.dll",
+      "sha256": "02d2d7ef4690bf1a55dda1d3ac94c86ce8d16920071c87bcd3e70e94ef346e93",
+      "before": 86728192,
+      "after": 55635968
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll",
+      "sha256": "9a543c11b1e6051f296eaf89d5e34c3b285a0d440e2770139c73fce7172587a8",
+      "before": 265089024,
+      "after": 154509312
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\torch_cuda.dll",
+      "sha256": "b85bc0c4624a2e27ad256d20890778fc29bf54481c7cdabce0ade71ffba2c997",
+      "before": 908187136,
+      "after": 840744960
+    },
+    {
+      "path": "research\\auto_research\\envs\\gpu_v1\\Lib\\site-packages\\torch\\lib\\torch_python.dll",
+      "sha256": "adb904f005c5b2db424fd7366dc4decad21dc8dfb33e36426940045d8ebbd33d",
+      "before": 19063808,
+      "after": 10698752
+    },
+    {
+      "path": "research\\problem_research_20261029\\control\\research_v5_temporal\\organization_v1\\current_field.npy",
+      "sha256": "d29505705fe1a04faccadc29ef121fc47f79ef6dc36292be1dd6067eadcd42dc",
+      "before": 457719728,
+      "after": 274415616
+    },
+    {
+      "path": "research\\problem_research_20261029\\design\\research_v6_10h\\expanded_training_v1\\Xmotion.npy",
+      "sha256": "b1f7a44409ca64caa92e756108b1ed3aa95e6e73fe94820c453a6174479087b9",
+      "before": 878821408,
+      "after": 794796032
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T180302782172Z\\assembled_fake\\current\\features.npy",
+      "sha256": "13ec161ca0ec7d76e47017293ffb6a250f6905fa9de93da88314c9fef7f2a69c",
+      "before": 16791680,
+      "after": 12247040
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T180302782172Z\\assembled_fake\\past\\features.npy",
+      "sha256": "47ad8b8e93acafe0a05e3d2a2920175e685f75cf2ababf0f1e86b0085dc90e11",
+      "before": 16791680,
+      "after": 6414336
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T180519615644Z\\assembled_fake\\current\\features.npy",
+      "sha256": "13ec161ca0ec7d76e47017293ffb6a250f6905fa9de93da88314c9fef7f2a69c",
+      "before": 16791680,
+      "after": 12247040
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T180519615644Z\\assembled_fake\\past\\features.npy",
+      "sha256": "47ad8b8e93acafe0a05e3d2a2920175e685f75cf2ababf0f1e86b0085dc90e11",
+      "before": 16791680,
+      "after": 6414336
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T181112710414Z\\assembled_fake\\current\\features.npy",
+      "sha256": "13ec161ca0ec7d76e47017293ffb6a250f6905fa9de93da88314c9fef7f2a69c",
+      "before": 16791680,
+      "after": 12247040
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v1\\synthetic_fixtures\\20261027T181112710414Z\\assembled_fake\\past\\features.npy",
+      "sha256": "47ad8b8e93acafe0a05e3d2a2920175e685f75cf2ababf0f1e86b0085dc90e11",
+      "before": 16791680,
+      "after": 6414336
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v2_native_v4\\synthetic_fixtures\\20261027T182615193563Z\\assembled_fake\\current\\features.npy",
+      "sha256": "13ec161ca0ec7d76e47017293ffb6a250f6905fa9de93da88314c9fef7f2a69c",
+      "before": 16791680,
+      "after": 12247040
+    },
+    {
+      "path": "research\\development_clock\\autoresearch_v6\\WV_bank_metadata_assembler_preparation_v2_native_v4\\synthetic_fixtures\\20261027T182615193563Z\\assembled_fake\\past\\features.npy",
+      "sha256": "47ad8b8e93acafe0a05e3d2a2920175e685f75cf2ababf0f1e86b0085dc90e11",
+      "before": 16791680,
+      "after": 6414336
+    }
+  ],
+  "removed_bytecode_count": 195,
+  "removed_bytecode_bytes": 5439466,
+  "errors": [],
+  "finish": "2026-11-18T09:01:59.437027+00:00",
+  "after_C": 83892080640,
+  "compression_bytes_saved": 1364310992
+}

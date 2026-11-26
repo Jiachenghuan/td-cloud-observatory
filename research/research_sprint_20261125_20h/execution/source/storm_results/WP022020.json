@@ -1,0 +1,89 @@
+{
+  "status": "READY",
+  "storm": "WP022020",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 76,
+  "passes": [
+    {
+      "status": "READY",
+      "storm": "WP022020",
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 76,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.npz",
+      "input_sha256": "e9bd40301041ba5aba10892abaa2597cc441529653909330ba84578cc1028bb1",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.npz",
+      "sealed_label_sha256": "465653f60c3b050192694d2672c21f1ff99b2a36a810bf0d98a60430ba171178",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.nc",
+      "raw_reference_sha256": "12844a02821f8b02741c93679abc4b2e4e5cb71091b54b87312b23c6e4a3fefc",
+      "rows": 534,
+      "retained_support_ratio": 1.0,
+      "orbit": 35721,
+      "overpass_epoch": 1591911747.0,
+      "metadata": {
+        "wind_kt": 28.0,
+        "development_level": "TD",
+        "overpass_epoch": 1591911747.0,
+        "center_overpass_latlon": [
+          16.209999084472656,
+          119.93000030517578
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2020-06-11T21:20:00+00:00",
+        "2020-06-11T21:30:00+00:00",
+        "2020-06-11T21:40:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    },
+    {
+      "status": "READY",
+      "storm": "WP022020",
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 76,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.npz",
+      "input_sha256": "00a37c4df14c364e428ed9570f08cd8dcc40134159140e55e8b008e7571306ce",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.npz",
+      "sealed_label_sha256": "c8ac7eb5418f80b324a6db8a539bda32577141656e0db3e3dbb1acc3f730aff0",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.nc",
+      "raw_reference_sha256": "374ab911eb45cd4d1f5586a9b431bb72d7a47e03aea40495107a7e99cc1b9a86",
+      "rows": 306,
+      "retained_support_ratio": 1.0,
+      "orbit": 35752,
+      "overpass_epoch": 1592083862.0,
+      "metadata": {
+        "wind_kt": 32.0,
+        "development_level": "TD",
+        "overpass_epoch": 1592083862.0,
+        "center_overpass_latlon": [
+          21.110000610351562,
+          112.56999969482422
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2020-06-13T21:10:00+00:00",
+        "2020-06-13T21:20:00+00:00",
+        "2020-06-13T21:30:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    }
+  ],
+  "issues": []
+}

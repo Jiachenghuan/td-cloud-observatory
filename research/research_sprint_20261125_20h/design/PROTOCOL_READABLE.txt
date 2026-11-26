@@ -1,0 +1,80 @@
+20小时研究：有限验证设计与最小实施合同
+
+本轮检验的问题是：把跨风暴拟合、独立校准的微波教师监督预算，从有DPR类型参考的区域部分转移到更宽的微波覆盖区域，是否让部署时只使用红外的模型超过同预算继续训练、同支持蒸馏和强红外自蒸馏？
+交叉拟合、特权信息蒸馏本身已有方法先例，不能作为新发明。实质证据必须来自独立风暴、预算匹配和直接机制对照。
+
+当前生效文件顺序：IMPLEMENTATION_CONTRACT.json + VALIDATION_PROTOCOL.json + CORE_SUPPLEMENT_V2.json。
+后者仅覆盖S2中心距离容差和新增强IR自教师I对照，其余核心不变。原文件保留字节，不用覆盖写掩盖变更。
+
+一、数据边界与资源事实
+学生训练固定原107风暴/177过境。原B0三个full160权重已在这里训练，因此不能从它warm start后再把107内部切分称为独立学生CV。
+旧20风暴/35过境已经暴露，只作一次开发选择；它们不进入学生梯度、微波教师fit或calibration。新确认风暴从未用于这些步骤。
+C盘107bank已由执行核对全部6文件SHA；三个B0权重已从证据包恢复到本轮C目录并核SHA。原ZIP包含B0权重、旧预测/参考，未包含原始nc或confirmation_inputs；新旧IR输入重建由总控负责，不能假设ZIP有所有输入。
+原F盘不作新写入目标。根线程另外实查15个旧B0外折细概率文件确实可读，并构造了严格107storm-OOF IR教师；后续使用C上的冻结教师副本。
+执行实测batch2/BF16约0.183秒/步，峰allocated4.75GB；九个40epoch核心纯训练约1.63GPUh，含IO/验证先按3–4小时规划。新增I三个短fit约增加33分钟纯训练；这是估计，不保证实耗。
+
+二、有限矩阵
+参照B0：原三个seed的160epoch模型，不追加训练。
+C：原监督CE继续训练。
+D：CE + .5×DPR支持内教师KD。
+E：CE + .25×DPR支持KD + .25×严格DPR几何外的有效PMW区域KD；E是固定主候选。
+I：完全复用E的支持、权重和流程，仅把PMW教师换成严格原风暴外折B0三seed概率均值教师，T=1。
+C/D/E/I各三个相同seed、40epoch，共12个短fit。保存20和40epoch；原B0零追加fit。不是50fold矩阵。
+每个seed各配置同原B0权重SHA、新建AdamW状态、同batch序列、同D4增广、同stormweights、同更新次数。学生22通道IR/几何输入不变，不加入微波或标签可用性mask。
+LR统一3e−5到3e−6的40epoch cosine，weight_decay=.001、clip5、B2/BF16。只用D4概率TTA，不另选identity。
+每pass先平均KD，再按原pass/storm权重；KD总质量不随格点数增长。
+E−D准确解释为“监督预算重新分配”，不能说原DPR支持贡献完全不变、只纯增加覆盖。
+D−C代表教师监督包，不能单独把所有收益归因于新增微波信息；E−I进一步对比强红外自蒸馏，但两教师容量/架构/校准不同，仍不是严格同构的模态因果实验。
+
+三、教师、目标和配准
+固定16km四类软组成，不构造独立2km真值。65×65原格网，3069个圆内格，每格64个2km数值查询点。
+原生S1九TB、S2四TB分别按自身经纬度/ScanTime配准，不能把两组数组索引直接拼起来。
+每通道共同有效查询的mean/std，加x/500、y/500，共28维；均值/标准差仅从teacher-fit storm拟合。禁止GPROF/CORRA检索值和标签派生特征。
+最初S2≤5km中心距离与52/64支持门槛几何不相容：首pass1091个radar几何格，经S2门槛仅9格、D仅5格；实际S2中心距离p95约6.50km。teacher/KD训练前修正为S1/S2均≤8km，并保留失败证据。8km是中心配准容差，不是IFOV或真实分辨率。
+GMI S1/S2时差≤180s；DPR监督时二者与对应DPR ScanTime各≤180s。实测同位置DPR/GMI相差约64–70s，不能用未经验证的60s窗。
+所有原训练pass统一使用nearest10min AHI名义时刻，GMI与其差≤900s；这是名义时钟代理，不声称真实HSD逐像元时间。
+微波有效格至少52/64个查询。教师target是在原known-DPR与上述PMW/clock条件交集上计算四类[0,1,2,4]组成，至少52query；记录与旧Y差异，学生CE仍使用原Y不变。
+D mask：原eligible且满足教师joint支持。Extension mask：有效PMW格且64query中没有任何一个距有效DPR几何中心≤4km；未知类别/部分边缘不冒充新几何覆盖。
+D≥10、extension≥10时使用双项；extension不足而D足够时D/E/I均退化为.5KD_D；D不足则共同KD0。所有训练场景仍保留CE，同数量/时长，不据模型效果删pass。
+
+五个原storm外折教师：outer训练storm中按固定hash留20%独立校准，其余fit；外折只接收预测。fit/calibration/heldout三者严格不交叉，目标storm也不能参与温度选择。
+教师MLP28→64ReLU→64ReLU→4，200epoch、minibatch4096、AdamW=.001、weight_decay=.0001、软CE、storm/pass/cell均权。
+在独立calibration storms上用weighted softCE拟合scalar T∈[.5,5]；KD温度固定1，不加额外T²。
+每个训练storm只用自己的outer-heldout教师q。固定q、D/extmask、有效性及teacher fit/calib成员与hash后才能开D/E。I使用根线程验证的15个IR外折文件的三seed概率均值，不用full107拟合概率填补。
+IR教师T1、三个CNN；PMW教师是有温度校准的小MLP。此差异必须披露，不能把E−I说成完全同教师条件的“纯微波增益”。
+
+四、开发选择与最终确认
+全部三个seed都完成，不挑最好seed。旧20只在三seed概率均值上选一次checkpoint/强参照。
+强参照池B0/C/D/I：以B0原MSE为保护基准，仅纳入MSE≤1.02B0的C/D/I20或40。取最低开发G；精确G同分顺序B0,C,D,I，再MSE、较早checkpoint。
+E仅20/40两策略，按相对选定Bstar的MSE≤1.02保护选最低G；若均不合格仍冻结较低G者并明示开发保护失败。新确认不能换模型/seed/checkpoint。
+新确认目标40风暴，最多44个未触及候选，固定顺序、机械QC、每风暴最多两过境且相隔至少6h。达到40、候选耗尽或采集截止三者先到即停止，不依据模型分数、类别比例或显著性。
+保守排除所有历史目标触及/入库风暴、GPM轨道、HSD对象；原上轮20此次属于排除集合。实际N不足20也必须报告，不能把旧20补成“新确认”。
+主比较：E对锁定Bstar，同三seed概率均值，原fullcell-G，格→pass→storm均权。五环0–100至400–500km，每环≥10eligible格，500端点包含。
+配对storm bootstrap100000次，seed2026112505，百分位95%CI；单侧配对signflip在N≤24时精确枚举，否则1e6次MC、seed2026112506、+1修正。说明零假设下符号可交换假设和模型条件性。
+新项目采用规则预固定为：G差CI上界<0、相对G改善≥5%、MSE比≤1.02三项同时通过，否则保留Bstar。这是项目规则，不是经领域验证的最小重要差异；也不追溯更改旧轮10%/.005规则。MSE比是均值保护，不是统计非劣效检验。
+主p值单独报告，不选择性以p或CI中有利的一项宣称突破。
+机制统一40epoch、D4、三seed概率均值：D−C、E−D、E−C、I−C、E−I五个两侧配对signflip，Holm家族校正；所有对比都报告。
+固定诊断包括每seed配对差、共同observed支持、类别指标、校准10bins、径向shape/amplitude及预固定支持/覆盖层；teacherOOF风险覆盖与扩展feature shift是开发诊断，不是真实off-swath误差。
+若所有预测锁定后获总控授权，只解封/分析一次。取数QC访问类别与模型选择访问标签分别记录，不声称没有任何程序读过原类别。
+
+五、样本规模与时间边界
+旧一轮已暴露20storm的配对差SD约.004989，仅用作粗略规划，不保证新方法方差相同。
+正态近似下N=20/30/40的95%CI半宽约.002187/.001785/.001546；约80%概率使95%CI排除0所需效应约.003124/.002551/.002209。
+以旧B0 G≈.03225举例，5%约.001612，因此40风暴也不能保证检出恰好5%改善。扩大样本提高精度，不是保证显著的承诺；正式分析仍使用冻结bootstrap/signflip。
+北京时间：2026-11-25 18:03:35启动；2026-11-26 06:03:35采集截止；11:03:35科学计算停止并进入保留的最后3小时；14:03:35最终硬截止。
+优先完整12个短fit、真实新确认、统计裁决和完整项目，不做大量loss小搜索。
+可选U/R不进主候选池，新增I后优先级降低。只有总控明确批准且额外<1GPUh、安全保留收尾时才成对运行：同pass×径向环×预测类别、同数量和总KD预算，U低熵取半、R固定随机取半；同seed0/40，并把U−R纳Holm第六项。没有随机匹配对照就不声称不确定性筛选“必要”。
+一次开发引导修正仅是预留，不自动执行。须总控记录诊断和变更、在新确认前另冻结，最多3个从原B0起点的同40epoch短fit；所有原核心结果保留。不能把追加训练时长伪装成方法收益，不能连续扫权重。
+
+六、来源与主张边界
+官方TC PRIMED文档说明precipitation type来自雷达，而combined组降水廓线才联合PMW。因此之前仅依据KuGMI/combined组名推断“类型标签含GMI直接循环”过宽，本轮予以更正；旧证据文件不改。
+准确写法：DPR来源的卫星类型参考，存于combined-product组；不是独立地面类型真值。
+GMI低频通道IFOV比16km更宽；格网重采样并不创造更细的物理信息。
+完美P(Y|PMW)教师也不自动保证蒸馏所得P(Y|IR)最优；可迁移信息、正则与支持分布偏移都需要实际检验。
+新确认可验证“IR-only模型在新风暴的DPR观测支持上”的改善；扩展区域没有真实类型参考，不能扩张为已经验证全圆周/离雷达区域/2km类型准确度。
+
+主要依据：
+TC PRIMED Data Sources：https://rammb-data.cira.colostate.edu/tcprimed/documentation.html
+Dao等，Knowledge Distillation as Semiparametric Inference，ICLR2021：https://arxiv.org/abs/2104.09732
+Lopez-Paz等，Unifying distillation and privileged information：https://arxiv.org/abs/1511.03643
+更细的字段出处与最近领域先例由本轮literature目录的REFERENCE_PROVENANCE.txt、DECISION_BRIEF.txt提供。

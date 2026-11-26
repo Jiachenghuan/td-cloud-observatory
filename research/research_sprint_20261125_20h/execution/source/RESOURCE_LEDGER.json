@@ -1,0 +1,15 @@
+{
+  "charged_HTTP_upper_bytes": 6728756170,
+  "received_HTTP_bytes": 6723513290,
+  "task_storage_bytes": 10063816431,
+  "CPU_seconds": 1635.609375,
+  "peak_RAM_bytes": 253149184,
+  "peak_HTTP_streams": 4,
+  "logical_CPU_limit": 4,
+  "GPU": 0,
+  "storage_limit_bytes": 64424509440,
+  "download_limit_bytes": 64424509440,
+  "deadline_UTC": 1795644215.0,
+  "combined_new_storage_limit_bytes": 107374182400,
+  "C_minimum_free_bytes": 107374182400
+}

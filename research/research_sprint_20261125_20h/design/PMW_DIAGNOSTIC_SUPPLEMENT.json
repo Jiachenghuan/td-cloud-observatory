@@ -1,0 +1,15 @@
+{
+  "status": "PREDECLARED_DESCRIPTIVE_EXTERNAL_PMW_CHECK_BEFORE_FRESH_RESULTS",
+  "requested_by_controller": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "purpose": "Distinguish externally unreliable PMW teacher from unsuccessful transfer to IR; descriptive only, never a performance upper bound.",
+  "prediction": "Equal probability average of five frozen outer teachers, each with its own fitted normalization and independent calibration temperature. No fitting or tuning on new storms. Run only after development selection is frozen.",
+  "input": "Allowlisted S1/S2 brightness temperatures, geolocation, scan time and current center/nominal AHI time; no KuGMI target or reference support access.",
+  "equivalence": "Producer verifies feature construction against three deterministic previously used training passes before any new-scene execution.",
+  "artifact": "execution/teacher_confirmation_diagnostic/PREDICTIONS.npz",
+  "fields": "probability[P,4,65,65], feature_valid[P,65,65], storm[P], pass_id[P], class_order[4]; same pass order as final IR input READY; PLAN.json and READY.json bind provenance.",
+  "common_support": "Fresh reference eligible cells intersect feature_valid. A pass with no radial ring containing at least10 common cells is excluded from this diagnostic for every method, with explicit counts/reasons. Primary IR evaluation retains its original complete eligible support.",
+  "comparators": "PMW diagnostic teacher versus selected E and Bstar equal three-seed IR ensembles, all on identical common cells/passes/rings.",
+  "outputs": "G, MSE, soft CE, class errors, centered shape/amplitude,10-bin composition calibration, per-pass/storm scores; retained cells/passes/storms and exclusions. No p-values, selection or adoption changes.",
+  "blinding": "File and sidecar hashes, exact frozen models and3pass equivalence audit are bound into the same blind prediction lock before controller unseal. Missing prediction is declared before outcomes and cannot be suppressed because of poor diagnostic results.",
+  "limits": "DPR-derived satellite type reference; shared valid support may be selected by geometry. Not independent ground truth, not a fullcircle/offswath validation, not a candidate model."
+}

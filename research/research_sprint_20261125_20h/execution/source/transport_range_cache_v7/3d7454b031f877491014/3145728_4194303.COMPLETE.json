@@ -1,0 +1,9 @@
+{
+  "start": 3145728,
+  "end": 4194303,
+  "previous_piece_bytes": 0,
+  "attempt": 1,
+  "actual_endpoint_URL": "https://noaa-nesdis-tcprimed-pds.s3.us-east-1.amazonaws.com/v01r01/final/2021/WP/13/TCPRIMED_v01r01-final_WP132021_GMI_GPM_042231_20210804084941.nc",
+  "status": "COMPLETE",
+  "sha256": "33115e81e5745e8a607ad367be3eb1ef43e50827a4c8064447c71bd595b13519"
+}

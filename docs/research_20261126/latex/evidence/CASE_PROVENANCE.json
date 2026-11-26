@@ -1,0 +1,31 @@
+{
+  "case_rule": "Sort final confirmation storm IDs lexicographically; select first, middle index floor(N/2), and last; earliest eligible pass within each selected storm. No selection using model errors or class fractions.",
+  "cases": [
+    {
+      "storm": "WP022019",
+      "pass_id": "TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519",
+      "reference_cells": 824,
+      "input_sha256": "46c01adea577540d46c284d3c9af191b89ef88de5470ec5c6af958fba885f819"
+    },
+    {
+      "storm": "WP132018",
+      "pass_id": "TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818",
+      "reference_cells": 869,
+      "input_sha256": "e724602dcf755af68795065becca607dafcd8d85b9cdb48d73678b1988fedbd2"
+    },
+    {
+      "storm": "WP272018",
+      "pass_id": "TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227",
+      "reference_cells": 795,
+      "input_sha256": "e8515a8b72fd2547e3e20c992f38436599b87df74e8a5731e77c01f5acdc9e06"
+    }
+  ],
+  "statistics_sha256": "1892b7d4e4986859344c18fcc3ae72df7c46048c79a509307a3060b797eb0650",
+  "reference_sha256": "95d1c981a9155d9b982cd2d432e122616d079b7782ed6c6e6765df9e2ed2c61b",
+  "prediction_lock_sha256": "1a11a26a4dc0c662fd91039ed848efc7584272e122ffd9abbf5e728be3143dc4",
+  "figure_array_sha256": "9e34cace85b2cf35ebd443896f629b4a90237a7ab545a3ff559e2ac47ae91af4",
+  "source_code_sha256": "01738052a82715085e14e9736943d1ceb0b9ebe908dc76bfbd248aa695b4f488",
+  "new_model_evaluation": false,
+  "display_support": "All original reference-eligible cells; no PMW validity restriction needed for D/E comparison.",
+  "error_operator": "mean across four classes of squared composition error; plotted E minus D, per cell; descriptive visualization only"
+}

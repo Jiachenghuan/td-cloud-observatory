@@ -1,0 +1,44 @@
+{
+  "status": "DELIVERY_REQUIREMENTS_BEFORE_RESULTS",
+  "deadline_utc": "2026-11-26T06:03:35Z",
+  "scientific_compute_cutoff_utc": "2026-11-26T03:03:35Z",
+  "preferred_finish": "Complete earlier if the finite experiment, validation and delivery are ready; elapsed time itself is not a research result.",
+  "scope": "A complete local research project with a usable scientific account and reproducible numerical evidence, integrated with the retained historical project.",
+  "core_matrix": {
+    "B0": "Retained three-seed pretrained IR-only reference, zero extra updates",
+    "C": "Same IR architecture, original 107 training storms, matched continuation with reference CE",
+    "D": "Matched continuation with cross-fitted PMW teacher on existing reference support",
+    "E": "Matched continuation with a fixed total distillation budget redistributed across reference and expanded PMW support",
+    "provisional_budget": "C/D/E/I each three seeds and40epochs,12fits; actual implementation bound byoriginalcontract andCORE_SUPPLEMENT_V2",
+    "main_candidate": "E; no winner selection on fresh confirmation",
+    "optional_mechanism": "U/R deprioritized after stronger I control; no automatic execution",
+    "I": "Strong IR-only self-teacher control from15 archived storm-heldout B0 predictions, same masks and continuation asE"
+  },
+  "outputs": [
+    "Publication-oriented scientific manuscript with actual completed results, primary-source citations and explicit limits",
+    "Offline illustrated project report linking the historical development to this final experiment",
+    "Frozen experiment, data membership, teacher partition and model selection manifests",
+    "Code for training, teacher construction, inference and independent statistical reproduction",
+    "Selected model weights with provenance and a runnable preprocessed sample",
+    "Per-storm numerical evidence, uncertainty intervals and mechanism comparisons",
+    "Portable evidence package, environment requirements, data acquisition/reconstruction instructions and hash inventory",
+    "Verified project entry point and delivery audit"
+  ],
+  "acceptance": [
+    "Actual completed runs and failures are reconciled; no unfinished run is described as a result",
+    "Fresh confirmation predictions and model selection precede reference-based evaluation",
+    "No fresh confirmation outcome is used to tune or select models",
+    "Independent replay reproduces published principal statistics",
+    "Selected model can load and execute on a provided IR-only sample",
+    "Rendered report has readable figures, working local links and no missing assets",
+    "Package contents and selected weights pass integrity checks"
+  ],
+  "claims": {
+    "reference": "TC PRIMED mainprecipitationType is a DPR-derived classification stored in the combined-product group; official documentation states precipitation type is radar-only. Do not infer direct GMI target circularity from the group name. It remains a satellite-product reference without independent ground-based type validation.",
+    "resolution": "16 km composition; finer neural outputs and query spacing do not establish fine-scale reference truth",
+    "coverage": "Expanded support has teacher pseudo-labels, not newly observed radar labels",
+    "generalization": "Storm-held-out confirmation within the sampled regional and temporal population; no unsupported global, future-year or operational claim",
+    "novelty": "Distillation, cross-fitting and microwave classification have prior art; the proposed contribution must be established through the question, controlled design and results",
+    "journal_standard": "A quality target for scientific reasoning and evidence, not a guarantee of novelty, significance or acceptance"
+  }
+}

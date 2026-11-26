@@ -1,0 +1,59 @@
+{
+  "year": 2017,
+  "ATCF_ID": "WP092017",
+  "prefix": "v01r01/final/2017/WP/09/",
+  "hash": "ecda0fdfe1886068a70134fd97ba4e42bd323ee8c14223316e134bb3ebc92681",
+  "original_rank_1based": 223,
+  "new_candidate_index": 147,
+  "v6_candidate_rank": 100,
+  "allocation": "sealed_external_test",
+  "final_round_rank": 68,
+  "sprint_rank": 36,
+  "files": [
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019299_20170722035915.nc",
+      "bytes": 11856191,
+      "UTC": "20170722035915",
+      "ETag": "\"b5e736baa9fe1ff0ac91a870e892bb20-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.nc",
+      "bytes": 12169145,
+      "UTC": "20170723044136",
+      "ETag": "\"4800e2a6be29294bae65509822dab217-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.nc",
+      "bytes": 12733927,
+      "UTC": "20170723142505",
+      "ETag": "\"8973c476c4bbf75f0835037f31101d6b-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019346_20170725043127.nc",
+      "bytes": 12460793,
+      "UTC": "20170725043127",
+      "ETag": "\"a0c15bbfce7a6ac12dadab416e5d5fb2-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019352_20170725141441.nc",
+      "bytes": 14589815,
+      "UTC": "20170725141441",
+      "ETag": "\"6197de9c5fbf3e39091d5bad6300e3e9-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019377_20170727042020.nc",
+      "bytes": 13184648,
+      "UTC": "20170727042020",
+      "ETag": "\"7ac30b6db104e50351ee713a70fcb08d-2\""
+    },
+    {
+      "key": "v01r01/final/2017/WP/09/TCPRIMED_v01r01-final_WP092017_GMI_GPM_019383_20170727140632.nc",
+      "bytes": 13655716,
+      "UTC": "20170727140632",
+      "ETag": "\"a4fd254de789203e88b06c4d48d30973-2\""
+    }
+  ],
+  "catalog_URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/?list-type=2&prefix=v01r01%2Ffinal%2F2017%2FWP%2F09%2F&max-keys=1000",
+  "listing_sha256": "a23fdfc9e6a3bf5d4eb44901d361c3d47ab6c756a819f3cc32df789c26aa952d",
+  "class_statistics": "NOT_READ"
+}

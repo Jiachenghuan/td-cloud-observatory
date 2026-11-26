@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_DECISION_FROZEN",
+  "UTC": "2026-11-25T12:59:10.044580+00:00",
+  "process_id": 452312,
+  "watcher_sha256": "dc69e8b23c488d2d343417d23c6ddcac80360060255dedf06cc6712227d33dc2",
+  "decision_code_sha256": "43b0ea2aaa907ff1cc642aa504a25d3d723b96d4dfd3a5bb547729ff3bc63d82",
+  "new_confirmation_labels_read": false,
+  "decision_status": "COMPLETE_SPATIAL_TRIGGER_EVALUATION",
+  "decision_sha256": "c3a43c1a04aca83fa5292a4b94d9884c72d6a186af42b05ee738588dfa45de78",
+  "trigger_J": false,
+  "scientific_trigger_evaluated": true
+}

@@ -1,0 +1,95 @@
+{
+  "tables": [
+    {
+      "file": "classes.tex",
+      "byte_identical": true,
+      "sha256": "8f42b636b4ce1d05f46f1a06ba65985f494ee1cd8790fdae59356c60eae458cb"
+    },
+    {
+      "file": "detection.tex",
+      "byte_identical": true,
+      "sha256": "2214f1fd139a1d5c4e006539c55a90d7cb4d23eaf79484449e6afaf5d4c13414"
+    },
+    {
+      "file": "mechanisms.tex",
+      "byte_identical": true,
+      "sha256": "73746b4e16ba07b9e69d719d72329974917f1488fcfb95558fbf662506215768"
+    },
+    {
+      "file": "policies.tex",
+      "byte_identical": true,
+      "sha256": "eeba09d2dce252e3b9540e218a08cfa562037a932a851c2ae2c0b682052eecb3"
+    },
+    {
+      "file": "radial_classes.tex",
+      "byte_identical": true,
+      "sha256": "2e001404cfe8e45ac42dc64b2d036b8a66359288da8fe36196d83a6bc63337f7"
+    }
+  ],
+  "figures": [
+    {
+      "file": "fig01_method_overview.png",
+      "byte_identical": true,
+      "sha256": "aac9d7a88e9334b08062d1026653c091876f3e6fda39d590cad5646f43e06337"
+    },
+    {
+      "file": "fig02_detection_tradeoff.png",
+      "byte_identical": true,
+      "sha256": "8f22f8d23ef138ca88caa1a2fc3b065dc7eb40ec11cfa69ae5bdcd4cddbbecf0"
+    },
+    {
+      "file": "fig04_confirmation_named.png",
+      "byte_identical": true,
+      "sha256": "a91f083bf60055d5cf40c3c1c91d2dd766842180bea44a64ef841905286a9ca1"
+    },
+    {
+      "file": "fig05_metric_tradeoffs.png",
+      "byte_identical": true,
+      "sha256": "64f7e4e3f2d247f640fbc22391a4cd1cc8b3b335afb277ab1891a6076300794d"
+    },
+    {
+      "file": "fig06_spatial_errors.png",
+      "byte_identical": true,
+      "sha256": "152714b6bf0a1afde5a95096797c39fd84f45ca9395bdaf49e533927a6eb438b"
+    },
+    {
+      "file": "figS01_cohort.png",
+      "byte_identical": true,
+      "sha256": "a98b94e1abb03a67495beef41459c4aba8f2ee5e2569455785dfa7df7c5130ed"
+    },
+    {
+      "file": "figS02_teacher.png",
+      "byte_identical": true,
+      "sha256": "e3c469bc99867e941f244bfa3d3c4f98e501475b35f8771bb4f118c6af3149d1"
+    },
+    {
+      "file": "figS03_fixed_radial.png",
+      "byte_identical": true,
+      "sha256": "4763f09256c0c4852e069490343cf92d17ecb055c6fc6d0371de92b8b4fecfc5"
+    }
+  ],
+  "original_statistics_unchanged": true,
+  "main": {
+    "compiler_errors_overfull_unresolved": [],
+    "underfull_lines": [
+      "Underfull \\hbox (badness 10000) in paragraph at lines 26--27",
+      "Underfull \\hbox (badness 2318) in paragraph at lines 26--27",
+      "Underfull \\hbox (badness 4608) in paragraph at lines 51--52",
+      "Underfull \\hbox (badness 1701) in paragraph at lines 51--52",
+      "Underfull \\hbox (badness 2951) in paragraph at lines 96--96",
+      "Underfull \\hbox (badness 1460) in paragraph at lines 54--59"
+    ],
+    "sha256": "0671477b9eb95d4f291d7d7390edef3c87fb52a98abe8782cec44c0ee85380ee"
+  },
+  "supplement": {
+    "compiler_errors_overfull_unresolved": [],
+    "underfull_lines": [
+      "Underfull \\hbox (badness 6125) in paragraph at lines 62--63",
+      "Underfull \\hbox (badness 2261) in paragraph at lines 84--85",
+      "Underfull \\hbox (badness 4205) in paragraph at lines 84--85",
+      "Underfull \\hbox (badness 5077) in paragraph at lines 84--85",
+      "Underfull \\hbox (badness 4072) in paragraph at lines 84--85"
+    ],
+    "sha256": "871b369708ab90ae1b5102b8e4f65b760dd0cc515bece935dbe85a2baa246a64"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS_NO_J_WITHOUT_REFERENCE_OR_PREDICTION_FILES",
+  "test_result": {
+    "status": "PASS_TERMINAL_NO_J_REPLAY",
+    "new_confirmation_reference_read": false,
+    "decision_status": "TRIGGER_FALSE"
+  },
+  "code_sha256": "750a575a5dc3b1386182be74180d6d360eeff16addec4140bda2ad635037399c",
+  "fresh_reference_read": false
+}

@@ -1,0 +1,75 @@
+{
+  "status": "APPROVED_PRE_TEACHER_KD_ENGINEERING_AND_CONTROL_SUPPLEMENT",
+  "version": "core_supplement_v2",
+  "UTC": "2026-11-25T10:22:00Z",
+  "original_implementation_contract_sha256": "54acd83a71a685c838eabbd8a353ef78a913ed5274674f0eac6e38a5fea0ff55",
+  "original_validation_protocol_sha256": "db911f622d207bf483f57c4143636348ab08673aff66f7cf9e98ead9db900e9e",
+  "original_files_remain_byte_exact": true,
+  "geometry_repair": {
+    "field": "microwave_features.mapping S2maximum nearest-center distance",
+    "previous_km": 5,
+    "replacement_km": 8,
+    "S1_unchanged_km": 8,
+    "reason": "5km center tolerance plus52/64required sampling was incompatible with actual S2geolocation spacing, not teacher failure or target-score optimization.",
+    "before_evidence": "Firsttrainingpass:1091cells have>=52radar-geometric queries;S2<=5 leaves9cells andDintersection5. S2center-distance median3.86km,p95=6.50km,max8.11km;S1-DPR/S2-DPRclock63–70s;S1-S2clock0–2s. Reported byexecution beforeanyteacher/KDfit.",
+    "preserve": "Existing failed5km geometry logs/sourcehash; no need rerun failed version. Onlydistance threshold changes;13channels,52queries,180s,900s andalllossparameters remain.",
+    "claim": "8km is center association tolerance, not physicalresolution orIFOV."
+  },
+  "strong_selfteacher_control": {
+    "model": "I",
+    "fit_count": 3,
+    "epochs": 40,
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "training": "ExactlyE initialization,optimizer,batches,augmentations,weights,20/40checkpoints andD/extmasks/fallbacks. Replaceonlyteacherq by strict storm-heldout originalB0 teacher ensemble.",
+    "IRteacher": "For each pass, use original B0fold checkpoint that excluded thatstorm,4x4fine->16km probability mean thenequal3seedmean. Same fixedteacherbank for everyIstudentseed;T=1,no newcalibration.",
+    "artifact": "execution/teacher_ir/IR_TEACHER_LOCK.json",
+    "artifact_probability_sha256": "a72af7a76f2d50246db459e3db3d0d047a729faf4810449fa264fe5848da6574",
+    "leakage": "Never substitute originalfull107fit predictions. Root verified15foldfiles,eachsceneonceperseed,fitstormdisjointtargetstorm;hashes retained.",
+    "scope": "A strong IR-self-distillation package comparison, not strict causal isolation of modality. I has3CNN teachers andT1;E has calibrated smallPMWMLP;teacher architecture/capacity/calibration differ.",
+    "compute": "Adds3short40epochfits,approximately33pure-trainingminutes fromprobe;no additionalteachertraining."
+  },
+  "selection_override": {
+    "baseline_pool": [
+      "B0",
+      "C",
+      "D",
+      "I"
+    ],
+    "baseline_rule": "B0reference MSE. C/D/I20or40 admittedonlyifMSE<=1.02B0. MinimumG;exactGtiepriorityB0,C,D,I,thenlowerMSE,then20before40.",
+    "candidate": "E only,20/40selection rule unchanged.",
+    "mechanism_family": [
+      "D-C",
+      "E-D",
+      "E-C",
+      "I-C",
+      "E-I"
+    ],
+    "family_size": 5,
+    "policy": "Common40epoch,D4TTA,3seedprobabilityensemble;two-sidedpairedstormsignflip+Holm.",
+    "optional": "U/R deprioritized afterI. Ifcontroller explicitlyactivatesbeforefreshoutcomes with<1h incrementalbudget,includeU−R as6thHolmcontrast andreportboth;nevermaincandidates."
+  },
+  "matrix_after_override": {
+    "formal_training": [
+      "C",
+      "D",
+      "E",
+      "I"
+    ],
+    "seeds": 3,
+    "epochs": 40,
+    "total_short_fits": 12,
+    "old_B0_fits": 0,
+    "teacher_crossfits": 5
+  },
+  "visibility": {
+    "fresh_confirmation_outcomes_accessed": false,
+    "teacher_or_KD_fit_started_at_geometry_diagnosis": false,
+    "C_training_in_progress": true,
+    "selection_still_unfrozen": true,
+    "reason_for_I": "Newly verified existing15strictOOFIRteacherassets enable stronger regularization control atsmallcost; addedbeforedevelopmentstudentoutcomecomparison."
+  }
+}

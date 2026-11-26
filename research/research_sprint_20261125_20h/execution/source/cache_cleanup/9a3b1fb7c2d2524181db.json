@@ -1,0 +1,13 @@
+{
+  "retained_source": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\window_prefix_cache_v8\\9a3b1fb7c2d2524181db\\required_rows_1906_1795601767322519900.prefix.bz2",
+  "retained_sha256": "2d412941058a062c1ce87504d863c1ab6c96e6fe32138eeb253ab751e178166e",
+  "deleted_duplicate_ranges": [
+    {
+      "path": "window_prefix_cache_v8\\9a3b1fb7c2d2524181db\\header_1795601766876560300.prefix.bz2",
+      "bytes": 5242880,
+      "sha256": "2d412941058a062c1ce87504d863c1ab6c96e6fe32138eeb253ab751e178166e",
+      "retained_start": 0
+    }
+  ],
+  "released_bytes": 5242880
+}

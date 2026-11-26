@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "results": [
+    {
+      "batch": 2,
+      "status": "PASS",
+      "warm_seconds_per_step": 0.17444822494871914,
+      "warm_seconds_per_pass": 0.08722411247435957,
+      "peak_allocated_bytes": 4816537600,
+      "peak_reserved_bytes": 5152702464,
+      "tta8_seconds_per_pass": 0.19686320004984736,
+      "includes_cpu_gpu_copy_geometry_augmentation_and_O_loss": true,
+      "steps": 16,
+      "all_gradient_norms_finite": true
+    },
+    {
+      "batch": 4,
+      "status": "PASS",
+      "warm_seconds_per_step": 0.48673559993039817,
+      "warm_seconds_per_pass": 0.12168389998259954,
+      "peak_allocated_bytes": 9600478208,
+      "peak_reserved_bytes": 10351542272,
+      "tta8_seconds_per_pass": 0.3305888249306008,
+      "includes_cpu_gpu_copy_geometry_augmentation_and_O_loss": true,
+      "steps": 16,
+      "all_gradient_norms_finite": true
+    }
+  ],
+  "fastest_batch": 2,
+  "engineering_only": true,
+  "formal_training_started": false
+}

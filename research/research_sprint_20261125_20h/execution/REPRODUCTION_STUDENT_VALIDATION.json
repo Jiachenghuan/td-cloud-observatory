@@ -1,0 +1,5020 @@
+{
+  "status": "COMPLETE_DELIVERY_REPRODUCTION_VALIDATION",
+  "UTC": "2026-11-25T12:53:44Z",
+  "wall_seconds": 661.9766214997508,
+  "plan_sha256": "8f10c3a389e6f86e8dd38834e42e114f1608f78b6a86679e9b4b35987adbd3ae",
+  "adapter_sha256": "32e1951f5a60ce1656a382a78111d7b2b453f1e8dbf52b9b63ffba19bb759d93",
+  "reproduction_complete_sha256": "376b774550c5f2adb31c388895dff1e1da3ec9c6dff1bf1a9ae8ea597fa6d0ba",
+  "all_parameters_bitwise_equal": false,
+  "comparisons": [
+    {
+      "epoch": 20,
+      "original_checkpoint_sha256": "39e8a44c35032d49eb66219f1ffe9bbfad16c0cec866dab399edbc468ef0d16d",
+      "reproduced_checkpoint_sha256": "591b28305fbaec904187e6d2872c70736b266c36ff78e33c55b79d5ce8068178",
+      "all_tensors_bitwise_equal": false,
+      "max_parameter_abs_difference": 0.002149812877178192,
+      "tensors": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            29,
+            22,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014374405145645142,
+          "mean_abs": 1.0807008325526595e-05
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.8605183362960815e-05,
+          "mean_abs": 1.1947178602989378e-05
+        },
+        {
+          "name": "encoder.stages.0.body.1.weight",
+          "shape": [
+            29,
+            29,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015954673290252686,
+          "mean_abs": 2.3222715625373805e-05
+        },
+        {
+          "name": "encoder.stages.0.body.1.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.809590220451355e-05,
+          "mean_abs": 1.8030493359627394e-05
+        },
+        {
+          "name": "encoder.stages.0.body.2.scaling",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.4001808166503906e-05,
+          "mean_abs": 2.143917412593447e-05
+        },
+        {
+          "name": "encoder.stages.0.body.2.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.7652829885482788e-05,
+          "mean_abs": 1.2406039629773848e-05
+        },
+        {
+          "name": "encoder.stages.0.body.4.weight",
+          "shape": [
+            29,
+            29,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011992454528808594,
+          "mean_abs": 2.389995583474822e-05
+        },
+        {
+          "name": "encoder.stages.0.body.4.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.1394104957580566e-05,
+          "mean_abs": 1.453145824629685e-05
+        },
+        {
+          "name": "encoder.stages.0.body.5.scaling",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.441904067993164e-05,
+          "mean_abs": 1.8833012416444975e-05
+        },
+        {
+          "name": "encoder.stages.0.body.5.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.946945071220398e-05,
+          "mean_abs": 1.1712371156920262e-05
+        },
+        {
+          "name": "encoder.stages.1.projection.0.weight",
+          "shape": [
+            58,
+            29,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001470521092414856,
+          "mean_abs": 2.5967036864551614e-05
+        },
+        {
+          "name": "encoder.stages.1.projection.0.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.1406601667404175e-05,
+          "mean_abs": 1.3906649185408806e-05
+        },
+        {
+          "name": "encoder.stages.1.body.1.weight",
+          "shape": [
+            232,
+            29,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00023364834487438202,
+          "mean_abs": 3.631941627130544e-05
+        },
+        {
+          "name": "encoder.stages.1.body.1.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.681416511535645e-05,
+          "mean_abs": 2.3205181636951928e-05
+        },
+        {
+          "name": "encoder.stages.1.body.2.scaling",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015342235565185547,
+          "mean_abs": 3.219293109301863e-05
+        },
+        {
+          "name": "encoder.stages.1.body.2.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.390417158603668e-05,
+          "mean_abs": 2.079412686349503e-05
+        },
+        {
+          "name": "encoder.stages.1.body.4.weight",
+          "shape": [
+            58,
+            232,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028308480978012085,
+          "mean_abs": 3.6175536654901946e-05
+        },
+        {
+          "name": "encoder.stages.1.body.4.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.842240691184998e-05,
+          "mean_abs": 1.5654907248721556e-05
+        },
+        {
+          "name": "encoder.stages.1.body.5.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011837482452392578,
+          "mean_abs": 2.663608255057499e-05
+        },
+        {
+          "name": "encoder.stages.1.body.5.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.423145532608032e-05,
+          "mean_abs": 1.63267832249403e-05
+        },
+        {
+          "name": "encoder.stages.2.0.projection.0.weight",
+          "shape": [
+            77,
+            58,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00025654386990936473,
+          "mean_abs": 4.485976998126163e-05
+        },
+        {
+          "name": "encoder.stages.2.0.projection.0.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.398799061775208e-05,
+          "mean_abs": 2.31108324324059e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.1.weight",
+          "shape": [
+            308,
+            58,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004070065915584564,
+          "mean_abs": 6.717165809268307e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001463182270526886,
+          "mean_abs": 3.888723430074086e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001589655876159668,
+          "mean_abs": 5.0938748694085453e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001177443191409111,
+          "mean_abs": 3.738448254784113e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00040541833732277155,
+          "mean_abs": 5.987738204316094e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.645281195640564e-05,
+          "mean_abs": 2.880700615948284e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002307295799255371,
+          "mean_abs": 4.1326145073036094e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.488710641860962e-05,
+          "mean_abs": 2.2392907458079327e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.1.weight",
+          "shape": [
+            308,
+            77,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004989393055438995,
+          "mean_abs": 7.124210443135253e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00017072632908821106,
+          "mean_abs": 4.2636687251249355e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00019925832748413086,
+          "mean_abs": 5.529259706472422e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001341942697763443,
+          "mean_abs": 3.686997424901838e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038320571184158325,
+          "mean_abs": 5.9863992107884756e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010512146400287747,
+          "mean_abs": 2.701190192941818e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015246868133544922,
+          "mean_abs": 4.245089246081067e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.867548942565918e-05,
+          "mean_abs": 2.7099088690086426e-05
+        },
+        {
+          "name": "encoder.stages.3.0.projection.0.weight",
+          "shape": [
+            154,
+            77,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00048780813813209534,
+          "mean_abs": 6.477300025567321e-05
+        },
+        {
+          "name": "encoder.stages.3.0.projection.0.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010881572961807251,
+          "mean_abs": 3.0257887102651423e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.0.weight",
+          "shape": [
+            616,
+            77,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006681419909000397,
+          "mean_abs": 9.139014947428048e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00035114772617816925,
+          "mean_abs": 7.448720161876252e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003865957260131836,
+          "mean_abs": 7.238026176180159e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003355015069246292,
+          "mean_abs": 7.20886729265079e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004682093858718872,
+          "mean_abs": 7.133595380561979e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00031825900077819824,
+          "mean_abs": 4.458966922557719e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00031280517578125,
+          "mean_abs": 6.398839222920406e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002927696332335472,
+          "mean_abs": 4.397283536396666e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000600811094045639,
+          "mean_abs": 9.18450017132407e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00017115194350481033,
+          "mean_abs": 3.3232948214402304e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00022923946380615234,
+          "mean_abs": 6.14241346136316e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00016696378588676453,
+          "mean_abs": 3.2913391085269e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.0.weight",
+          "shape": [
+            616,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006374046206474304,
+          "mean_abs": 9.862349368582739e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003193318843841553,
+          "mean_abs": 7.156314403529266e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00043714046478271484,
+          "mean_abs": 7.801232012835416e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002977102994918823,
+          "mean_abs": 6.777851127771095e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005032718181610107,
+          "mean_abs": 8.138057384521127e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021564960479736328,
+          "mean_abs": 4.5746826716905076e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002861618995666504,
+          "mean_abs": 7.010493185613062e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021430756896734238,
+          "mean_abs": 4.6095000789727555e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005819778889417648,
+          "mean_abs": 9.369985928690469e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014212820678949356,
+          "mean_abs": 3.114201082370256e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038623809814453125,
+          "mean_abs": 6.512813753895946e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001155296340584755,
+          "mean_abs": 3.3359975473163044e-05
+        },
+        {
+          "name": "encoder.stages.4.0.projection.0.weight",
+          "shape": [
+            192,
+            154,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005707899108529091,
+          "mean_abs": 8.553018703784753e-05
+        },
+        {
+          "name": "encoder.stages.4.0.projection.0.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001264810562133789,
+          "mean_abs": 3.5355738342938516e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.0.weight",
+          "shape": [
+            1152,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006722062826156616,
+          "mean_abs": 0.00010259877381527224
+        },
+        {
+          "name": "encoder.stages.4.0.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004609152674674988,
+          "mean_abs": 8.249572321537989e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000386655330657959,
+          "mean_abs": 8.857038079036606e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004633106291294098,
+          "mean_abs": 8.061114223304837e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004758201539516449,
+          "mean_abs": 9.279038156515431e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00030034780502319336,
+          "mean_abs": 6.081539657366698e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038045644760131836,
+          "mean_abs": 8.085323497653008e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028767064213752747,
+          "mean_abs": 6.146136731426882e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006945952773094177,
+          "mean_abs": 0.00010048310151269024
+        },
+        {
+          "name": "encoder.stages.4.0.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001489175483584404,
+          "mean_abs": 4.120354151382344e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00022619962692260742,
+          "mean_abs": 6.666065504153569e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00016848742961883545,
+          "mean_abs": 4.353410421723917e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006376877427101135,
+          "mean_abs": 0.00010700826855921377
+        },
+        {
+          "name": "encoder.stages.4.1.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004690214991569519,
+          "mean_abs": 9.159014224419732e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005117654800415039,
+          "mean_abs": 9.029653544227283e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00046004774048924446,
+          "mean_abs": 8.938972349407474e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005180910229682922,
+          "mean_abs": 9.662006595974925e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029831379652023315,
+          "mean_abs": 6.456725403343928e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00047403573989868164,
+          "mean_abs": 8.508407821257909e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029971636831760406,
+          "mean_abs": 6.45193882746753e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006187483668327332,
+          "mean_abs": 0.00010266709090735769
+        },
+        {
+          "name": "encoder.stages.4.1.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001711491495370865,
+          "mean_abs": 4.244685464035077e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00026214122772216797,
+          "mean_abs": 7.701292634010315e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003170158015564084,
+          "mean_abs": 4.915700204340586e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006523169577121735,
+          "mean_abs": 0.00010444861334557049
+        },
+        {
+          "name": "encoder.stages.4.2.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00044692307710647583,
+          "mean_abs": 8.453380754266011e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00048792362213134766,
+          "mean_abs": 8.876057755615976e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00043718889355659485,
+          "mean_abs": 8.227439331026037e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005325302481651306,
+          "mean_abs": 9.675785601210494e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00030425190925598145,
+          "mean_abs": 6.09386834816582e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038623809814453125,
+          "mean_abs": 8.082503659857644e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003132019191980362,
+          "mean_abs": 6.071169424299367e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006495490670204163,
+          "mean_abs": 0.00010606503965861535
+        },
+        {
+          "name": "encoder.stages.4.2.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013847986701875925,
+          "mean_abs": 4.221344875077193e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029009580612182617,
+          "mean_abs": 7.680275787909825e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00020022131502628326,
+          "mean_abs": 4.7281902273728825e-05
+        },
+        {
+          "name": "encoder.stages.5.0.projection.0.weight",
+          "shape": [
+            307,
+            192,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005205590277910233,
+          "mean_abs": 7.902063991906016e-05
+        },
+        {
+          "name": "encoder.stages.5.0.projection.0.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001329313381575048,
+          "mean_abs": 3.4283068421082904e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.0.weight",
+          "shape": [
+            1842,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006308555603027344,
+          "mean_abs": 9.46679992588536e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00037913303822278976,
+          "mean_abs": 7.916578777659235e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004125833511352539,
+          "mean_abs": 7.98185795836806e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000373931135982275,
+          "mean_abs": 7.788338109536588e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004547536373138428,
+          "mean_abs": 8.611841404180855e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00026485323905944824,
+          "mean_abs": 5.493134886620973e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036847591400146484,
+          "mean_abs": 7.497002325151177e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00025218911468982697,
+          "mean_abs": 5.390890889953884e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007042977958917618,
+          "mean_abs": 9.617663061800012e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00019579008221626282,
+          "mean_abs": 3.97712176651254e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003342628479003906,
+          "mean_abs": 7.21305511673421e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002460055984556675,
+          "mean_abs": 4.750871918041332e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006463788449764252,
+          "mean_abs": 9.505615172850397e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004289597272872925,
+          "mean_abs": 8.191232914475886e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003819465637207031,
+          "mean_abs": 8.417460480937482e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003827102482318878,
+          "mean_abs": 7.792503065028383e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004839301109313965,
+          "mean_abs": 8.73987473757014e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003124326467514038,
+          "mean_abs": 5.6665019790366916e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00040400028228759766,
+          "mean_abs": 7.661746715748608e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003084619529545307,
+          "mean_abs": 5.653736760866791e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000724306155461818,
+          "mean_abs": 9.619395609183864e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00024230405688285828,
+          "mean_abs": 4.189499532151664e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003750324249267578,
+          "mean_abs": 7.606018637989554e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00023595895618200302,
+          "mean_abs": 4.51346392916206e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006502494215965271,
+          "mean_abs": 9.26513929968472e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004029311239719391,
+          "mean_abs": 7.760204709432892e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004069805145263672,
+          "mean_abs": 8.103973055248281e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004158131778240204,
+          "mean_abs": 7.475711914115282e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004728585481643677,
+          "mean_abs": 8.412565747001219e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00027432292699813843,
+          "mean_abs": 5.4466334678951006e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003528594970703125,
+          "mean_abs": 7.550235550514909e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00027796998620033264,
+          "mean_abs": 5.525274648376559e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007651997730135918,
+          "mean_abs": 9.626033383733465e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015232805162668228,
+          "mean_abs": 4.3891636621412146e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004004240036010742,
+          "mean_abs": 7.233208087834162e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00024472828954458237,
+          "mean_abs": 4.804074796104761e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006032697856426239,
+          "mean_abs": 9.52005654612485e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003617517650127411,
+          "mean_abs": 7.591931350917813e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004361271858215332,
+          "mean_abs": 7.853154639079438e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003044353798031807,
+          "mean_abs": 7.295935630670825e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005174428224563599,
+          "mean_abs": 8.495427883612072e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028468668460845947,
+          "mean_abs": 4.9531920159313617e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038683414459228516,
+          "mean_abs": 7.016913121996951e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002697855234146118,
+          "mean_abs": 4.976602984716583e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009437124244868755,
+          "mean_abs": 0.0001020279593042221
+        },
+        {
+          "name": "encoder.stages.5.3.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001365356147289276,
+          "mean_abs": 3.979545804524623e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003269314765930176,
+          "mean_abs": 7.793511163916572e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00025447411462664604,
+          "mean_abs": 4.816697364375723e-05
+        },
+        {
+          "name": "decoder.upsamplers.0.0.weight",
+          "shape": [
+            192,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005863495171070099,
+          "mean_abs": 9.71186461540526e-05
+        },
+        {
+          "name": "decoder.upsamplers.0.0.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002966364845633507,
+          "mean_abs": 5.4436047245568865e-05
+        },
+        {
+          "name": "decoder.upsamplers.1.0.weight",
+          "shape": [
+            154,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005606468766927719,
+          "mean_abs": 7.567220396897272e-05
+        },
+        {
+          "name": "decoder.upsamplers.1.0.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00022442638874053955,
+          "mean_abs": 4.6182784887617336e-05
+        },
+        {
+          "name": "decoder.upsamplers.2.0.weight",
+          "shape": [
+            77,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014877552166581154,
+          "mean_abs": 1.8230998352294318e-05
+        },
+        {
+          "name": "decoder.upsamplers.2.0.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.809722304344177e-05,
+          "mean_abs": 1.3036497675075933e-05
+        },
+        {
+          "name": "decoder.upsamplers.3.0.weight",
+          "shape": [
+            58,
+            77,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010004639625549316,
+          "mean_abs": 1.3687785794533188e-05
+        },
+        {
+          "name": "decoder.upsamplers.3.0.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.0567793399095535e-05,
+          "mean_abs": 7.453249117102602e-06
+        },
+        {
+          "name": "decoder.stages.0.0.projection.weight",
+          "shape": [
+            192,
+            384,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006052199751138687,
+          "mean_abs": 8.545075161129695e-05
+        },
+        {
+          "name": "decoder.stages.0.0.projection.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00018840841948986053,
+          "mean_abs": 5.18312911784354e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.0.weight",
+          "shape": [
+            1152,
+            384,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.002149812877178192,
+          "mean_abs": 0.00018961171128009386
+        },
+        {
+          "name": "decoder.stages.0.0.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008460879325866699,
+          "mean_abs": 0.00016591054865323763
+        },
+        {
+          "name": "decoder.stages.0.0.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006248950958251953,
+          "mean_abs": 0.00010967766866087914
+        },
+        {
+          "name": "decoder.stages.0.0.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009741559624671936,
+          "mean_abs": 0.00016630654153320594
+        },
+        {
+          "name": "decoder.stages.0.0.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0012223422527313232,
+          "mean_abs": 0.00014026487012638763
+        },
+        {
+          "name": "decoder.stages.0.0.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005857199430465698,
+          "mean_abs": 0.00010867993372206304
+        },
+        {
+          "name": "decoder.stages.0.0.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004075169563293457,
+          "mean_abs": 8.862910585270988e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005931425839662552,
+          "mean_abs": 0.00010803464030257399
+        },
+        {
+          "name": "decoder.stages.0.0.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0014065708965063095,
+          "mean_abs": 0.00014135712468803295
+        },
+        {
+          "name": "decoder.stages.0.0.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00022082077339291573,
+          "mean_abs": 4.670403419974415e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028330087661743164,
+          "mean_abs": 7.838445405165355e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00032492633908987045,
+          "mean_abs": 6.333473174890969e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.001967410556972027,
+          "mean_abs": 0.00018622670883163407
+        },
+        {
+          "name": "decoder.stages.0.1.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.001369290053844452,
+          "mean_abs": 0.00018054162351393503
+        },
+        {
+          "name": "decoder.stages.0.1.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008741021156311035,
+          "mean_abs": 0.00011140661728050973
+        },
+        {
+          "name": "decoder.stages.0.1.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0014545675367116928,
+          "mean_abs": 0.0001777600911931169
+        },
+        {
+          "name": "decoder.stages.0.1.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009752660989761353,
+          "mean_abs": 0.00014382450134469506
+        },
+        {
+          "name": "decoder.stages.0.1.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008735973387956619,
+          "mean_abs": 0.00012491416687983778
+        },
+        {
+          "name": "decoder.stages.0.1.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004603862762451172,
+          "mean_abs": 8.761375728580687e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0010589221492409706,
+          "mean_abs": 0.00012726739677601826
+        },
+        {
+          "name": "decoder.stages.0.1.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0014620348811149597,
+          "mean_abs": 0.00013066806137127573
+        },
+        {
+          "name": "decoder.stages.0.1.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00045467913150787354,
+          "mean_abs": 5.862266292252135e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00031632184982299805,
+          "mean_abs": 6.363789240519206e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006371773779392242,
+          "mean_abs": 5.940032254632873e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0016787759959697723,
+          "mean_abs": 0.00017048418669942894
+        },
+        {
+          "name": "decoder.stages.0.2.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009889490902423859,
+          "mean_abs": 0.00015390261533967633
+        },
+        {
+          "name": "decoder.stages.0.2.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008983016014099121,
+          "mean_abs": 8.777896356251504e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00144871324300766,
+          "mean_abs": 0.00015765823197316168
+        },
+        {
+          "name": "decoder.stages.0.2.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009015314280986786,
+          "mean_abs": 0.00012316169508274914
+        },
+        {
+          "name": "decoder.stages.0.2.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007804259657859802,
+          "mean_abs": 9.288740918438837e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005521774291992188,
+          "mean_abs": 6.27924067278703e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.001123238354921341,
+          "mean_abs": 9.367745151520366e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0016291029751300812,
+          "mean_abs": 0.00012473956155984966
+        },
+        {
+          "name": "decoder.stages.0.2.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004448816180229187,
+          "mean_abs": 6.21857955896606e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005843639373779297,
+          "mean_abs": 6.899641205867131e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008469652384519577,
+          "mean_abs": 8.27474472847219e-05
+        },
+        {
+          "name": "decoder.stages.1.0.projection.weight",
+          "shape": [
+            154,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005600228905677795,
+          "mean_abs": 6.221366265860278e-05
+        },
+        {
+          "name": "decoder.stages.1.0.projection.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013040751218795776,
+          "mean_abs": 3.072829873984462e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.0.weight",
+          "shape": [
+            616,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00161033496260643,
+          "mean_abs": 0.00014904799343811275
+        },
+        {
+          "name": "decoder.stages.1.0.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006112717092037201,
+          "mean_abs": 0.00010800203274918097
+        },
+        {
+          "name": "decoder.stages.1.0.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004646182060241699,
+          "mean_abs": 7.410270053070861e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006507501529995352,
+          "mean_abs": 0.00011412574008613479
+        },
+        {
+          "name": "decoder.stages.1.0.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006317421793937683,
+          "mean_abs": 9.171751678957247e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003811866044998169,
+          "mean_abs": 6.963639108497384e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00025773048400878906,
+          "mean_abs": 5.4662684341529746e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003498625010251999,
+          "mean_abs": 7.061024902591803e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009822491556406021,
+          "mean_abs": 0.00011318305478643078
+        },
+        {
+          "name": "decoder.stages.1.0.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013549625873565674,
+          "mean_abs": 3.661248566848891e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00030362606048583984,
+          "mean_abs": 6.184214121335513e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014307349920272827,
+          "mean_abs": 3.949956529837649e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.0.weight",
+          "shape": [
+            616,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0019678138196468353,
+          "mean_abs": 0.0001221022381400253
+        },
+        {
+          "name": "decoder.stages.1.1.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006048381328582764,
+          "mean_abs": 9.807887361945743e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005319714546203613,
+          "mean_abs": 5.806518065464961e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007423907518386841,
+          "mean_abs": 0.00010179383357885322
+        },
+        {
+          "name": "decoder.stages.1.1.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0014065355062484741,
+          "mean_abs": 7.239136244911402e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00045531243085861206,
+          "mean_abs": 5.071310104561725e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00031888484954833984,
+          "mean_abs": 3.2142869063786096e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004494916647672653,
+          "mean_abs": 5.199858230310371e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008348803967237473,
+          "mean_abs": 6.939925848766285e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00018902122974395752,
+          "mean_abs": 3.470466934279055e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00020879507064819336,
+          "mean_abs": 2.5081170069706906e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002867747098207474,
+          "mean_abs": 4.120639528377683e-05
+        },
+        {
+          "name": "decoder.stages.2.projection.weight",
+          "shape": [
+            77,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.399652481079102e-05,
+          "mean_abs": 1.4777212710016258e-05
+        },
+        {
+          "name": "decoder.stages.2.projection.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.9744038581848145e-05,
+          "mean_abs": 5.880122786605513e-06
+        },
+        {
+          "name": "decoder.stages.2.body.1.weight",
+          "shape": [
+            308,
+            154,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036762654781341553,
+          "mean_abs": 4.482774969891689e-05
+        },
+        {
+          "name": "decoder.stages.2.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010618101805448532,
+          "mean_abs": 3.084292975118287e-05
+        },
+        {
+          "name": "decoder.stages.2.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010710954666137695,
+          "mean_abs": 2.0974642270571226e-05
+        },
+        {
+          "name": "decoder.stages.2.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010544434189796448,
+          "mean_abs": 2.7776086875298e-05
+        },
+        {
+          "name": "decoder.stages.2.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028647296130657196,
+          "mean_abs": 3.062955491361047e-05
+        },
+        {
+          "name": "decoder.stages.2.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.633399218320847e-05,
+          "mean_abs": 1.6169568112531266e-05
+        },
+        {
+          "name": "decoder.stages.2.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010532140731811523,
+          "mean_abs": 1.767084196016386e-05
+        },
+        {
+          "name": "decoder.stages.2.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.991519618779421e-05,
+          "mean_abs": 1.7418845121252847e-05
+        },
+        {
+          "name": "decoder.stages.3.projection.weight",
+          "shape": [
+            58,
+            116,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.32974910736084e-05,
+          "mean_abs": 1.2348432527036696e-05
+        },
+        {
+          "name": "decoder.stages.3.projection.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.191215753555298e-05,
+          "mean_abs": 8.015515049919486e-06
+        },
+        {
+          "name": "decoder.stages.3.body.1.weight",
+          "shape": [
+            232,
+            116,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021029729396104813,
+          "mean_abs": 2.874376610611334e-05
+        },
+        {
+          "name": "decoder.stages.3.body.1.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.73953104019165e-05,
+          "mean_abs": 2.006180423661825e-05
+        },
+        {
+          "name": "decoder.stages.3.body.2.scaling",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.683038711547852e-05,
+          "mean_abs": 1.804659078861105e-05
+        },
+        {
+          "name": "decoder.stages.3.body.2.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.577108383178711e-05,
+          "mean_abs": 1.9540380012115528e-05
+        },
+        {
+          "name": "decoder.stages.3.body.4.weight",
+          "shape": [
+            58,
+            232,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003079986199736595,
+          "mean_abs": 2.293939412010192e-05
+        },
+        {
+          "name": "decoder.stages.3.body.4.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.058757960796356e-05,
+          "mean_abs": 1.1465917599833056e-05
+        },
+        {
+          "name": "decoder.stages.3.body.5.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.553794860839844e-05,
+          "mean_abs": 1.3947486877441406e-05
+        },
+        {
+          "name": "decoder.stages.3.body.5.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.15705144405365e-05,
+          "mean_abs": 1.110894212113886e-05
+        },
+        {
+          "name": "head.0.body.0.weight",
+          "shape": [
+            58,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.369237184524536e-05,
+          "mean_abs": 1.4347857127128457e-05
+        },
+        {
+          "name": "head.0.body.1.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.0471553802490234e-05,
+          "mean_abs": 1.512827544376768e-05
+        },
+        {
+          "name": "head.0.body.1.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.187917172908783e-05,
+          "mean_abs": 8.759466160474153e-06
+        },
+        {
+          "name": "head.1.body.0.weight",
+          "shape": [
+            58,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010120868682861328,
+          "mean_abs": 1.2714040523201464e-05
+        },
+        {
+          "name": "head.1.body.1.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.374980926513672e-05,
+          "mean_abs": 1.1534526430327317e-05
+        },
+        {
+          "name": "head.1.body.1.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.5064684450626373e-05,
+          "mean_abs": 8.828532184546429e-06
+        },
+        {
+          "name": "head.2.weight",
+          "shape": [
+            4,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.84344782307744e-05,
+          "mean_abs": 9.56984124435433e-06
+        },
+        {
+          "name": "head.2.bias",
+          "shape": [
+            4
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.1444091796875e-05,
+          "mean_abs": 7.614493370056152e-06
+        }
+      ],
+      "old_development_input_only_prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.014719963073730469,
+        "mean_abs": 0.0006311378092505038,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    },
+    {
+      "epoch": 40,
+      "original_checkpoint_sha256": "a4c8698a6cce3ee4bb2bb8924e46c8b81070e2a9bb209d9e970b59e12390b5b4",
+      "reproduced_checkpoint_sha256": "c04992150ac075417af2c709124cd49a0cd80fa6c85985ff873a66364330f4f1",
+      "all_tensors_bitwise_equal": false,
+      "max_parameter_abs_difference": 0.002292037010192871,
+      "tensors": [
+        {
+          "name": "stem.0.weight",
+          "shape": [
+            29,
+            22,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011115401866845787,
+          "mean_abs": 9.374032504741896e-06
+        },
+        {
+          "name": "stem.0.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.717467188835144e-05,
+          "mean_abs": 1.298192214092304e-05
+        },
+        {
+          "name": "encoder.stages.0.body.1.weight",
+          "shape": [
+            29,
+            29,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013815425336360931,
+          "mean_abs": 2.1246049111394052e-05
+        },
+        {
+          "name": "encoder.stages.0.body.1.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.612390279769897e-05,
+          "mean_abs": 2.075640227774094e-05
+        },
+        {
+          "name": "encoder.stages.0.body.2.scaling",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.898143768310547e-05,
+          "mean_abs": 1.4444877361429148e-05
+        },
+        {
+          "name": "encoder.stages.0.body.2.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.113093018531799e-05,
+          "mean_abs": 1.2650664349825218e-05
+        },
+        {
+          "name": "encoder.stages.0.body.4.weight",
+          "shape": [
+            29,
+            29,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011311471462249756,
+          "mean_abs": 2.3173543329181217e-05
+        },
+        {
+          "name": "encoder.stages.0.body.4.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.765523433685303e-05,
+          "mean_abs": 1.0307051305627002e-05
+        },
+        {
+          "name": "encoder.stages.0.body.5.scaling",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.14984130859375e-05,
+          "mean_abs": 1.4582584644186086e-05
+        },
+        {
+          "name": "encoder.stages.0.body.5.bias",
+          "shape": [
+            29
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.4458393454551697e-05,
+          "mean_abs": 9.61135660402541e-06
+        },
+        {
+          "name": "encoder.stages.1.projection.0.weight",
+          "shape": [
+            58,
+            29,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000150265172123909,
+          "mean_abs": 2.3786643134596782e-05
+        },
+        {
+          "name": "encoder.stages.1.projection.0.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.015117883682251e-05,
+          "mean_abs": 1.193238181415303e-05
+        },
+        {
+          "name": "encoder.stages.1.body.1.weight",
+          "shape": [
+            232,
+            29,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00022385455667972565,
+          "mean_abs": 3.4819749183938235e-05
+        },
+        {
+          "name": "encoder.stages.1.body.1.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.557123899459839e-05,
+          "mean_abs": 2.3112289862434282e-05
+        },
+        {
+          "name": "encoder.stages.1.body.2.scaling",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015974044799804688,
+          "mean_abs": 3.145866352936317e-05
+        },
+        {
+          "name": "encoder.stages.1.body.2.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.401034235954285e-05,
+          "mean_abs": 1.990918600971907e-05
+        },
+        {
+          "name": "encoder.stages.1.body.4.weight",
+          "shape": [
+            58,
+            232,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002898871898651123,
+          "mean_abs": 3.478161372067394e-05
+        },
+        {
+          "name": "encoder.stages.1.body.4.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.0949474573135376e-05,
+          "mean_abs": 1.3560961539543973e-05
+        },
+        {
+          "name": "encoder.stages.1.body.5.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013589859008789062,
+          "mean_abs": 3.0026353638747643e-05
+        },
+        {
+          "name": "encoder.stages.1.body.5.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.118921399116516e-05,
+          "mean_abs": 1.3852772977331589e-05
+        },
+        {
+          "name": "encoder.stages.2.0.projection.0.weight",
+          "shape": [
+            77,
+            58,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00026274099946022034,
+          "mean_abs": 4.291803524293338e-05
+        },
+        {
+          "name": "encoder.stages.2.0.projection.0.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.611140608787537e-05,
+          "mean_abs": 2.1680599901002723e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.1.weight",
+          "shape": [
+            308,
+            58,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00041079986840486526,
+          "mean_abs": 6.737832870609371e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001366138458251953,
+          "mean_abs": 3.643170410733936e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00019299983978271484,
+          "mean_abs": 5.029122550766189e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013720360584557056,
+          "mean_abs": 3.433591880277706e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004506334662437439,
+          "mean_abs": 5.8956323672860753e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.632747292518616e-05,
+          "mean_abs": 2.4508261545137927e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00020641088485717773,
+          "mean_abs": 3.8463573951225774e-05
+        },
+        {
+          "name": "encoder.stages.2.0.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.7289376854896545e-05,
+          "mean_abs": 1.967647536234422e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.1.weight",
+          "shape": [
+            308,
+            77,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004920735955238342,
+          "mean_abs": 7.231882478080083e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00016603386029601097,
+          "mean_abs": 3.978694205995582e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00019377470016479492,
+          "mean_abs": 5.0730132437371586e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015487521886825562,
+          "mean_abs": 3.372335667537099e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00038918014615774155,
+          "mean_abs": 5.969060347452911e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.102785795927048e-05,
+          "mean_abs": 2.4901176485317674e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001608133316040039,
+          "mean_abs": 4.274581933950449e-05
+        },
+        {
+          "name": "encoder.stages.2.1.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010864436626434326,
+          "mean_abs": 2.753178421982455e-05
+        },
+        {
+          "name": "encoder.stages.3.0.projection.0.weight",
+          "shape": [
+            154,
+            77,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00040712952613830566,
+          "mean_abs": 6.409557249806531e-05
+        },
+        {
+          "name": "encoder.stages.3.0.projection.0.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.186938405036926e-05,
+          "mean_abs": 2.740682730173039e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.0.weight",
+          "shape": [
+            616,
+            77,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005854957271367311,
+          "mean_abs": 9.390972161175417e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003587976098060608,
+          "mean_abs": 7.224340496778295e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005099773406982422,
+          "mean_abs": 7.264122560426786e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036748405545949936,
+          "mean_abs": 7.090980797293959e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005637109279632568,
+          "mean_abs": 7.221109877990513e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002750903367996216,
+          "mean_abs": 4.312326221567331e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003421902656555176,
+          "mean_abs": 6.374803843436303e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002473369240760803,
+          "mean_abs": 4.1729893158159716e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005947244353592396,
+          "mean_abs": 9.553189781185748e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.607727406546474e-05,
+          "mean_abs": 2.5078789036200902e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001804828643798828,
+          "mean_abs": 6.143226251973734e-05
+        },
+        {
+          "name": "encoder.stages.3.0.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011109653860330582,
+          "mean_abs": 2.750774256600817e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.0.weight",
+          "shape": [
+            616,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006723068654537201,
+          "mean_abs": 0.0001030750991540893
+        },
+        {
+          "name": "encoder.stages.3.1.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003746040165424347,
+          "mean_abs": 6.998944443150865e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004113912582397461,
+          "mean_abs": 7.775716193310625e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003252774477005005,
+          "mean_abs": 6.713834259598672e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004405081272125244,
+          "mean_abs": 8.391034536142289e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021242350339889526,
+          "mean_abs": 4.401542475959588e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00031363964080810547,
+          "mean_abs": 6.801693083403947e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021004397422075272,
+          "mean_abs": 4.380884825145409e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006514042615890503,
+          "mean_abs": 9.834585070346224e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010751048102974892,
+          "mean_abs": 2.8218700574686774e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00032645463943481445,
+          "mean_abs": 5.9367000282584844e-05
+        },
+        {
+          "name": "encoder.stages.3.1.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.938007522374392e-05,
+          "mean_abs": 3.2909372110863206e-05
+        },
+        {
+          "name": "encoder.stages.4.0.projection.0.weight",
+          "shape": [
+            192,
+            154,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005501806735992432,
+          "mean_abs": 8.707818562185789e-05
+        },
+        {
+          "name": "encoder.stages.4.0.projection.0.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00012671947479248047,
+          "mean_abs": 3.136251962132519e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.0.weight",
+          "shape": [
+            1152,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006821677088737488,
+          "mean_abs": 0.00010821525884634832
+        },
+        {
+          "name": "encoder.stages.4.0.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000516040250658989,
+          "mean_abs": 8.510599143897303e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004469752311706543,
+          "mean_abs": 9.246568919883834e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004894286394119263,
+          "mean_abs": 8.191018225541431e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005288496613502502,
+          "mean_abs": 9.737204661450398e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003016740083694458,
+          "mean_abs": 6.0668186613889295e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004868507385253906,
+          "mean_abs": 8.429504103130764e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002811811864376068,
+          "mean_abs": 6.118056243062695e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007300926372408867,
+          "mean_abs": 0.00010579434318799224
+        },
+        {
+          "name": "encoder.stages.4.0.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013601034879684448,
+          "mean_abs": 3.440707837398804e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002384781837463379,
+          "mean_abs": 6.795705606540044e-05
+        },
+        {
+          "name": "encoder.stages.4.0.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001772083342075348,
+          "mean_abs": 4.0044054998134015e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006885528564453125,
+          "mean_abs": 0.00011261943666881593
+        },
+        {
+          "name": "encoder.stages.4.1.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004750192165374756,
+          "mean_abs": 9.138457065363228e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004080533981323242,
+          "mean_abs": 9.283366509609752e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004217103123664856,
+          "mean_abs": 8.961189503035409e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005304664373397827,
+          "mean_abs": 0.00010189414030886073
+        },
+        {
+          "name": "encoder.stages.4.1.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003100931644439697,
+          "mean_abs": 6.393820573463099e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005153417587280273,
+          "mean_abs": 8.663638598389096e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002919193357229233,
+          "mean_abs": 6.4028740903647e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006739445962011814,
+          "mean_abs": 0.0001083136376355687
+        },
+        {
+          "name": "encoder.stages.4.1.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00019759498536586761,
+          "mean_abs": 3.716653164550129e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002759099006652832,
+          "mean_abs": 7.278099656105042e-05
+        },
+        {
+          "name": "encoder.stages.4.1.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003780927509069443,
+          "mean_abs": 4.540053244757777e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006814375519752502,
+          "mean_abs": 0.00010919497427916284
+        },
+        {
+          "name": "encoder.stages.4.2.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004082098603248596,
+          "mean_abs": 8.566856297262702e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004965066909790039,
+          "mean_abs": 8.897079775730769e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00043297745287418365,
+          "mean_abs": 8.375153898833155e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006557852029800415,
+          "mean_abs": 0.00010116992755458978
+        },
+        {
+          "name": "encoder.stages.4.2.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029259175062179565,
+          "mean_abs": 5.9717026702957e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00044906139373779297,
+          "mean_abs": 8.066319343116548e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003033643588423729,
+          "mean_abs": 5.906759230593176e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006883284077048302,
+          "mean_abs": 0.00011162756676079347
+        },
+        {
+          "name": "encoder.stages.4.2.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010797567665576935,
+          "mean_abs": 3.407548274481087e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00034052133560180664,
+          "mean_abs": 7.913510004679362e-05
+        },
+        {
+          "name": "encoder.stages.4.2.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00018422864377498627,
+          "mean_abs": 4.288626466101656e-05
+        },
+        {
+          "name": "encoder.stages.5.0.projection.0.weight",
+          "shape": [
+            307,
+            192,
+            2,
+            2
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005252789705991745,
+          "mean_abs": 8.038918262370424e-05
+        },
+        {
+          "name": "encoder.stages.5.0.projection.0.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001490563154220581,
+          "mean_abs": 3.212439761829262e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.0.weight",
+          "shape": [
+            1842,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006388239562511444,
+          "mean_abs": 9.922535817728659e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003615310415625572,
+          "mean_abs": 7.973307792455393e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005320906639099121,
+          "mean_abs": 8.220794275969299e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036042509600520134,
+          "mean_abs": 7.847781599701512e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005353689193725586,
+          "mean_abs": 8.91327922144826e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002835690975189209,
+          "mean_abs": 5.381553919594553e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003631114959716797,
+          "mean_abs": 7.54724561067927e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002905904548242688,
+          "mean_abs": 5.38169603826366e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000705330865457654,
+          "mean_abs": 0.00010083248764092246
+        },
+        {
+          "name": "encoder.stages.5.0.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00012792000779882073,
+          "mean_abs": 2.92409627762068e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00028574466705322266,
+          "mean_abs": 7.221520141203939e-05
+        },
+        {
+          "name": "encoder.stages.5.0.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00016866251826286316,
+          "mean_abs": 4.4056503134534096e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006873328238725662,
+          "mean_abs": 9.975459991281934e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004304163157939911,
+          "mean_abs": 8.548476892129665e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00039780139923095703,
+          "mean_abs": 8.710791699661105e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004025222733616829,
+          "mean_abs": 8.020551295484597e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004635751247406006,
+          "mean_abs": 9.047906818223534e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029318034648895264,
+          "mean_abs": 5.5441645064556024e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000349581241607666,
+          "mean_abs": 7.874831702887818e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002683656639419496,
+          "mean_abs": 5.620443052572399e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006958097219467163,
+          "mean_abs": 0.00010124835292560904
+        },
+        {
+          "name": "encoder.stages.5.1.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014135567471385002,
+          "mean_abs": 3.4554593176133505e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036650896072387695,
+          "mean_abs": 7.86532796555311e-05
+        },
+        {
+          "name": "encoder.stages.5.1.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021622702479362488,
+          "mean_abs": 4.2948883890662745e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006574337603524327,
+          "mean_abs": 9.768784568699756e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00046741217374801636,
+          "mean_abs": 7.860593489465977e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00041937828063964844,
+          "mean_abs": 8.232517817121375e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004838220775127411,
+          "mean_abs": 7.541819778787683e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005607008934020996,
+          "mean_abs": 8.729612310167933e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002937689423561096,
+          "mean_abs": 5.289189071987814e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003750324249267578,
+          "mean_abs": 7.572906025069544e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00029984861612319946,
+          "mean_abs": 5.361141598130952e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007986966520547867,
+          "mean_abs": 0.00010187680686576871
+        },
+        {
+          "name": "encoder.stages.5.2.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00012634781887754798,
+          "mean_abs": 3.619673469442122e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003191232681274414,
+          "mean_abs": 7.6440918329096e-05
+        },
+        {
+          "name": "encoder.stages.5.2.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002334490418434143,
+          "mean_abs": 4.7375386664628714e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.0.weight",
+          "shape": [
+            1842,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007459743646904826,
+          "mean_abs": 0.000100161980273855
+        },
+        {
+          "name": "encoder.stages.5.3.body.0.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000412491150200367,
+          "mean_abs": 7.511929087386494e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.1.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004526972770690918,
+          "mean_abs": 8.07388274082014e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.1.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00034577585756778717,
+          "mean_abs": 7.289448589029558e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.4.weight",
+          "shape": [
+            1842,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005022138357162476,
+          "mean_abs": 8.806520587683448e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.4.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000312119722366333,
+          "mean_abs": 4.8424237521884034e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.5.scaling",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003566741943359375,
+          "mean_abs": 7.192148188944101e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.5.bias",
+          "shape": [
+            1842
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002980283461511135,
+          "mean_abs": 4.905209760919274e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.7.weight",
+          "shape": [
+            307,
+            1842,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000951654277741909,
+          "mean_abs": 0.00010842914999068636
+        },
+        {
+          "name": "encoder.stages.5.3.body.7.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00015024468302726746,
+          "mean_abs": 3.30924742165705e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.8.scaling",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003523826599121094,
+          "mean_abs": 7.995370933209646e-05
+        },
+        {
+          "name": "encoder.stages.5.3.body.8.bias",
+          "shape": [
+            307
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002562282606959343,
+          "mean_abs": 4.559086790423634e-05
+        },
+        {
+          "name": "decoder.upsamplers.0.0.weight",
+          "shape": [
+            192,
+            307,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008096661185845733,
+          "mean_abs": 0.00010013746025183558
+        },
+        {
+          "name": "decoder.upsamplers.0.0.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021152198314666748,
+          "mean_abs": 5.236771327569537e-05
+        },
+        {
+          "name": "decoder.upsamplers.1.0.weight",
+          "shape": [
+            154,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005398597568273544,
+          "mean_abs": 7.724862920969656e-05
+        },
+        {
+          "name": "decoder.upsamplers.1.0.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00014434754848480225,
+          "mean_abs": 3.9482166723789674e-05
+        },
+        {
+          "name": "decoder.upsamplers.2.0.weight",
+          "shape": [
+            77,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001605898141860962,
+          "mean_abs": 1.9138082909444398e-05
+        },
+        {
+          "name": "decoder.upsamplers.2.0.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.170702934265137e-05,
+          "mean_abs": 1.2103026708612194e-05
+        },
+        {
+          "name": "decoder.upsamplers.3.0.weight",
+          "shape": [
+            58,
+            77,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.665719699114561e-05,
+          "mean_abs": 1.4256012237029966e-05
+        },
+        {
+          "name": "decoder.upsamplers.3.0.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.570954918861389e-05,
+          "mean_abs": 6.068804991784795e-06
+        },
+        {
+          "name": "decoder.stages.0.0.projection.weight",
+          "shape": [
+            192,
+            384,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005665086209774017,
+          "mean_abs": 8.859533626191442e-05
+        },
+        {
+          "name": "decoder.stages.0.0.projection.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00018999725580215454,
+          "mean_abs": 5.006250739825191e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.0.weight",
+          "shape": [
+            1152,
+            384,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.002115977928042412,
+          "mean_abs": 0.00020264939613120464
+        },
+        {
+          "name": "decoder.stages.0.0.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0008881501853466034,
+          "mean_abs": 0.00016312825928505644
+        },
+        {
+          "name": "decoder.stages.0.0.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007233023643493652,
+          "mean_abs": 0.00011401385482814576
+        },
+        {
+          "name": "decoder.stages.0.0.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000990515574812889,
+          "mean_abs": 0.00016487905553061764
+        },
+        {
+          "name": "decoder.stages.0.0.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0016441941261291504,
+          "mean_abs": 0.00014916695188614155
+        },
+        {
+          "name": "decoder.stages.0.0.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006279889494180679,
+          "mean_abs": 0.00011329305474719022
+        },
+        {
+          "name": "decoder.stages.0.0.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004023313522338867,
+          "mean_abs": 9.292001939482159e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006434423848986626,
+          "mean_abs": 0.00011329800547817588
+        },
+        {
+          "name": "decoder.stages.0.0.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0015554782003164291,
+          "mean_abs": 0.00015143465644591798
+        },
+        {
+          "name": "decoder.stages.0.0.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00021015480160713196,
+          "mean_abs": 3.6587691435367255e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000359952449798584,
+          "mean_abs": 8.452559510866801e-05
+        },
+        {
+          "name": "decoder.stages.0.0.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002544969320297241,
+          "mean_abs": 5.9776759447534765e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0017832405865192413,
+          "mean_abs": 0.0002017169865368558
+        },
+        {
+          "name": "decoder.stages.0.1.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0015420746058225632,
+          "mean_abs": 0.00019636576638741113
+        },
+        {
+          "name": "decoder.stages.0.1.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009638071060180664,
+          "mean_abs": 0.00011850334703922272
+        },
+        {
+          "name": "decoder.stages.0.1.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.001553453505039215,
+          "mean_abs": 0.00019410009060768138
+        },
+        {
+          "name": "decoder.stages.0.1.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0011910423636436462,
+          "mean_abs": 0.0001560865416142655
+        },
+        {
+          "name": "decoder.stages.0.1.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006710309535264969,
+          "mean_abs": 0.00013048428046305262
+        },
+        {
+          "name": "decoder.stages.0.1.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00042057037353515625,
+          "mean_abs": 9.242434882455402e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000729941762983799,
+          "mean_abs": 0.00013264944833066592
+        },
+        {
+          "name": "decoder.stages.0.1.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0016627460718154907,
+          "mean_abs": 0.0001407431822048419
+        },
+        {
+          "name": "decoder.stages.0.1.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003491658717393875,
+          "mean_abs": 5.04895210298173e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00041359663009643555,
+          "mean_abs": 6.323525061209996e-05
+        },
+        {
+          "name": "decoder.stages.0.1.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005246065557003021,
+          "mean_abs": 5.63184422996225e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.0.weight",
+          "shape": [
+            1152,
+            192,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0016004368662834167,
+          "mean_abs": 0.00018366221620551737
+        },
+        {
+          "name": "decoder.stages.0.2.body.0.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00093873031437397,
+          "mean_abs": 0.00016068418394373415
+        },
+        {
+          "name": "decoder.stages.0.2.body.1.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009794831275939941,
+          "mean_abs": 9.14829886621899e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.1.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0012251660227775574,
+          "mean_abs": 0.0001635188645045835
+        },
+        {
+          "name": "decoder.stages.0.2.body.4.weight",
+          "shape": [
+            1152,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00102301687002182,
+          "mean_abs": 0.00013107906960736548
+        },
+        {
+          "name": "decoder.stages.0.2.body.4.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0007169395685195923,
+          "mean_abs": 9.789534447514193e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.5.scaling",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005410909652709961,
+          "mean_abs": 6.85648475256231e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.5.bias",
+          "shape": [
+            1152
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0012283958494663239,
+          "mean_abs": 9.990972520452285e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.7.weight",
+          "shape": [
+            192,
+            1152,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.002292037010192871,
+          "mean_abs": 0.0001343100088761781
+        },
+        {
+          "name": "decoder.stages.0.2.body.7.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002849418669939041,
+          "mean_abs": 5.371907946027932e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.8.scaling",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006104707717895508,
+          "mean_abs": 7.104935745398204e-05
+        },
+        {
+          "name": "decoder.stages.0.2.body.8.bias",
+          "shape": [
+            192
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0011134790256619453,
+          "mean_abs": 8.202802568272698e-05
+        },
+        {
+          "name": "decoder.stages.1.0.projection.weight",
+          "shape": [
+            154,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005771741271018982,
+          "mean_abs": 6.57186708780454e-05
+        },
+        {
+          "name": "decoder.stages.1.0.projection.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011326931416988373,
+          "mean_abs": 3.118922328425257e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.0.weight",
+          "shape": [
+            616,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0018017292022705078,
+          "mean_abs": 0.00015872170134602858
+        },
+        {
+          "name": "decoder.stages.1.0.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006334353238344193,
+          "mean_abs": 0.00010966042726351305
+        },
+        {
+          "name": "decoder.stages.1.0.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0004011392593383789,
+          "mean_abs": 7.828605639470088e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0006430159555748105,
+          "mean_abs": 0.00011678151712534269
+        },
+        {
+          "name": "decoder.stages.1.0.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.000837620347738266,
+          "mean_abs": 9.753905709012581e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003792308270931244,
+          "mean_abs": 7.196887741742245e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003268122673034668,
+          "mean_abs": 5.652687766335227e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036921724677085876,
+          "mean_abs": 7.178105621520657e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0010654805228114128,
+          "mean_abs": 0.00012059032139580218
+        },
+        {
+          "name": "decoder.stages.1.0.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00011645816266536713,
+          "mean_abs": 2.8840309729370252e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00036203861236572266,
+          "mean_abs": 6.754754425643327e-05
+        },
+        {
+          "name": "decoder.stages.1.0.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00013621151447296143,
+          "mean_abs": 3.8213898615258466e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.0.weight",
+          "shape": [
+            616,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0022577792406082153,
+          "mean_abs": 0.0001318713077180149
+        },
+        {
+          "name": "decoder.stages.1.1.body.0.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009308718144893646,
+          "mean_abs": 0.00010112290489767522
+        },
+        {
+          "name": "decoder.stages.1.1.body.1.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0005816221237182617,
+          "mean_abs": 6.172602826898748e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.1.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0012576356530189514,
+          "mean_abs": 0.00010546188112236344
+        },
+        {
+          "name": "decoder.stages.1.1.body.4.weight",
+          "shape": [
+            616,
+            1,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0014197230339050293,
+          "mean_abs": 7.703823000837399e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.4.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00046359002590179443,
+          "mean_abs": 5.434805452396531e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.5.scaling",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002040266990661621,
+          "mean_abs": 3.4190230555348585e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.5.bias",
+          "shape": [
+            616
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00045851338654756546,
+          "mean_abs": 5.5476889511655e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.7.weight",
+          "shape": [
+            154,
+            616,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0009737405925989151,
+          "mean_abs": 7.498918001567681e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.7.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00012236088514328003,
+          "mean_abs": 2.9940038134495868e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.8.scaling",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00020003318786621094,
+          "mean_abs": 2.6753970554896762e-05
+        },
+        {
+          "name": "decoder.stages.1.1.body.8.bias",
+          "shape": [
+            154
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00020648539066314697,
+          "mean_abs": 3.658769508860274e-05
+        },
+        {
+          "name": "decoder.stages.2.projection.weight",
+          "shape": [
+            77,
+            154,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 9.01147723197937e-05,
+          "mean_abs": 1.4974796309583241e-05
+        },
+        {
+          "name": "decoder.stages.2.projection.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.5467405319213867e-05,
+          "mean_abs": 5.125137674924615e-06
+        },
+        {
+          "name": "decoder.stages.2.body.1.weight",
+          "shape": [
+            308,
+            154,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003952048718929291,
+          "mean_abs": 4.789824140358266e-05
+        },
+        {
+          "name": "decoder.stages.2.body.1.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010965391993522644,
+          "mean_abs": 3.205904595927665e-05
+        },
+        {
+          "name": "decoder.stages.2.body.2.scaling",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0001150369644165039,
+          "mean_abs": 2.224994944287585e-05
+        },
+        {
+          "name": "decoder.stages.2.body.2.bias",
+          "shape": [
+            308
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010005198419094086,
+          "mean_abs": 2.8581609087693808e-05
+        },
+        {
+          "name": "decoder.stages.2.body.4.weight",
+          "shape": [
+            77,
+            308,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00033717602491378784,
+          "mean_abs": 3.283228933014816e-05
+        },
+        {
+          "name": "decoder.stages.2.body.4.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.694478750228882e-05,
+          "mean_abs": 1.5753643381614965e-05
+        },
+        {
+          "name": "decoder.stages.2.body.5.scaling",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00017005205154418945,
+          "mean_abs": 2.012237325891272e-05
+        },
+        {
+          "name": "decoder.stages.2.body.5.bias",
+          "shape": [
+            77
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.710314821451902e-05,
+          "mean_abs": 1.6711708974673765e-05
+        },
+        {
+          "name": "decoder.stages.3.projection.weight",
+          "shape": [
+            58,
+            116,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.018221706151962e-05,
+          "mean_abs": 1.2521322663681128e-05
+        },
+        {
+          "name": "decoder.stages.3.projection.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.7787795513868332e-05,
+          "mean_abs": 5.741401482423655e-06
+        },
+        {
+          "name": "decoder.stages.3.body.1.weight",
+          "shape": [
+            232,
+            116,
+            3,
+            3
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0002826545387506485,
+          "mean_abs": 3.0404288431883486e-05
+        },
+        {
+          "name": "decoder.stages.3.body.1.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.550837472081184e-05,
+          "mean_abs": 1.947306649024791e-05
+        },
+        {
+          "name": "decoder.stages.3.body.2.scaling",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.875131607055664e-05,
+          "mean_abs": 1.764143335408178e-05
+        },
+        {
+          "name": "decoder.stages.3.body.2.bias",
+          "shape": [
+            232
+          ],
+          "bitwise_equal": false,
+          "max_abs": 7.472187280654907e-05,
+          "mean_abs": 1.8824215783689428e-05
+        },
+        {
+          "name": "decoder.stages.3.body.4.weight",
+          "shape": [
+            58,
+            232,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.0003430088981986046,
+          "mean_abs": 2.40857410083157e-05
+        },
+        {
+          "name": "decoder.stages.3.body.4.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.027411341667175e-05,
+          "mean_abs": 9.31360923930007e-06
+        },
+        {
+          "name": "decoder.stages.3.body.5.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.996227264404297e-05,
+          "mean_abs": 1.4329778737035291e-05
+        },
+        {
+          "name": "decoder.stages.3.body.5.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 3.575719892978668e-05,
+          "mean_abs": 9.973396964628121e-06
+        },
+        {
+          "name": "head.0.body.0.weight",
+          "shape": [
+            58,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 0.00010287761688232422,
+          "mean_abs": 1.5123226638610932e-05
+        },
+        {
+          "name": "head.0.body.1.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 5.644559860229492e-05,
+          "mean_abs": 1.2975314567829e-05
+        },
+        {
+          "name": "head.0.body.1.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.8230249881744385e-05,
+          "mean_abs": 7.047762508215061e-06
+        },
+        {
+          "name": "head.1.body.0.weight",
+          "shape": [
+            58,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 8.36402177810669e-05,
+          "mean_abs": 1.3144064397691378e-05
+        },
+        {
+          "name": "head.1.body.1.scaling",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 4.8041343688964844e-05,
+          "mean_abs": 1.1861324310302734e-05
+        },
+        {
+          "name": "head.1.body.1.bias",
+          "shape": [
+            58
+          ],
+          "bitwise_equal": false,
+          "max_abs": 2.581067383289337e-05,
+          "mean_abs": 6.627393476860718e-06
+        },
+        {
+          "name": "head.2.weight",
+          "shape": [
+            4,
+            58,
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_abs": 6.726384162902832e-05,
+          "mean_abs": 9.106198157151712e-06
+        },
+        {
+          "name": "head.2.bias",
+          "shape": [
+            4
+          ],
+          "bitwise_equal": false,
+          "max_abs": 1.3828277587890625e-05,
+          "mean_abs": 6.109476089477539e-06
+        }
+      ],
+      "old_development_input_only_prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.011260062456130981,
+        "mean_abs": 0.0005433129845187068,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    }
+  ],
+  "original_models_overwritten": false,
+  "method_selection_or_statistics_changed": false,
+  "new_confirmation_used": false
+}

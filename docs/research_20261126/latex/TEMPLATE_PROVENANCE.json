@@ -1,0 +1,15 @@
+{
+  "class": {
+    "version": "1.8b",
+    "url": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/IEEEtran/IEEEtran.cls",
+    "sha256": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7"
+  },
+  "bibliography": {
+    "version": "1.14",
+    "url": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/IEEEtran/bibtex/IEEEtran.bst",
+    "sha256": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f"
+  },
+  "date": "2026-11-26",
+  "official_author_tools": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/tools-for-ieee-authors/",
+  "status": "unmodified third-party template; original license headers retained; no submission or endorsement"
+}

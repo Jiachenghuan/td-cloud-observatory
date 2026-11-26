@@ -1,0 +1,152 @@
+{
+  "status": "COMPLETE",
+  "utc": "2026-11-26T09:10:25.844246+00:00",
+  "scope": "Scholarly writing, method overview, named comparisons, spatial error visualization, IEEE typesetting, portable source, Chinese report",
+  "scientific_refitting_or_reselection": false,
+  "all_frozen_source_hashes_unchanged": true,
+  "pdfs": [
+    {
+      "document": "main",
+      "pages": [
+        {
+          "page": 1,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 2,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 3,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 4,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 5,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 6,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 7,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 8,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        }
+      ],
+      "pdf_sha256": "0671477b9eb95d4f291d7d7390edef3c87fb52a98abe8782cec44c0ee85380ee",
+      "standalone_pdf_sha256": "10be4c3ab1fc1e039832c5e68663f1c78a0d4a60763c5b60a876779f697dd399",
+      "extracted_text_identical": true
+    },
+    {
+      "document": "supplement",
+      "pages": [
+        {
+          "page": 1,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 2,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 3,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 4,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        },
+        {
+          "page": 5,
+          "standalone_render_identical": true,
+          "visual_review_completed": true
+        }
+      ],
+      "pdf_sha256": "871b369708ab90ae1b5102b8e4f65b760dd0cc515bece935dbe85a2baa246a64",
+      "standalone_pdf_sha256": "b72d7f3f6ece81710403adc092f9d3a2c18fdcf2d9457d8177d9df1e4c28f27d",
+      "extracted_text_identical": true
+    }
+  ],
+  "visual_review": "All 13 final pages inspected across the layout iterations; diagram label and arrow overlaps, spatial legend overlap, late floats and reference-column imbalance corrected. Final unchanged pages verified through identical renderings. Desktop, results, radial and mobile HTML views inspected.",
+  "compiler": "Tectonic 0.17.0+20260731",
+  "compiler_notes": "No overfull boxes, missing glyphs or unresolved references. Underfull justification warnings visually reviewed.",
+  "figure_replay": "Seven regenerated PNGs and one frozen teacher asset identical; all five tables identical after newline normalization.",
+  "html_qa": {
+    "images_loaded": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "missing_links": [],
+    "layouts": [
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    ],
+    "javascript_errors": [],
+    "automatic_external_requests": [],
+    "radial_storms": 38,
+    "radial_class_switches": 152
+  },
+  "deliverables": {
+    "IEEE_Research_Paper.pdf": {
+      "bytes": 343402,
+      "sha256": "0671477b9eb95d4f291d7d7390edef3c87fb52a98abe8782cec44c0ee85380ee"
+    },
+    "IEEE_Supplement.pdf": {
+      "bytes": 137045,
+      "sha256": "871b369708ab90ae1b5102b8e4f65b760dd0cc515bece935dbe85a2baa246a64"
+    },
+    "IEEE_LaTeX_Source.zip": {
+      "bytes": 5428625,
+      "sha256": "bf4a3fd2e58032b061388bd2fa99ff1ff03c6c560c82440ace66e3f96bbfe573"
+    },
+    "统一项目研究报告.html": {
+      "bytes": 666150,
+      "sha256": "f52a1b76092874c5d906422306dea4997177db803d0c8a90baed72e313a454aa"
+    }
+  },
+  "metadata_pending": [
+    "Author identities and affiliations",
+    "Target journal"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS_STANDALONE_REPRODUCTION",
+  "utc": "2026-11-26T14:41:15.173753+00:00",
+  "steps": [
+    {
+      "name": "model_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "confirmation_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "teacher_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "spatial_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "student_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "teacher_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "spatial_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "cpu_inference",
+      "exit_code": 0
+    }
+  ],
+  "prediction_max_absolute_error": 0.0,
+  "original_workspace_reads_blocked": true,
+  "full_training_rerun": false,
+  "archive_sha256": "1c598096550c199d2b5f32a3eb4c2394e9abece29fb54bd7a17a154ac9a3c20d",
+  "inventory_sha256": "f57c1738a7e6a12ff7f77e51af0052f3c3c1a7de985d88ec0ca7630e49e52d59",
+  "verified_archive_members": 10978,
+  "credential_pattern_scan": "No high-confidence credential patterns found in staged research/document text"
+}

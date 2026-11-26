@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_FRESH_PMW_DIAGNOSTIC_PREDICTIONS",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "supplement_sha256": "42b2969005854e680d04baff67192673991233b3197b74a325c792c3556bf713",
+  "source_manifest_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "teacher_lock_sha256": "59fa63b008aab452953da190508fe6d8433e9d78f5575fb039e582045b6a0dac",
+  "equivalence_sha256": "d69ed6b10832e262bb60ac80f6e6a1cb1b3b2ca87bd85abd38bb1adfed134313",
+  "predictor_sha256": "cbb0f4603f292121086cc144e1f51ff303949bb290b434334256435e8d65e292",
+  "model_checkpoints": [
+    {
+      "fold": 0,
+      "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\teacher\\TEACHER_fold0.pt",
+      "sha256": "f67262a363cd199ea037fa13003b2d3f2f69e214ee5bbcd1872fb70e0c00a7ae"
+    },
+    {
+      "fold": 1,
+      "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\teacher\\TEACHER_fold1.pt",
+      "sha256": "a9babf931b26ce724b11c8699c4f8902fb2478563e357b8349c1be8425134696"
+    },
+    {
+      "fold": 2,
+      "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\teacher\\TEACHER_fold2.pt",
+      "sha256": "28dd2b2ce61b3af452a17803b8a6998c1d2ae27deef4b31de37b8bd07f754eeb"
+    },
+    {
+      "fold": 3,
+      "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\teacher\\TEACHER_fold3.pt",
+      "sha256": "94d6e3e94b1e37aef0465c7db0489131e7fa9074569b8289fdb33495fdbbf987"
+    },
+    {
+      "fold": 4,
+      "path": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\teacher\\TEACHER_fold4.pt",
+      "sha256": "6c5d971d8557dc67edd0997af4828c0746bd04a228442c0a8ba2084ffdcf4293"
+    }
+  ],
+  "combination": "Equal five-fold calibrated probability mean",
+  "purpose": "Descriptive PMW comparator on common valid support; not an upper bound, selection candidate or deployed IR model"
+}

@@ -1,0 +1,24 @@
+{
+  "finished": "2026-11-19T01:35:56.423489+00:00",
+  "project_bytes_reclaimed": 8082291642,
+  "project_GiB_reclaimed": 7.527220660820603,
+  "components": {
+    "legacy_libraries_and_arrays": 1364310992,
+    "rebuildable_bytecode": 5439466,
+    "conventional_image_sample": 4224,
+    "LZX_pilot": 2130048,
+    "LZX_image_pass": 6710406912
+  },
+  "removed_rebuildable_bytecode_files": 195,
+  "per_file_content_hashes_verified": true,
+  "C_free_GiB": 65.25542831420898,
+  "F_free_GiB": 31.52752685546875,
+  "receipts": {
+    "SPACE_CLEANUP_20261118.json": "9b779a707e291e2b624edb64c7269c0b60e77e362d7032bb1967b2a022f3f8e6",
+    "LEGACY_IMAGE_COMPRESSION.json": "a42a628047d6dff13cb07251859b3dbb287a407c8028f9e1f553c7ccf6511433",
+    "LZX_SAMPLE.json": "bd3168fbfa3e7295ecdcd65296ea4125c38e243d22de6658689c1f00ab4c46cd",
+    "LEGACY_IMAGE_LZX.json": "ee1c2c8f65b28abb43799e4c38bf3e3b13ecad458bf749cf365de4fab3236e74",
+    "LEGACY_IMAGE_LZX_UNCOMPRESSED_INPUTS.json": "aa02171dd370b9f88ff2418791d51fa422cda4165288c5447c8e473da0816235"
+  },
+  "external_dependencies_added": false
+}

@@ -1,0 +1,50 @@
+{
+  "status": "RELEASED_BY_PRESPECIFIED_PROJECT_RULE",
+  "choice": {
+    "config": "E",
+    "epoch": 40,
+    "tta": "tta",
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "ensemble": "equal probability mean",
+    "candidate_adopted": true,
+    "rule": "All three project adoption gates required; otherwise retain frozen development-selected Bstar"
+  },
+  "models": [
+    {
+      "seed": 2026111201,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111201/MODEL_epoch40.pt",
+      "checkpoint_sha256": "f9b0e42649f6fb3e86cf128091ff19a3725231837cc693a991aa7d3297d7868c",
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2026111211,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111211/MODEL_epoch40.pt",
+      "checkpoint_sha256": "b22cbf44b2b316eef082b0968931b9fe2c321047d13b6d281aa087e86c181ad1",
+      "weight": 0.3333333333333333
+    },
+    {
+      "seed": 2026111221,
+      "checkpoint_relative": "research/research_sprint_20261125_20h/execution/models/E/seed2026111221/MODEL_epoch40.pt",
+      "checkpoint_sha256": "fccc9e6a7aa902d911f357564c53f74fdbdee5acbe8bce8d3840e88465e8a248",
+      "weight": 0.3333333333333333
+    }
+  ],
+  "final_statistics_sha256": "1892b7d4e4986859344c18fcc3ae72df7c46048c79a509307a3060b797eb0650",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "input_contract_sha256": "8042544e9916d06d36f7e4393f13e548d55e7535f16b9e369207b44c7e138103",
+  "inference_code_sha256": "775c1274b00a05361cebcf7bacd4764ac2215d536753d0e7c672bd79996d33b8",
+  "classes": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "input_channels": 22,
+  "output_cell_km": 16,
+  "new_confirmation_reselection": false,
+  "scope": "IR-only inputs plus supplied geometry and storm center; western North Pacific sampled weak stages; satellite-reference agreement on eligible observed support"
+}

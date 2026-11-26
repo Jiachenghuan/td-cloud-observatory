@@ -1,0 +1,114 @@
+{
+  "status": "LOCKED_RESULTS_REPORTING_AUDIT_PASS",
+  "UTC": "2026-11-25T13:07:12.328472+00:00",
+  "final_statistics_sha256": "1892b7d4e4986859344c18fcc3ae72df7c46048c79a509307a3060b797eb0650",
+  "authorization_sha256": "80032eb08c1a2b5139bb2e946c841ef5f5cfc824ee36705dbd8b350786fdd145",
+  "secondary_status": "NO_J_ANALYSIS_NOT_TRIGGERED",
+  "scope": "Arithmetic and reporting audit of authorized frozen results; not independent raw-prediction replay or new hypothesis testing.",
+  "primary": {
+    "candidate": "E40",
+    "comparator": "D40",
+    "G_reduction_percent": 5.753897073563829,
+    "MSE_reduction_percent": 4.37738178993905,
+    "difference": -0.0020132815496322672,
+    "CI95": [
+      -0.0028946931114734956,
+      -0.0011668034046691442
+    ],
+    "p_one_sided": 1.8999981000019e-05,
+    "improved_storms": 28,
+    "adopted": true
+  },
+  "mechanism_Holm": [
+    {
+      "candidate": "D",
+      "comparator": "C",
+      "difference": -0.00045316467314885267,
+      "p_Holm": 0.013604986395013605
+    },
+    {
+      "candidate": "E",
+      "comparator": "D",
+      "difference": -0.0020132815496322672,
+      "p_Holm": 0.000131999868000132
+    },
+    {
+      "candidate": "E",
+      "comparator": "C",
+      "difference": -0.00246644622278112,
+      "p_Holm": 0.00011999988000012
+    },
+    {
+      "candidate": "I",
+      "comparator": "C",
+      "difference": -0.0008395879596561663,
+      "p_Holm": 0.005421994578005422
+    },
+    {
+      "candidate": "E",
+      "comparator": "I",
+      "difference": -0.0016268582631249534,
+      "p_Holm": 0.0031289968710031288
+    }
+  ],
+  "descriptive_tradeoffs": {
+    "cell_MAE_D": 0.07836783350131374,
+    "cell_MAE_E": 0.07901220597518951,
+    "cell_MAE_relative_increase": 0.008222410204372643,
+    "all_four_class_cell_MAE_increased": true,
+    "all_four_class_cell_MSE_decreased": true,
+    "shallow_radial_MAE_D": 0.008250717658056654,
+    "shallow_radial_MAE_E": 0.008369463751866063,
+    "amplitude_error_D": 0.024383834098077536,
+    "amplitude_error_E": 0.022485200366020683,
+    "centered_shape_error_D": 0.030775742755456137,
+    "centered_shape_error_E": 0.029403684837424438
+  },
+  "seed_results": [
+    {
+      "seed": 2026111201,
+      "G_difference": -0.00193114756519505,
+      "MSE_difference": -0.0016057186217528427
+    },
+    {
+      "seed": 2026111211,
+      "G_difference": -0.001991102455307316,
+      "MSE_difference": -0.001763449011593983
+    },
+    {
+      "seed": 2026111221,
+      "G_difference": -0.002101960540334994,
+      "MSE_difference": -0.0015041541162551034
+    }
+  ],
+  "observed_query_G_difference": {
+    "mean_difference": -0.002008987858474669,
+    "CI95": [
+      -0.002890435776350448,
+      -0.001163221423017586
+    ],
+    "replicates": 100000,
+    "seed": 2026112505,
+    "unit": "paired storm",
+    "method": "percentile bootstrap"
+  },
+  "PMW_descriptive": {
+    "common_cells": 44790,
+    "common_passes": 66,
+    "common_storms": 38,
+    "G": {
+      "PMW": 0.01597567452820201,
+      "candidate": 0.03299183234034047,
+      "baseline": 0.03500475295358228
+    }
+  },
+  "reporting_constraints": [
+    "The primary comparator is development-selected D, even though I has lower confirmation G than D. Do not reselect Bstar.",
+    "E-I is a predeclared Holm-family contrast and remains favorable, but teacher architecture/calibration differ; no pure modality causality.",
+    "Cell MAE and all four class cell MAEs increase, while class MSEs decrease. Shallow-class radial MAE increases. Do not claim universal metric improvement.",
+    "Fullcell primary predictions and reference share cells, not identical native query support; observed-query sensitivity agrees.",
+    "No off-swath or 2km truth validation, no ground-truth claim, no PMW upper-bound claim.",
+    "Spatial teacher improvement remains reused-training-OOF exploration; J was not triggered and has no student performance result.",
+    "Intervals condition on fitted models; three seeds are not additional independent storms. The 5% gate is a project adoption threshold."
+  ]
+}

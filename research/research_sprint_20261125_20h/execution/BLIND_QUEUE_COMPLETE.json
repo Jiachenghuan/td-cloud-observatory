@@ -1,0 +1,132 @@
+{
+  "status": "COMPLETE_BLIND_PREDICTIONS",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "input_ready_sha256": "a7552c213fad480b6a42ae3612c6c09230eddcb9e4c5277ffa139516a9ad3c00",
+  "predictor_sha256": "be82107e539cdfd8252b52b3eae9d7584cf006d2a48f63027e8f6bfc5b50f122",
+  "queue_sha256": "3b5da49676cd7b9e68a3a09de1338a753c51929e574e468c4694b94c253d8bf1",
+  "jobs": [
+    {
+      "config": "B0",
+      "seed": 2026111201,
+      "epoch": 160,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\checkpoints\\B0_seed2026111201_epoch160.pt",
+      "checkpoint_sha256": "1e761bdb1f6cd67eee0b9afb687f36af36b25ac65a86b3361e9306110655862e"
+    },
+    {
+      "config": "B0",
+      "seed": 2026111211,
+      "epoch": 160,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\checkpoints\\B0_seed2026111211_epoch160.pt",
+      "checkpoint_sha256": "cf3ad3cccd96d9c8ace4023a02c07f1999541b10c13b16fd553813ae4622a018"
+    },
+    {
+      "config": "B0",
+      "seed": 2026111221,
+      "epoch": 160,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\checkpoints\\B0_seed2026111221_epoch160.pt",
+      "checkpoint_sha256": "d9d1528872f62522f1ad6682f34c163a863a0476f8b671a177c061aedfb1a9f1"
+    },
+    {
+      "config": "C",
+      "seed": 2026111201,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\C\\seed2026111201\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "7c28f25de71e291508b44415461082b30fb9e2d4eeb4bf9ce0e7cb5f7ce60c9e"
+    },
+    {
+      "config": "C",
+      "seed": 2026111211,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\C\\seed2026111211\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "3737965806540095fba02e952ba2d5fbe77481d39c684124470aaf124a9ce5e1"
+    },
+    {
+      "config": "C",
+      "seed": 2026111221,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\C\\seed2026111221\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "7ebe355f17e57121e54b0e54e0a18b09b10ac461440edc07aa7a57f650ed0ba4"
+    },
+    {
+      "config": "D",
+      "seed": 2026111201,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\D\\seed2026111201\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "3c0e6911f77bc5e510bd446ef4cb9881521218555c17b71ed440a4ea219aacc3"
+    },
+    {
+      "config": "D",
+      "seed": 2026111211,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\D\\seed2026111211\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "8a4a368bb54524ae4f1e58554a6408a34fda42b6bf9734d8beb3ba3150698099"
+    },
+    {
+      "config": "D",
+      "seed": 2026111221,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\D\\seed2026111221\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "85203c8fb439277283ffaeb5c775dd62a7743bfbfa71ebfdd0620d26f235352c"
+    },
+    {
+      "config": "E",
+      "seed": 2026111201,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\E\\seed2026111201\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "f9b0e42649f6fb3e86cf128091ff19a3725231837cc693a991aa7d3297d7868c"
+    },
+    {
+      "config": "E",
+      "seed": 2026111211,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\E\\seed2026111211\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "b22cbf44b2b316eef082b0968931b9fe2c321047d13b6d281aa087e86c181ad1"
+    },
+    {
+      "config": "E",
+      "seed": 2026111221,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\E\\seed2026111221\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "fccc9e6a7aa902d911f357564c53f74fdbdee5acbe8bce8d3840e88465e8a248"
+    },
+    {
+      "config": "I",
+      "seed": 2026111201,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\I\\seed2026111201\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "a4c8698a6cce3ee4bb2bb8924e46c8b81070e2a9bb209d9e970b59e12390b5b4"
+    },
+    {
+      "config": "I",
+      "seed": 2026111211,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\I\\seed2026111211\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "23ce7b6e07f332984c817ebb9a9900cc61179e292100a7f593ff5efb1673f449"
+    },
+    {
+      "config": "I",
+      "seed": 2026111221,
+      "epoch": 40,
+      "tta": "tta",
+      "checkpoint": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\research\\research_sprint_20261125_20h\\execution\\models\\I\\seed2026111221\\MODEL_epoch40.pt",
+      "checkpoint_sha256": "b8147b7de7d08c0c56e41340e4036e0b5bdbc21d8ca9b0e5db29b0baee0d1ab0"
+    }
+  ],
+  "new_reference_or_support_read": false,
+  "execution_plan_sha256": "c544504d6a53e642d503c8397499ed31c12b8b74640b028df7660ba8d201410f",
+  "UTC": "2026-11-25T12:42:37Z"
+}

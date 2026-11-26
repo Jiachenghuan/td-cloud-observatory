@@ -1,0 +1,63 @@
+新20h研究：独立分析执行接口
+
+所有路径以项目根目录为当前目录；仅使用CPU，不启动GPU。此目录下统计脚本不获取网络数据。
+Python：research/auto_research/envs/cpu_v1/Scripts/python.exe -B -X utf8
+
+1. 开发集一次选择
+运行 design/select_development.py，默认execution为同轮execution目录。
+要求旧20风暴/35过境 development_bank/READY.json、REFERENCE.npz、ROWS.npz哈希吻合。
+等待全部27预测及sidecar：B0三seed160，C/D/E/I各三seed20和40。
+缺一不可选择；不使用新确认标签。原子写入design/DEVELOPMENT_SELECTION.json。
+顶层baseline/candidate为{config,epoch,tta:'tta'}，seeds为三个固定seed。
+required_confirmation_predictions为去重后的{config,seed,epoch,tta}列表，执行端直接消费。
+至少包含B0三seed160和C/D/E/I三seed40；若选中20则额外包含对应三seed20。
+再次运行仅验证原选择及输入不变，不重选。Float64规范化保存概率后平均三seed，保持原历史G定义。
+
+2. 盲预测文件冻结
+主IR输出：execution/confirmation_predictions/<config>/seed<seed>/PRED_epoch<epoch>.npz。
+数组fine_prob[P,4,260,260]、full_prob[P,4,65,65]、storm/pass_id[P]、class_order=[0,1,2,4]。
+不得为生成此预测读取新参考eligible/support；P顺序严格匹配confirmation_inputs/READY.json。
+附同名json sidecar，状态/模型/input/predictor/预测hash由执行既有接口提供。
+PMW描述性输出：execution/teacher_confirmation_diagnostic/PREDICTIONS.npz；字段probability、feature_valid等，以PMW_DIAGNOSTIC_SUPPLEMENT.json为准。
+PMW的PLAN和READY、3旧pass输入等价证明一并绑定；不进选择池，不加p值。
+在采集结束、主选择和全部需要的IR/PMW预测完成后，运行：
+  design/analyze_confirmation.py --freeze-predictions
+该步骤不读取参考标签或掩膜。写design/CONFIRMATION_PREDICTIONS_LOCK.json。
+PMW若因工程失败确实缺失，锁中明确NOT_AVAILABLE_AT_PREDICTION_FREEZE，不能看到结果后决定取舍。
+
+3. Root单次解封授权
+Root写独立JSON授权收据。统计端不自行生成真实授权。
+必须字段：
+  analysis_authorized: true
+  authorized_by_controller: 01a1ced0-2b64-7093-af9e-fa992e6682ba
+  model_selection_label_exposure_before_prediction_lock: false
+  acquisition_QC_label_access: true或false（真实声明，区别于模型选择暴露）
+  predictions_lock_sha256: design/CONFIRMATION_PREDICTIONS_LOCK.json散列
+  selection_sha256: design/DEVELOPMENT_SELECTION.json散列
+  analysis_implementation_lock_sha256: design/ANALYSIS_IMPLEMENTATION_LOCK.json散列
+  input_ready_sha256: execution/confirmation_inputs/READY.json散列
+  source_manifest_sha256: execution/source/FINAL_MANIFEST.json散列
+  source_plan_sha256: execution/source/PLAN.json散列
+  reference_sha256: Root实际指定的新REFERENCE.npz散列
+只有这些绑定全部一致才会读取reference数组；没有授权甚至不计算reference文件hash。
+参考键Yclasses[N,4]、storm/pass_id/tie[N]、xy[N,2]、query_classes[N,64]、native_id[N,64]。
+实际运行：
+  design/analyze_confirmation.py --reference <新REFERENCE路径> --unseal-receipt <Root收据路径>
+默认输出design/FINAL_STATISTICS.json；禁止改输入覆盖已有结果。
+
+4. 输出及解释
+primary_comparison：选定E−Bstar，storm成对bootstrap95CI、单侧signflip、5%相对G/CI上界<0/MSE≤1.02三门槛。
+signflip N≤24精确枚举，否则固定种子100万次MC并+1校正；p值独立报告，不代替采用门槛。
+机制固定40三seedensemble：D−C、E−D、E−C、I−C、E−I；双侧signflip及Holm5，CI仅描述性。
+policy_table：全5模型固定政策B0原160，其余40；另列主选择用到的20政策。
+policy_evaluations、per_seed_policy_evaluations：逐风暴/逐pass、G/MSE/CE/各类误差、形状/幅度、校准、原生足迹描述性诊断。
+observed_support_diagnostic：严格同已知query算子的次级校验；主fullcell只保证同eligible cell，不伪称同query。
+external_PMW_diagnostic：eligible∩feature_valid共同支持，三个方法同pass/ring；明确覆盖数和排除，不改变IR主评估。
+不得由新确认结果再选checkpoint、seed、候选或新增测试族；PMW不称upperbound。
+
+5. 已验证
+ANALYSIS_TEST_RESULT.json：实际旧20预测全部指标与旧冻结评价器逐项完全一致；成对统计、MSE门槛、5%替换旧.005、无授权拒绝读取等。
+PIPELINE_TEST_RESULT.json：隔离合成27预测选择→15盲预测锁→3场合成确认全链通过；PMW共同支持剔除不影响主支持；预测篡改拒绝。
+测试中的授权和新参考全是design临时目录内合成夹具，不是实际新确认数据。
+TEACHER_DIAGNOSTICS.json：107训练域独立OOF评估和support shift、fit-only归一化重算、校准和熵风险曲线。
+训练域教师结果与Root不调用此评价器的独立重算一致。校准不是保证G改善，低熵曲线显著偏无雨需披露。

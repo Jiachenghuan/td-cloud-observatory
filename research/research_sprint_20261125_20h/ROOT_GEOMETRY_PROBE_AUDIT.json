@@ -1,0 +1,71 @@
+{
+  "status": "PASS_COORDINATE_PROBE_INDEPENDENT_REPLAY_AND_PARTITION_CHECK",
+  "protocol_sha256": "4fca5d5328731177a1bf6079a203a93ed49cc09001ac4798c27e397d10274efd",
+  "result_sha256": "c9fc72a00fccd914b75f35ca5fec78f0d4e6dd2715e7f1e1b48e89cb04a36202",
+  "audit_code_sha256": "5a0b780b9406128f50f7fe6a464e25a9390de81e345277a56d66cd8718be74c6",
+  "independent_metric_code_sha256": "cf0b4b0d6c46d2919f9c21cb4a4a50f3640bc85a4efe5c4bbba43d36f7701017",
+  "same_support_arrays": [
+    "D",
+    "extension",
+    "feature_valid",
+    "teacher_target",
+    "storm",
+    "pass_id",
+    "class_order"
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "fit": 69,
+      "calibration": 18,
+      "heldout": 20,
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "fold": 1,
+      "fit": 68,
+      "calibration": 18,
+      "heldout": 21,
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "fold": 2,
+      "fit": 68,
+      "calibration": 17,
+      "heldout": 22,
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "fold": 3,
+      "fit": 67,
+      "calibration": 17,
+      "heldout": 23,
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "fold": 4,
+      "fit": 68,
+      "calibration": 18,
+      "heldout": 21,
+      "maximum_probability_difference": 0.0
+    }
+  ],
+  "metrics": {
+    "geometry_calibrated": {
+      "G": 0.10619036709786824,
+      "MSE": 0.07094211736739994,
+      "CE": 0.740992192048474,
+      "storms": 107
+    },
+    "formal13_calibrated": {
+      "G": 0.014178190522475542,
+      "MSE": 0.007939899233117354,
+      "CE": 0.272453922432754,
+      "storms": 107
+    }
+  },
+  "design_evaluator_imported": false,
+  "new_confirmation_read": false,
+  "new_fit_performed": false,
+  "primary_or_J_rule_changed": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_SELECTION_FROZEN",
+  "UTC": "2026-11-25T12:36:58.631383+00:00",
+  "process_id": 504580,
+  "expected_predictions": 27,
+  "selection_script_sha256": "a06df9c74da25fe0bf140c7527c970e00d02183b2846169beff723d288ab7660",
+  "watcher_sha256": "52c60107dc49118809ff180e5c6bee185a9fe6df00a30d940fc4ee2d5268947f",
+  "new_confirmation_labels_read": false,
+  "complete_predictions": 27,
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "baseline": {
+    "config": "D",
+    "epoch": 40,
+    "tta": "tta"
+  },
+  "candidate": {
+    "config": "E",
+    "epoch": 40,
+    "tta": "tta"
+  },
+  "development_guard_passed": true
+}

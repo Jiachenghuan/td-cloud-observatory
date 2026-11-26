@@ -1,0 +1,124 @@
+{
+  "purpose": "Portable inference source closure; third-party source provenance retained separately",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.10.0+cu128"
+  },
+  "files": [
+    {
+      "module": "pytorch_retrieve.modules",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\__init__.py",
+      "sha256": "09304afae80e4fde0453024ac3e6728398aa1da9582fe2b4556a03d82de94b8c",
+      "bytes": 261
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "module": "pytorch_retrieve.modules.utils",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\utils.py",
+      "sha256": "5bebff54a9f41bb243672570061da1a8578ae6c8f3f2466251b0e16047d19877",
+      "bytes": 608
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.padding",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\padding.py",
+      "sha256": "1b1b56504242b8668c1843468243babcc6903eaf363f8febcc8b5a04ef3c86e4",
+      "bytes": 6765
+    },
+    {
+      "module": "pytorch_retrieve.modules.normalization",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\normalization.py",
+      "sha256": "99bed974a3d804a4c0010d181f56bcbb8a16f29d476b12a1b307df60e425a8d0",
+      "bytes": 3236
+    },
+    {
+      "module": "pytorch_retrieve.modules.activation",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\activation.py",
+      "sha256": "c0a89b8cc5bc9b1f40844cadfa2a0db94d26a5542b0ec51775be8ccc8fb60a5d",
+      "bytes": 619
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.downsampling",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\downsampling.py",
+      "sha256": "9d648dafd38a4c3d98a03a752c7b8f578424334f5acd1e246c6d4cb6b884feaa",
+      "bytes": 6989
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.projection",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\projection.py",
+      "sha256": "c2df9e35f40f8d4a29489f3d19167f2f84790fb01aaf81471da432f5ce45676b",
+      "bytes": 2035
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.blocks",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\blocks.py",
+      "sha256": "87369a137291ab8b1c4f3d3dcc8c624f4623c6ca992d61d37b0ddc94d26b782d",
+      "bytes": 64903
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.utils",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\utils.py",
+      "sha256": "e7c33097d7626672a8db4d4216068746f6998e26e2f1856f1edaefd83bef2262",
+      "bytes": 2522
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.stages",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\stages.py",
+      "sha256": "c48dd78460bdaf9f02c7a3738df2a723ed0d2042844d9c0b840e78af3aecb870",
+      "bytes": 5161
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.aggregation",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\aggregation.py",
+      "sha256": "529734a04c83489e58372d1123d5254cfb430024f4fd2a2b541da2a97fc99cd8",
+      "bytes": 1931
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.encoders",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\encoders.py",
+      "sha256": "ca8e7bc356b06e011d315c6e38028f7476f5b9508c596b9325b263a18e77f324",
+      "bytes": 31083
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.upsampling",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\upsampling.py",
+      "sha256": "615aaddd1774d75cf3ae8bee9a7d9f00eb2158706231a6e7ce81dadab00f8654",
+      "bytes": 5905
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.decoders",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\decoders.py",
+      "sha256": "29610d073c52153af5ab44e71be670f30b6354abb6fb3a835276b0080130bc11",
+      "bytes": 17705
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.stems",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\stems.py",
+      "sha256": "ee0013cc2f8d9d36717c74999dd991ffe1e6df03c39f28eb73aa4c226864214b",
+      "bytes": 4040
+    },
+    {
+      "module": "pytorch_retrieve.modules.conv.heads",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\prior_code\\runtime\\pytorch_retrieve\\modules\\conv\\heads.py",
+      "sha256": "6a0ad43002747c2c892a77b3a1f7091df8b1bc5f1e8c42b818d9356f5718f2ef",
+      "bytes": 3796
+    },
+    {
+      "module": "gprof_backbone",
+      "path": "research\\problem_research_20261029\\control\\research_v6_10h\\gprof_backbone.py",
+      "sha256": "f0075e42b0e704b901f0ebb5645e22a881f6f1de795d6039f54f8d30ce240b0a",
+      "bytes": 3263
+    },
+    {
+      "module": "shared_model",
+      "path": "research\\final_round_20261112\\execution\\shared_model.py",
+      "sha256": "9cccd6434113ae483ad72423b84162a27d9f6b5957feed50b235b8074b301ddf",
+      "bytes": 5109
+    }
+  ]
+}

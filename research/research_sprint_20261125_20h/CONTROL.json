@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE_SCIENCE_BUILDING_PUBLICATION_AND_VERIFIED_RELEASE",
+  "human_request": "最后一轮更新和研究！在剩余20h内 通过各种方法 最后呈现出完整的项目Project 对结果和Motivation要求顶刊水准！你有极高的自主权 但是不能太过保守的在原地打转。请你拼尽全力",
+  "start_UTC": "2026-11-25T10:03:35Z",
+  "deadline_UTC": "2026-11-26T06:03:35Z",
+  "deadline_Asia_Shanghai": "2026-11-26 14:03:35",
+  "scope": "A new explicitly authorized 20-hour research sprint, building a complete reproducible project and publication-standard motivation, experiments, uncertainty and final claims from real evidence.",
+  "controller": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "roles": {
+    "literature": "01a187d5-507b-7c12-88b3-3350786a308f",
+    "design": "01a187d5-9efa-7773-a342-328d3743965c",
+    "execution": "01a187d5-f808-7562-816d-7efb890d74ac"
+  },
+  "old_round": "research/final_round_20261112 is complete and immutable evidence. Its 20 confirmation storms are now exposed development evidence.",
+  "candidate_direction": "Frozen C/D/E/I comparison of training-only PMW supervision, support redistribution and strong IR self-distillation; E remains fixed primary candidate",
+  "hardware_snapshot": "RTX5070 12GiB usable; all new outputs onC. F readable as historical source only; resource limits enforced by execution.",
+  "work_destination": "New files under this sprint directory and output/research_sprint_20261125_20h on C. Preserve original raw observations, models, prior negative results and locked code.",
+  "compute_owner": "Execution role only, one GPU queue. Controller and design use CPU/read-only diagnostics.",
+  "publication_standard": "Motivation tied to measurable scientific need, nearest-prior comparisons, controlled baselines, storm-independent validation, reproducible artifacts and calibrated claims. Actual result determines performance claims.",
+  "completion_reserve": "Reserve final3 wall hours for independent analysis, figures, report/manuscript, packaging and verification. Avoid a large unfinished matrix at deadline.",
+  "last_updated_UTC": "2026-11-25T13:08:16.444833+00:00",
+  "core_matrix": "C/D/E/I, three paired seeds,40epochs, plus unchangedB0; E primary, B_star selected fromB0/C/D/I on exposed development only",
+  "confirmation": "Target first40 eligible of44 preordered untouched candidates, stop at40/exhaustion/2026-11-25T22:03:35Z; no outcome-dependent stopping",
+  "controller_completed": [
+    "Old20 development bank rebuilt with sourcehash and target reconstruction checks",
+    "Features-only new-confirmation converter bitwise verified on three previous scenes",
+    "Strict OOF IR teacher recovered from15 archived fold predictions with per-storm exclusion proof",
+    "Reference-free inference entry point and exact22channel contract with runnable sample",
+    "Teacher reproduction adapter reran allfive200epochfits; ninepseudoarrays bitwise identical",
+    "Training-only joint55feature probe retained negative result; no student from this 55-feature probe",
+    "Independent portable numerical replay implemented; teacher results matched",
+    "English result-neutral manuscript source and PDF layout proof rendered and inspected",
+    "Training PMW land-center/support audit completed for177passes without reading fresh references",
+    "Independent current-round numerical replay regression passed on actual prior20 predictions and frozen before new references",
+    "Incremental features-only confirmation bank29storms50passes complete",
+    "Release validator prepared with extracted-directory execution and original source/data reads blocked",
+    "Final JSON-only membership and source audit:66 new GPMorbits/984newHSDobjects, no old/cross-storm overlap",
+    "Final38storm/66pass IR-only input bank ready without reference/support arrays",
+    "Independent MonteCarlo+bootstrap checks agree exactly acrossNumPy1.26.4/2.3.5",
+    "All-storm offline radial explorer and separate spatial-reproduction entry prepared",
+    "Geometry-only CPU diagnostic and independent fivefold checkpoint/partition/numerical replay completed"
+  ],
+  "bounded_spatial_exploration": {
+    "authorized": true,
+    "teacher_protocol_sha256": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94",
+    "analysis_protocol_sha256": "2169061d62743cb87e8fa46ec5b6666ce091de94b49f31c0b4d7ebdef82905ce",
+    "maximum_extra_GPU_hours": 2,
+    "core_primary_unchanged": true,
+    "unseal_waits_for_terminal_exploration_decision": true,
+    "J_students_only_if_frozen_trigger": true
+  },
+  "S1_only_CPU_probe": "Authorized once, same13TB-defined support/partitions/200epochs; descriptive only; no student, primary or spatial-trigger change",
+  "confirmation_realized": {
+    "storms": 38,
+    "passes": 66,
+    "metadata_attested_support_cells": 44834,
+    "stop": "All44 frozen candidates exhausted;6 had no eligible source",
+    "actual_intensity_kt": [
+      23,
+      45
+    ],
+    "actual_years": [
+      2016,
+      2022
+    ],
+    "new_reference_evaluation_unsealed": true
+  },
+  "geometry_CPU_probe": "Completed once: fixedxy4612parameter baseline G.1061903671/MSE.0709421174; same partitions/targets/support, independent checkpoint and metric audit passed; no primary or J changes",
+  "development_selection": {
+    "baseline": {
+      "config": "D",
+      "epoch": 40,
+      "tta": "tta"
+    },
+    "candidate": {
+      "config": "E",
+      "epoch": 40,
+      "tta": "tta"
+    },
+    "guard_passed": true,
+    "sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef"
+  },
+  "core_fits_complete": 12,
+  "required_core_blind_predictions": 15,
+  "fresh_reference_evaluation_unsealed": true,
+  "scientific_result": {
+    "storms": 38,
+    "passes": 66,
+    "cells": 44834,
+    "E_G": 0.032976596160941646,
+    "D_G": 0.03498987771057392,
+    "relative_G_reduction": 0.057538970735638295,
+    "MSE_ratio": 0.9562261821006095,
+    "all_adoption_gates_passed": true,
+    "default_model": "E40 three-seed D4 ensemble",
+    "independent_replay_passed": true,
+    "all_five_Holm_comparisons_reported": true,
+    "J_triggered": false
+  },
+  "GPU_training_reproduction": "Full Iseed2026111201 rerun complete but not bitwise; input/code/learning-rate provenance matched, parameter/probability differences quantified; no scientific-equivalence claim",
+  "release_note": "Archive runtime validation is completed after archive hashing and documented by external release receipts."
+}

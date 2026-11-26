@@ -1,0 +1,74 @@
+{
+  "storm": "WP082019",
+  "allocation": "sealed_external_test",
+  "key": "v01r01/final/2019/WP/08/TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149.nc",
+  "requests": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "sha256": "9bc2173140385e4c5fa9209f752cb2e898e2a4d04590183cfb96fb13714edd17"
+    },
+    {
+      "start": 2883584,
+      "end": 3145727,
+      "bytes": 262144,
+      "sha256": "1a50016128adfc8e5e66fff26785bb9aedef463a1c52d47bce77bb2a03e2d252"
+    },
+    {
+      "start": 3932160,
+      "end": 4194303,
+      "bytes": 262144,
+      "sha256": "8c0b7444daddd62e7013b176f079efac94a7cfe2ba51e967a1432fa55eb7b183"
+    },
+    {
+      "start": 2097152,
+      "end": 2359295,
+      "bytes": 262144,
+      "sha256": "37dd619b03ce235a273ebe66e1fd1a438ee0ecd5ecf6113cba119443fe32a7d1"
+    },
+    {
+      "start": 3670016,
+      "end": 3932159,
+      "bytes": 262144,
+      "sha256": "aa3996b194c033242eff3e478f81c9634ca867b593445898922d84c91c8986a8"
+    },
+    {
+      "start": 16777216,
+      "end": 17039359,
+      "bytes": 262144,
+      "sha256": "8581d254e5194f84a1b742ad1a017e09420b4c8d9357f719e1efe50d6c9243cf"
+    },
+    {
+      "start": 17039360,
+      "end": 17301503,
+      "bytes": 262144,
+      "sha256": "b1b53a7a84462a780c01a89be81eadb8f40667da05c3d2a6117f9e62e7708367"
+    },
+    {
+      "start": 17301504,
+      "end": 17563647,
+      "bytes": 262144,
+      "sha256": "21e4e5791540ed887cd7b12a025b4a7089eb1a38f57c80719b9d9b2981aaf659"
+    },
+    {
+      "start": 10223616,
+      "end": 10485759,
+      "bytes": 262144,
+      "sha256": "41c388d94f4942462f642fb3f2128aba71c33a2b67dfa0409ddb06d549106405"
+    }
+  ],
+  "label_datasets_read": [],
+  "metadata": {
+    "wind_kt": 26.0,
+    "development_level": "TD",
+    "overpass_epoch": 1564512709.0,
+    "center_overpass_latlon": [
+      18.25,
+      113.94000244140625
+    ],
+    "radar_availability": 1.0,
+    "IR_availability": 1.0,
+    "eligible_metadata": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "BYTE_EXACT_QUEUE_RESTORED_NO_RUNNING_JOB_CHANGE",
+  "queue_lock_sha256": "7db4d58791c89ea6bc602d214ecc3ee16bd0e6d03c9b29334867d775a98ceb63",
+  "frozen_queue_sha256": "6713d0e07f3841a5efedc1fbdbfd46fc1361c2e9cc8766e94bc0df2b36fad20a",
+  "transient_patch_sha256": "d0b3b8d0cb9dcc583ab84f8b58dcad2e8b55b4de5001c80b81c8ce1c8c3f89da",
+  "scope": "Attempted aggregation-resume idempotence guard after queue had already launched; reverted to loaded frozen bytes. No model or selection math changed.",
+  "resume_rule": "If MODEL_SELECTION_LOCK exists, resume run_queue --phase repeats only; never rerun initial aggregation after nomination. If CV_MATRIX_COMPLETE exists, resume full_fits only.",
+  "gpu_jobs_restarted": false
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "extra_historical_exposed_storms": [
+    "WP022021",
+    "WP092019",
+    "WP202021",
+    "WP202022",
+    "WP212017"
+  ],
+  "all_five_already_excluded": true,
+  "candidate_overlap": [],
+  "candidate_count": 76,
+  "excluded_count": 155,
+  "frozen_candidates_sha256": "5e2093deaa7d2e8ce56e152ee217248a204b03bb7fe23d15074624879fb6effe"
+}

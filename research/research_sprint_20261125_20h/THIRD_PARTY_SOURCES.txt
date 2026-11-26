@@ -1,0 +1,15 @@
+Third-party scientific and software sources
+
+The four-class,22-channel task adaptation is defined in the project-specific shared_model.py and gprof_backbone.py. It uses the GPROF-IR architecture configuration at commit289331776e33ce12ff423e2ff25acaf3ec101913 and the convolution components distributed in pytorch_retrieve0.1.6. It does not use published GPROF-IR pretrained retrieval weights or claim reproduction of published rain-rate scores.
+
+GPROF-IR upstream: https://github.com/simonpf/gprof_ir
+Configuration receipt: research/problem_research_20261029/control/research_v6_10h/prior_code/SOURCE_RECEIPT.json
+The pinned pyproject declares a license file namedMIT. That full file was not recovered in the inspected source snapshot; prior attempts and their HTTP failures are retained in LICENSE_SOURCE_RECEIPT.json. The current repository-root inspection did not expose a separate license file.
+
+PyTorch Retrieve upstream: https://github.com/simonpf/pytorch_retrieve
+The verified0.1.6wheel SHA256 is5fe4cce8ed7ef8f980cabf70a04fe05e0b5bf3f1803622735e6f76b452103ae4.
+Its original package metadata declaresBSD-3-Clause. The full original metadata is preserved as PYTORCH_RETRIEVE_METADATA.txt; no separate license-text member was found in that wheel. Imported code file hashes are listed in INFERENCE_CODE_DEPENDENCIES.json.
+
+TC PRIMED and NOAA Himawari original observations retain their source identity, version, object identifiers and acquisition receipts. This project does not assign a new license to those observations or imply that the project owns them.
+
+The accompanying archive is a local research delivery. These factual source records do not assert a single license for all included third-party components, do not imply public redistribution approval, and do not claim that the project has already been publicly deposited. No external publication or messaging was performed as part of packaging.

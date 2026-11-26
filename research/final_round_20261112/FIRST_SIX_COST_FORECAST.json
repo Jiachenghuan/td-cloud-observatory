@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-11-18T10:16:44.649731+00:00",
+  "source": "First complete fold in each configuration, fixed five-fold batch counts, full cohort batch count; old interruption charged.",
+  "completed_development_fold0": {
+    "B0": {
+      "train": 2120.2019120994955,
+      "predict": 32.5118436999619
+    },
+    "S": {
+      "train": 2086.089867400937,
+      "predict": 25.15414849948138
+    },
+    "P": {
+      "train": 2144.49616789585,
+      "predict": 26.217117300257087
+    },
+    "F": {
+      "train": 2054.9099622983485,
+      "predict": 33.69740220019594
+    },
+    "O": {
+      "train": 2363.7984128994867,
+      "predict": 27.725751999765635
+    },
+    "L": {
+      "train": 2259.1026000026613,
+      "predict": 31.782672699540854
+    }
+  },
+  "batch_counts_training": [
+    71,
+    71,
+    71,
+    71,
+    71
+  ],
+  "batch_counts_validation": [
+    18,
+    18,
+    18,
+    18,
+    18
+  ],
+  "full_batch_count": 89,
+  "old_attempt_GPU_s": 598.2190922982991,
+  "projection": [
+    {
+      "baseline": "B0",
+      "candidate": "F",
+      "cv_GPU_h": 30.122680693877758,
+      "full_train_GPU_h": 7.444112745516157,
+      "charged_h_before_confirmation_inference": 37.732965409476776
+    },
+    {
+      "baseline": "B0",
+      "candidate": "O",
+      "cv_GPU_h": 30.96411625054639,
+      "full_train_GPU_h": 7.6592228558721915,
+      "charged_h_before_confirmation_inference": 38.78951107650145
+    },
+    {
+      "baseline": "S",
+      "candidate": "F",
+      "cv_GPU_h": 30.007486971935982,
+      "full_train_GPU_h": 7.420357096234688,
+      "charged_h_before_confirmation_inference": 37.594016038253535
+    },
+    {
+      "baseline": "S",
+      "candidate": "O",
+      "cv_GPU_h": 30.848922528604614,
+      "full_train_GPU_h": 7.6354672065907225,
+      "charged_h_before_confirmation_inference": 38.6505617052782
+    },
+    {
+      "baseline": "P",
+      "candidate": "F",
+      "cv_GPU_h": 30.172679386646227,
+      "full_train_GPU_h": 7.46103128046041,
+      "charged_h_before_confirmation_inference": 37.7998826371895
+    },
+    {
+      "baseline": "P",
+      "candidate": "O",
+      "cv_GPU_h": 31.014114943314862,
+      "full_train_GPU_h": 7.676141390816444,
+      "charged_h_before_confirmation_inference": 38.85642830421417
+    },
+    {
+      "baseline": "L",
+      "candidate": "F",
+      "cv_GPU_h": 30.50649046305205,
+      "full_train_GPU_h": 7.54084327152071,
+      "charged_h_before_confirmation_inference": 38.213505704655624
+    },
+    {
+      "baseline": "L",
+      "candidate": "O",
+      "cv_GPU_h": 31.34792601972068,
+      "full_train_GPU_h": 7.755953381876744,
+      "charged_h_before_confirmation_inference": 39.27005137168029
+    }
+  ],
+  "scope": "Forecast only. Excludes final confirmation inference and non-GPU I/O. Runtime variation, order of processes, storage and device load affect totals. No winner selected or protocol changed."
+}

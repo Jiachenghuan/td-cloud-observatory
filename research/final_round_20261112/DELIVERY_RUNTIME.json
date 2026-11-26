@@ -1,0 +1,11 @@
+{
+  "scope": "Plot generation and headless artifact QA only; never replace training environments",
+  "discovered_bundle": "26.1110.11613",
+  "node": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1110-973-0_26.1110.973.0_x64__3k8sg7r9htsxt/dependencies/node/bin/node.exe",
+  "node_packages": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1110-973-0_26.1110.973.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules",
+  "figure_python": "research/auto_research/envs/cpu_v1/Scripts/python.exe",
+  "figure_extra_sys_path": "research/problem_research_20261029/design/research_v6_10h/catboost_deps",
+  "verified_figure_versions": {"Python": "3.12.14", "matplotlib": "3.11.2", "numpy": "2.3.5", "Pillow": "13.0.0"},
+  "Chinese_font": "C:/Windows/Fonts/msyh.ttc",
+  "note": "GPU training .venv-sam31 does not contain matplotlib or Playwright. Existing figure deps import successfully in CPU environment; do not install/change packages in active training env. Re-locate bundled runtime if app updates."
+}

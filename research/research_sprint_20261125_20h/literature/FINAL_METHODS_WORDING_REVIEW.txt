@@ -1,0 +1,34 @@
+Required wording corrections — current methods and exploration template
+
+Read-only sources:
+manuscript_text.py SHA256 1b3210443536d88f01882565720280ada2d62b699b34ccfc6639d7f4dba96a12
+exploration_report.py SHA256 092375e4c009cd735719aa1e3df34776d694646b3898839042a2bce359da5341
+design/SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json, spatial_residual_v1.
+No result files, confirmation references, or new literature were opened. Line numbers refer to these snapshots. Root files were not edited.
+
+1. exploration_report.py lines 46–49: distinguish an unevaluated scientific gate from a failed gate.
+Current English: "The prespecified conditions did not trigger J. No J student was trained and no hypothetical confirmation score is imputed."
+Current Chinese: "事前条件没有触发 J；没有训练 J 学生，也没有填入任何假想的新确认分数。"
+These sentences also execute when scientific_trigger_evaluated is false after an incomplete teacher run. The protocol explicitly distinguishes operational failure from a false scientific trigger.
+Required branch-specific text:
+If scientific_trigger_evaluated is false:
+"J was not initiated because the bounded teacher run did not complete; the scientific trigger conditions were not evaluated. No J confirmation score is imputed."
+"因有界教师运行未完成，未启动 J；科学触发条件未被评价，未填入任何 J 确认分数。"
+If scientific_trigger_evaluated is true and trigger_J is false:
+"At least one prespecified scientific trigger condition was not met, so J was not initiated. No J confirmation score is imputed."
+"至少一项事前科学触发条件未满足，因此未启动 J，未填入任何 J 确认分数。"
+Preserve the earlier operational-failure status/reason. Do not collapse that status into a scientific null result.
+
+2. exploration_report.py lines 30 and 32: disclose both operands of the development trigger.
+Current text reports whether the development gate was met, followed only by E G and B* G. However the frozen gate is E G >= B* G OR failure of E's development MSE guard. It can correctly be met even when E has lower G, making the current explanation incomplete.
+Replace the development-trigger sentence with this structure, using the frozen DEVELOPMENT_SELECTION.json guard Boolean rather than recomputing it:
+"The development trigger was {met/not met}: frozen E G was {E_G} versus {Bstar_G}, and the frozen E development MSE guard was {passed/failed}. The trigger requires either E G >= B* G or failure of that guard."
+Chinese equivalent:
+"开发触发门槛{通过/未通过}：冻结 E 的 G={E_G}，B* 的 G={Bstar_G}，且 E 的冻结开发 MSE 门槛{通过/未通过}。触发规则为 E G≥B* G 或该 MSE 门槛未通过。"
+The methods paragraph already states the correct rule; this correction aligns the generated explanation with it.
+
+3. exploration_report.py line 41: remove the ambiguous independence wording.
+Current: "J 是独立探索，不加入强参照池，不替换固定主候选 E。"
+Replace with:
+"J 是单独报告的次级探索，不加入强参照池，也不替换固定主候选 E；它使用相同的新确认风暴，不构成额外独立确认队列。"
+This distinguishes separate reporting from statistical independence. Preserve the existing later statement that original-107 OOF architecture diagnostics are reused exploratory evidence.

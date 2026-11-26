@@ -1,0 +1,49 @@
+{
+  "status": "READY",
+  "storm": "WP062018",
+  "allocation": "sealed_external_test",
+  "candidate_rank": 105,
+  "passes": [
+    {
+      "status": "READY",
+      "storm": "WP062018",
+      "pass_id": "TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417",
+      "allocation": "sealed_external_test",
+      "candidate_rank": 105,
+      "input_file": "passes\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.npz",
+      "input_sha256": "85d94742b1db6d4d73794cc9102d818f1af9f92bef87c6804f1df714a77f2f6c",
+      "source_receipt": "input_scenes\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.json",
+      "sealed_label_file": "sealed_external_test\\labels\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.npz",
+      "sealed_label_sha256": "07a1b3334d09e3f3347b0cda26f664df46987ea516664309c9988f7a69602a90",
+      "raw_reference_file": "sealed_external_test\\raw_GMI\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.nc",
+      "raw_reference_sha256": "80c6015101e3d3c6dda4273bf417a5922e9af5939f8d92c04e0cbcfd8030d641",
+      "rows": 747,
+      "retained_support_ratio": 1.0,
+      "orbit": 24341,
+      "overpass_epoch": 1528701857.0,
+      "metadata": {
+        "wind_kt": 45.0,
+        "development_level": "TS",
+        "overpass_epoch": 1528701857.0,
+        "center_overpass_latlon": [
+          33.369998931884766,
+          142.13999938964844
+        ],
+        "radar_availability": 1.0,
+        "IR_availability": 1.0,
+        "eligible_metadata": true
+      },
+      "source_nominal_UTC": [
+        "2018-06-11T07:00:00+00:00",
+        "2018-06-11T07:10:00+00:00",
+        "2018-06-11T07:20:00+00:00"
+      ],
+      "class_statistics_disclosed": false,
+      "input_sealed_before_label_read": true,
+      "reference_rule": "Known classes0/1/2/4; <=4km nearest; all4 current clocks within900s; >=52/64 joint points, >=100cells, retention>=.8",
+      "label_read_purpose": "Mechanical fixed support pairing and sealing, no model/outcome selection",
+      "parallax_corrected": false
+    }
+  ],
+  "issues": []
+}

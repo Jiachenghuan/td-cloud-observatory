@@ -1,0 +1,68 @@
+{
+  "status": "FINAL_RETAINED_BASELINE_MODEL_FILES_IDENTIFIED",
+  "UTC": "2026-11-19T20:30:56.792223+00:00",
+  "choice": {
+    "config": "B0",
+    "epoch": 160,
+    "tta": "tta",
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "ensemble": "equal probability mean",
+    "candidate_adopted": false,
+    "rule": "Adopt candidate only when all prespecified practical gates pass; otherwise retain development-selected stronger B_star"
+  },
+  "models": [
+    {
+      "seed": 2026111201,
+      "weight": 0.3333333333333333,
+      "checkpoint": "F:\\CodexScratch\\random_signal_final_round_20261112\\models\\B0\\seed2026111201\\full\\MODEL_epoch160.pt",
+      "checkpoint_sha256": "1e761bdb1f6cd67eee0b9afb687f36af36b25ac65a86b3361e9306110655862e",
+      "full_result_sha256": "c9987b7522446581214d911b122f99f2d9a5dc4bbe15d23b68e7bf73d0596014",
+      "training_passes": 177,
+      "training_storms": 107
+    },
+    {
+      "seed": 2026111211,
+      "weight": 0.3333333333333333,
+      "checkpoint": "F:\\CodexScratch\\random_signal_final_round_20261112\\models\\B0\\seed2026111211\\full\\MODEL_epoch160.pt",
+      "checkpoint_sha256": "cf3ad3cccd96d9c8ace4023a02c07f1999541b10c13b16fd553813ae4622a018",
+      "full_result_sha256": "e5c5f66eaf71cc092b86e20be5dcc657a08c7b77a3ed71cbb73bdc5fe4b24b96",
+      "training_passes": 177,
+      "training_storms": 107
+    },
+    {
+      "seed": 2026111221,
+      "weight": 0.3333333333333333,
+      "checkpoint": "F:\\CodexScratch\\random_signal_final_round_20261112\\models\\B0\\seed2026111221\\full\\MODEL_epoch160.pt",
+      "checkpoint_sha256": "d9d1528872f62522f1ad6682f34c163a863a0476f8b671a177c061aedfb1a9f1",
+      "full_result_sha256": "ace3b10711c0d5f6834e3ecc847f32c14f67a3cdbafdf0a95334a2b10991b89b",
+      "training_passes": 177,
+      "training_storms": 107
+    }
+  ],
+  "input_channels": 22,
+  "fine_grid_shape": [
+    260,
+    260
+  ],
+  "full_cell_grid_shape": [
+    65,
+    65
+  ],
+  "class_order": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "combination_order": "For each seed use the frozen D4 probability TTA, then average probabilities equally across the three seeds; do not average logits or choose a seed after confirmation.",
+  "model_selection_sha256": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+  "confirmation_predictions_lock_sha256": "b624f34f2fbdefd4edd97f9de814c898d2ac0980a2cc3bec38969e0bcf0cad47",
+  "final_statistics_sha256": "10e950da843babc423c56b167fd9ebd75b2ca15f4814643c4bb04d7ae937de35",
+  "final_adjudication_sha256": "7065ea10e3cacb8855b466f791c9132a2c5bd794d2b1d3df45f43f88f0a0f29f",
+  "confirmation_used_to_refit_or_reselect": false,
+  "scope": "File and provenance index for the frozen fallback decision. No new training, inference, tuning, or validation was performed to create this index."
+}

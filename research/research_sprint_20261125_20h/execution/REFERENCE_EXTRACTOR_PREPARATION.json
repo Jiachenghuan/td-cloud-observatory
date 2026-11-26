@@ -1,0 +1,7 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "script_sha256": "9bc7a96d401083b9d83b48c93a1609aa333ea8b38d6a1c0733f7f1525fb28d38",
+  "grid_operator_sha256": "5e61c12c13ecbea6312c0f111ad9dfad89209d76f9917123175c7cf64507b5a4",
+  "fresh_labels_or_reference_opened": false,
+  "checks": "AST syntax check only; extraction algorithm copied from frozen prior operator; awaiting controller hash-bound extraction authorization"
+}

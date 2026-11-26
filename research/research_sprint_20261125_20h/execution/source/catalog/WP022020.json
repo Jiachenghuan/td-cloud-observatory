@@ -1,0 +1,59 @@
+{
+  "year": 2020,
+  "ATCF_ID": "WP022020",
+  "prefix": "v01r01/final/2020/WP/02/",
+  "hash": "e9381d7a4fc033bc3d532c0edd7630f27aa3e429a700696730d991c911e03d05",
+  "original_rank_1based": 198,
+  "new_candidate_index": 123,
+  "v6_candidate_rank": 76,
+  "allocation": "sealed_external_test",
+  "final_round_rank": 44,
+  "sprint_rank": 12,
+  "files": [
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035659_20200607220406.nc",
+      "bytes": 15395422,
+      "UTC": "20200607220406",
+      "ETag": "\"7a9b10f2e7cd22b44a67d39d2525462f-2\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035683_20200609102605.nc",
+      "bytes": 18994388,
+      "UTC": "20200609102605",
+      "ETag": "\"3774bfa78cfb3dd5959be811b75e27a8-3\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035690_20200609215352.nc",
+      "bytes": 19423083,
+      "UTC": "20200609215352",
+      "ETag": "\"0be7d5956baca0ec3461955934c154a3-3\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035714_20200611101725.nc",
+      "bytes": 19769106,
+      "UTC": "20200611101725",
+      "ETag": "\"68c33e5c8842631c99bf101e4144a4c9-3\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.nc",
+      "bytes": 21776410,
+      "UTC": "20200611214227",
+      "ETag": "\"0fb6d568a6ec806fd1c0fc5f3d426743-3\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.nc",
+      "bytes": 17694756,
+      "UTC": "20200613213102",
+      "ETag": "\"a981bbfc5c8f038b5421fcf46292d5f1-3\""
+    },
+    {
+      "key": "v01r01/final/2020/WP/02/TCPRIMED_v01r01-final_WP022020_GMI_GPM_035761_20200614105108.nc",
+      "bytes": 20565163,
+      "UTC": "20200614105108",
+      "ETag": "\"2ad709a15e0cea44c3db08213bce62f8-3\""
+    }
+  ],
+  "catalog_URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/?list-type=2&prefix=v01r01%2Ffinal%2F2020%2FWP%2F02%2F&max-keys=1000",
+  "listing_sha256": "5012499eeba6193dbd65f6187742ddf8d00ec553b167b4fbe74e3319cb3f4402",
+  "class_statistics": "NOT_READ"
+}

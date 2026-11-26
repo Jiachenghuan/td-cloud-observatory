@@ -1,67 +1,71 @@
-# 云迹：热带低压检测、勾画与发展预测
+# 从候选定位到降水组织：可复现研究项目
 
-此仓库保存截至真值重建之前的研究代码、选定权重、冻结的逐图预测与评价结果。主线是在红外序列上输出最多 5 个候选框，用 SAM 3.1 勾画区域，再用 DINOv3 判断候选目标未来 24 小时是否发展。请先阅读[工程方案](runs/pre_reconstruction/PROJECT_GUIDE.md)和[结果报告](runs/pre_reconstruction/README.md)。[单文件结果页](exports/云迹_完整离线版_v2.html)可以直接打开。
+本次研究检验训练期微波教师与扩展监督，能否改善部署期仅使用红外与几何信息的降水类型组成估计。训练集为 107 个风暴，开发集为 20 个已暴露风暴，独立确认集为 38 个风暴、66 次过境。最终采用 E / epoch 40 / 三种子等权概率平均。
 
-## 仓库内容与体积
+## 阅读与汇报
 
-- `baseline/`、`scripts/`、`tests/`：项目源代码与检验脚本。
-- `runs/`：锁定配置、最优 checkpoint、逐图预测与报告。训练中间轮次和缓存不在仓库内。
-- `weights/`：DINOv3 预训练与微调骨干、DINOv2、YOLOE/YOLO26 等选定权重；大文件用 Git LFS。Meta DINOv3 的授权文件随权重保存。
-- `artifacts/manifest.json`、标签与一个 2025 年样本：数据结构、分组与运行验收。完整 6 小时序列需单独从原工作区取得，文件校验表见 `data/sequence_sha256.json`。
-- 官方 **SAM 3.1 权重不在 GitHub 内**：单文件 3,502,755,717 字节，已超过 3GB 上限。项目成员须分别获得[官方模型访问权限](https://huggingface.co/facebook/sam3.1)，按[固定版本下载与校验](SAM31_SETUP.md)。项目没有提供替代权重来改变已报告的实验。
+- [正文与补充材料合并 PDF（13 页）](docs/research_20261126/IEEE_Research_Paper_Combined.pdf)
+- [中文交互报告](docs/research_20261126/统一项目研究报告.html)（下载到本地浏览器打开）
+- [可编辑 LaTeX 源码包](docs/research_20261126/IEEE_LaTeX_Source.zip)
+- [方法与结果图](docs/research_20261126/latex/figures) / [数值表格](docs/research_20261126/latex/tables)
+- [完整研究使用说明](research/research_sprint_20261125_20h/PROJECT_GUIDE.txt)
+- [冻结统计](research/research_sprint_20261125_20h/design/FINAL_STATISTICS.json)
+- [采用模型清单](research/research_sprint_20261125_20h/execution/ADOPTED_MODEL_MANIFEST.json)
 
-仓库中的文件和完整的数据、预训练权重分别承担不同作用：仓库可直接复算已冻结预测的指标、运行样本推理；要从头训练并复现全部 2016–2025 年实验，必须取得完整原始数据。不能把单个样本的运行验收当成全量实验复现。
+## 获取完整复现内容
 
-## 1. 克隆与安装
+Git 仓库保留可审阅的源码、配置、统计和论文。数据、教师与学生权重、全部冻结预测及参考随对应 Release 发布。两份分卷总计 3,477,569,074 字节，还原后原研究包约 5.26 GiB；另需空间存放下载缓存与 Python 环境。
 
-推荐 Windows、NVIDIA RTX 5070 12GB、Python 3.11 和 Git LFS。依次运行：
-
-```powershell
-git lfs install
-git clone https://github.com/Jiachenghuan/td-cloud-observatory.git cloud-observatory
-cd cloud-observatory
-git lfs pull
-py -3.11 -m venv .venv
-.venv/Scripts/python.exe -m pip install --upgrade pip
-.venv/Scripts/python.exe -m pip install -r requirements-lock.txt
-.venv/Scripts/python.exe -m scripts.verify_release
-```
-
-`requirements-lock.txt` 固定主环境 Python 包版本，并指向官方 CUDA 12.8 wheel 源。其他 GPU 驱动/系统配置应与 PyTorch CUDA 12.8 兼容。Python 3.12 的独立 SAM 环境按 `SAM31_SETUP.md` 安装，只在实际勾画时需要。
-
-## 2. 运行随仓库样本
+使用 Python **3.12**。当前研究的下载与还原仅依赖 Python 标准库。旧版检测项目使用 Git LFS；只复现当前研究时，可跳过旧权重自动下载：
 
 ```powershell
-.venv/Scripts/python.exe -m baseline.pipeline_run --recipe runs/pre_reconstruction/locked_pipeline.json --sequence data/Multiple_frames_6h/test/images/NWP2501_WUTIP_0_2025061012_13_15.0_114.2.npy --output reproduction_output/yoloe_sample.json
-.venv/Scripts/python.exe -m baseline.pipeline_run --recipe runs/pre_reconstruction/fusion_pipeline.json --sequence data/Multiple_frames_6h/test/images/NWP2501_WUTIP_0_2025061012_13_15.0_114.2.npy --output reproduction_output/fusion_sample.json
+# PowerShell；Linux/macOS 可用 GIT_LFS_SKIP_SMUDGE=1 git clone ...
+$env:GIT_LFS_SKIP_SMUDGE = '1'
+git clone https://github.com/Jiachenghuan/td-cloud-observatory.git
+cd td-cloud-observatory
+Remove-Item Env:GIT_LFS_SKIP_SMUDGE
+
+# 下载 Release 分卷、逐项校验并还原到新目录
+python scripts/restore_research_release.py
 ```
 
-先运行 `scripts.verify_release` 检查权重哈希。输出路径不可已存在；两条命令都只使用输入的 7 帧像素。加入 `--mode balanced` 可切换到验证集选定的平衡阈值；加入 `--with-sam` 才会调用已另行安装的官方 SAM 3.1。
+仓库若为私有，需要被授予仓库访问权限；先执行 `gh auth login`，再使用 `python scripts/restore_research_release.py --use-gh`。也可以手动下载 [research-2026-11-26 Release](https://github.com/Jiachenghuan/td-cloud-observatory/releases/tag/research-2026-11-26) 的两个分卷，使用 `--assets-dir 分卷所在目录` 离线还原。分卷无需自行改名或解压。
 
-## 3. 复算冻结评价
+还原入口校验每个分卷、完整 ZIP、清单及 **10,978 个归档成员**的 SHA-256，拒绝覆盖已有目标目录。最新论文同时复制到还原项目的 `output/ieee_revision_20261126_v2/`。研究包中保留的原论文稿和新写作版具有独立版本身份。
 
-仓库中包括验证集与测试集逐图检测、发展评分、锁定阈值和真值清单。无需原始图像即可复算这些既有结果：
+## 安装与验证
+
+以下命令在仓库根目录运行。Windows 用 `py -3.12` 创建环境；Linux/macOS 用 `python3.12`，并相应使用 `.venv-research/bin/python`。
 
 ```powershell
-.venv/Scripts/python.exe -m baseline.audit_fusion_comparison --output reproduction_output/fusion_comparison_audit.json
-.venv/Scripts/python.exe -m unittest discover -s tests -p test_teacher_comparison.py
+py -3.12 -m venv .venv-research
+& .venv-research/Scripts/python.exe -m pip install --upgrade pip
+& .venv-research/Scripts/python.exe -m pip install -r reproduced_project/Project/research/research_sprint_20261125_20h/requirements-research.txt
+
+& .venv-research/Scripts/python.exe -B scripts/verify_research_release.py --project reproduced_project/Project --output release_checks/first_run
 ```
 
-主结果：DINO 融合 v1 验证/测试 AP50 为 50.49%/51.37%，Top-5 召回为 87.50%/82.26%；YOLOE 为 33.87%/40.10%，74.04%/85.48%。同一微调预测头、验证集锁定的平衡模式下，融合 v1 的完整流程 F1 为 0.4257/0.3849，YOLOE 为 0.3944/0.3373。测试集已被多次查看，不能视为新的盲测。老师的 DINO 表格数据划分和 AP 实现未知，仅可作外部数字参考。
+验证包含：全部冻结模型清单、确认集统计、教师统计、空间探索统计、学生/教师/空间教师训练依赖，以及真实样例 CPU 推理。输出写入新目录，每项日志和最终 `VERIFICATION.json` 均保留。参考数值环境为 Python 3.12.14、NumPy 1.26.4、PyTorch 2.10.0；原 GPU 实验为 CUDA 12.8。跨设备浮点结果可能有差异，CPU 样例校验使用绝对容差 2e-6。
 
-## 4. 完整数据与从头复现
+## 实际推理与重新训练
 
-从原项目工作区取得 `data/Multiple_frames_6h/{train,val,test}/images/*.npy`，放到同名目录。文件是 float32 `[T,T−1,…,T−6]`、形状 `(7,640,640)`；标注与分组索引已保存于仓库。复制后验证：
+进入 `reproduced_project/Project` 后，用安装好依赖的 Python 执行：
 
-```powershell
-.venv/Scripts/python.exe -m scripts.verify_dataset --full
+```text
+python research/research_sprint_20261125_20h/infer_project.py --input research/research_sprint_20261125_20h/sample/sample_ir_input.npz --output reproductions/my_demo/prediction.npz --device cpu
+python research/research_sprint_20261125_20h/replay_project.py
+python research/research_sprint_20261125_20h/reproduce_training.py --stage student --config E --seed 2026111201
+python research/research_sprint_20261125_20h/reproduce_training.py --stage teacher
 ```
 
-校验会按 `data/sequence_sha256.json` 逐个检查文件大小、SHA-256 和序列形状，并核对数据 manifest。验证通过后，可按[逐阶段命令](runs/pre_reconstruction/PLAN.md)从原数据重新训练检测和预测模型；SAM 3.1 按官方权重单独运行。数据原工作区包含约 39GB 的多种派生视图，仅 6 小时序列就约 12.4GB，无法无损纳入 3GB 仓库。若成员没有原工作区的数据访问权，需要项目负责人通过既有资料库单独提供数据；仓库不会声称能从公开链接自动下载这份数据。
+训练入口默认核验数据并打印计划；加 `--run` 启动实际训练。学生续训从随包提供的 B0 权重开始，教师从随包输入特征开始。实际 GPU 训练按本机驱动安装合适的 PyTorch 构建。所有训练输出进入新的 `reproductions` 目录，原实验文件不被覆盖。输入须符合 [22 通道规范](research/research_sprint_20261125_20h/FEATURE_CONTRACT.json)。
 
-## 可追溯性
+本轮曾真实重跑一个学生配置的完整 40 epochs，并量化了与原模型的差异；教师重跑的九个伪标签数组逐位一致。详情见 [研究使用说明](research/research_sprint_20261125_20h/PROJECT_GUIDE.txt) 与随包复现收据。此次发行验证重新运行复算和推理，不重新训练整个实验矩阵。
 
-- `RELEASE_FILES.json` 列出仓库文件及字节数；`scripts.verify_release` 核对所有随仓库发布的关键权重与锁定 recipe。
-- 原实验保存的配置中有当时机器的绝对路径。推理入口会按 SHA-256 找到克隆目录内的同一份 DINOv3 骨干，避免路径变化造成误加载。
-- 官方 SAM 3.1 checkpoint 固定 SHA-256：`0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6`；请由每位成员自行在官方页面授权下载。
-- 项目尚未进行真值重建；SAM 的非空率不能作为分割准确率。
+## 范围与来源
+
+本次 Release 覆盖当前论文的冻结训练输入、初始与最终权重、教师、对照、确认预测、参考、统计和代码，可独立执行上述流程。原始卫星观测的全部缓存、历史上游预训练和所有早期研究工作区不在本次重建范围；来源清单、处理代码与边界随包保留。当前还原流程不依赖作者电脑的 F 盘目录联接。
+
+早期检测、勾画与发展预测阶段继续保留，阅读 [早期版本说明](README_BASELINE.md)。其完整课程数据和授权 SAM 权重仍按原说明单独获取，不将它们表述为当前 Release 已包含的数据。
+
+第三方模型、代码、数据各自沿用来源许可与使用条件，详见 [第三方来源](research/research_sprint_20261125_20h/THIRD_PARTY_SOURCES.txt) 和 [历史第三方说明](THIRD_PARTY_NOTICES.md)。

@@ -1,0 +1,14 @@
+{
+  "status": "FIXED_BEFORE_FRESH_CONFIRMATION_OUTCOMES",
+  "purpose": "Publication figures and offline project report; no outcome-based example selection",
+  "figures": [
+    {"id": "F1", "content": "Observation support and C/D/E/I controlled study design", "data": "Verified training support counts and final actual confirmation count; schematic swaths labeled as schematic"},
+    {"id": "F2", "content": "Primary E minus frozen comparator effect with paired-storm interval, full model table and individual-storm differences", "data": "Locked confirmation statistics; annotate actual N, primary choice and adoption gates"},
+    {"id": "F3", "content": "Five fixed common40epoch mechanism contrasts with intervals and Holm-adjusted p-values", "data": "D-C, E-D, E-C, I-C, E-I; display all regardless sign"},
+    {"id": "F4", "content": "Teacher held-out reliability and support shift, including the descriptive fresh PMW comparator if complete", "data": "Measured training-only OOF diagnostics plus prespecified fresh common-support diagnostic; no off-swath accuracy claim"},
+    {"id": "F5", "content": "Fixed storm scenes and reference-supported precipitation organization", "case_rule": "Sort final confirmation storm IDs lexicographically; select first, middle index floor(N/2), and last; earliest eligible pass within each selected storm. No selection using model errors or class fractions.", "panels": "Current B13 brightness temperature, radar-derived convective composition, frozen comparator, E, and PMW diagnostic if available; use common evaluation support for accuracy panels, identify unverified areas explicitly.", "scales": "Class composition0to1 with common scale; error panels use a shared symmetric scale; IR physical units kelvin. Spatial axes in km."}
+  ],
+  "additional_diagnostics": "Class-specific error, centered radial shape versus amplitude, calibration and seed variability are descriptive; their figures cannot silently replace the primary endpoint.",
+  "rendering": "Standard scientific plotting tools, retained source and numerical inputs, PNG/PDF/SVG as appropriate. Inspect rendered figures before delivery.",
+  "incomplete_data": "A target count is not an observed count. Final figures must be regenerated using actual completed cohort and final statistics. No simulated outcomes or placeholder scores."
+}

@@ -1,0 +1,23 @@
+{
+  "bundle": "26.1123.11515",
+  "node": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/bin/node.exe",
+  "node_packages": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules",
+  "pdf_python": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+  "pdf_versions": {
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "Pillow": "13.0.0"
+  },
+  "figure_python": "research/auto_research/envs/cpu_v1/Scripts/python.exe",
+  "figure_extra_sys_path": "research/problem_research_20261029/design/research_v6_10h/catboost_deps",
+  "figure_versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  },
+  "fonts": {
+    "English": "C:/Windows/Fonts/times.ttf",
+    "Chinese": "C:/Windows/Fonts/msyh.ttc"
+  },
+  "scope": "Artifact production only; do not alter active GPU environment"
+}

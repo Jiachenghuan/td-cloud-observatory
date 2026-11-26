@@ -1,0 +1,28 @@
+{
+  "status": "BLIND_AMENDMENT_BEFORE_ANY_NON_B0_METHOD_PREDICTIONS",
+  "amendment_id": "baseline_pool_v2",
+  "audit_UTC": "2026-11-12T09:04:59.9143819Z",
+  "controller": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "reason": "P is the existing query-wise supervision on the same GPROF backbone and S is a simple support baseline. Compare the proposed F/O against the strongest admissible non-pooling-first control, rather than only B0/L.",
+  "original_protocol_sha256": "54acbed844541c965fb856ed5a93b70d02624dcb1b11dba6cbc7def1339c4c32",
+  "original_training_lock_sha256": "28230e56092156ca8c3ca11ac44bd5ef121f9771f956bb29a6ed139b35913765",
+  "pre_amendment_queue_sha256": "92e018ec7e955dcc4f1717273681e16d467e4cb36f493d085688e38975e9e37a",
+  "original_protocol_and_training_lock_remain_byte_exact": true,
+  "visible_result_inventory": {
+    "existing_B0_fold0_prediction_files": ["PRED_epoch40.npz", "PRED_epoch80.npz"],
+    "reviewed_by_controller": "B0 fold0 epoch40 macro and QA only; epoch80 file existed but its scores had not been reviewed before this amendment decision.",
+    "non_B0_method_prediction_files": [],
+    "model_selection_lock_exists": false,
+    "new_confirmation_target_values_or_model_scores_viewed_for_selection": false
+  },
+  "baseline_pool": ["B0", "S", "P", "L"],
+  "baseline_rule": "Select B0 policy by minimum fullcell storm-macro G, tie MSE, earlier epoch, identity. Admit every S/P/L policy with MSE <=1.02 selected-B0 MSE. Select lowest-G policy among B0 and admissible S/P/L. Exact G ties prefer B0,L,P,S; within a model use MSE, earlier epoch, identity.",
+  "baseline_exact_G_tie_priority": ["B0", "L", "P", "S"],
+  "candidate_pool": ["F", "O"],
+  "candidate_rule": "Unchanged: filter policies by MSE<=1.02 selected-B_star MSE, then lowest G, exact G tie F before O, within-model MSE/earlier epoch/identity. If none passes, complete lowest-G candidate and mark development guard failed.",
+  "repetitions": "Unchanged: selected B_star and candidate each add two seeds of full five-fold CV; identities and policies frozen before repetitions, no reselection afterwards.",
+  "budget_and_models_unchanged": "Six configurations,50CVfoldfits,10fullfits,max160epochs; no added configuration, no repeated/restarted current fit.",
+  "implementation": "Execution queue and independent selector both consume this supplement; MODEL_SELECTION_LOCK must bind its SHA256. Do not modify frozen trainer or original protocol/lock.",
+  "mechanism_family_unchanged": ["S-B0", "P-S", "F-P", "O-F", "O-L"],
+  "pooling_order_claim": "Still requires F-P at matched seed0/160_tta with preregistered Holm evidence; winning baseline selection alone cannot identify the mechanism."
+}

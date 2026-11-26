@@ -1,0 +1,57 @@
+{
+  "status": "PASS_REVIEWED_NON_BITWISE_REPRODUCTION",
+  "reproduction_receipt_sha256": "9cd1adb12535efc508c40d61a77ef082005c8d453442f4510eaa80cc1a43393a",
+  "review_code_sha256": "fac0e3338324fbf2200b7fa6ec5f3d5d74354a47df65877047dd2c3fcbd264b3",
+  "adapter_sha256": "32e1951f5a60ce1656a382a78111d7b2b453f1e8dbf52b9b63ffba19bb759d93",
+  "trainer_sha256": "bb08cb6d5ca18fd3d67bc0be1d75fe762d06009560a08c168720113b3997fde0",
+  "same_frozen_inputs_and_initial_checkpoint": true,
+  "same_scientific_training_plan": true,
+  "all40_epochs_and_learning_rates_match": true,
+  "comparisons": [
+    {
+      "epoch": 20,
+      "max_parameter_abs_difference": 0.002149812877178192,
+      "prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.014719963073730469,
+        "mean_abs": 0.0006311378092505038,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    },
+    {
+      "epoch": 40,
+      "max_parameter_abs_difference": 0.002292037010192871,
+      "prediction_comparison": {
+        "indices": [
+          0,
+          17,
+          34
+        ],
+        "D4_transforms": 8,
+        "max_abs": 0.011260062456130981,
+        "mean_abs": 0.0005433129845187068,
+        "bank_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+        "labels_read": false,
+        "new_confirmation_used": false
+      }
+    }
+  ],
+  "first_epoch_loss_difference": 9.53172030071503e-06,
+  "maximum_epoch_mean_loss_difference": 4.711671826540531e-05,
+  "deterministic_algorithms_explicitly_requested_in_locked_trainer": false,
+  "bitwise_reproducibility_claimed": false,
+  "numerical_or_performance_equivalence_claimed": false,
+  "posthoc_tolerance_pass_claimed": false,
+  "new_confirmation_used": false,
+  "original_models_predictions_selection_unchanged": true,
+  "scope": "PASS denotes completed functional replay and verified provenance with documented numerical differences, not exact or statistically equivalent retraining. The three old-input probability comparisons do not establish population-level performance equivalence.",
+  "cause_assessment": "Fixed seeds alone do not ensure deterministic CUDA operations. The retained trainer does not request deterministic algorithms; this is a plausible source, not an experimentally isolated cause of the observed difference.",
+  "primary_documentation": "https://docs.pytorch.org/docs/2.10/notes/randomness.html"
+}

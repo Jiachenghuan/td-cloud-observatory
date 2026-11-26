@@ -1,0 +1,129 @@
+{
+  "status": "FROZEN_BEFORE_QUEUE_TAKEOVER",
+  "queue_sha256": "6713d0e07f3841a5efedc1fbdbfd46fc1361c2e9cc8766e94bc0df2b36fad20a",
+  "selection_amendment_sha256": "f1a1a9866fff8c0aba3000b475278e2aa48ea164ceb10eaff0ffce6cbe0b0ee6",
+  "training_lock_sha256": "28230e56092156ca8c3ca11ac44bd5ef121f9771f956bb29a6ed139b35913765",
+  "initial_job_order": [
+    {
+      "config": "B0",
+      "fold": 0
+    },
+    {
+      "config": "F",
+      "fold": 0
+    },
+    {
+      "config": "P",
+      "fold": 0
+    },
+    {
+      "config": "O",
+      "fold": 0
+    },
+    {
+      "config": "S",
+      "fold": 0
+    },
+    {
+      "config": "L",
+      "fold": 0
+    },
+    {
+      "config": "B0",
+      "fold": 1
+    },
+    {
+      "config": "B0",
+      "fold": 2
+    },
+    {
+      "config": "B0",
+      "fold": 3
+    },
+    {
+      "config": "B0",
+      "fold": 4
+    },
+    {
+      "config": "S",
+      "fold": 1
+    },
+    {
+      "config": "S",
+      "fold": 2
+    },
+    {
+      "config": "S",
+      "fold": 3
+    },
+    {
+      "config": "S",
+      "fold": 4
+    },
+    {
+      "config": "P",
+      "fold": 1
+    },
+    {
+      "config": "P",
+      "fold": 2
+    },
+    {
+      "config": "P",
+      "fold": 3
+    },
+    {
+      "config": "P",
+      "fold": 4
+    },
+    {
+      "config": "F",
+      "fold": 1
+    },
+    {
+      "config": "F",
+      "fold": 2
+    },
+    {
+      "config": "F",
+      "fold": 3
+    },
+    {
+      "config": "F",
+      "fold": 4
+    },
+    {
+      "config": "O",
+      "fold": 1
+    },
+    {
+      "config": "O",
+      "fold": 2
+    },
+    {
+      "config": "O",
+      "fold": 3
+    },
+    {
+      "config": "O",
+      "fold": 4
+    },
+    {
+      "config": "L",
+      "fold": 1
+    },
+    {
+      "config": "L",
+      "fold": 2
+    },
+    {
+      "config": "L",
+      "fold": 3
+    },
+    {
+      "config": "L",
+      "fold": 4
+    }
+  ],
+  "order_reason": "Coordinator engineering schedule: all six complete fold0 first; no partial-result elimination or parameter changes"
+}

@@ -1,0 +1,120 @@
+{
+  "status": "AUTHORIZED_SINGLE_BOUNDED_EXPLORATORY_TEACHER_PROTOCOL_BEFORE_FIT",
+  "version": "spatial_residual_v1",
+  "controller": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "authorization": "Controller explicitly authorized this one bounded teacher and conditional three-student exploration; core E and Bstar remain unchanged.",
+  "scope": "Original107training storms only; reused OOF architecture-exploration evidence, not a new independent teacher validation cohort.",
+  "base_teacher": {
+    "lock": "execution/teacher/PSEUDO_LOCK.json",
+    "lock_sha256": "59fa63b008aab452953da190508fe6d8433e9d78f5575fb039e582045b6a0dac",
+    "probability_sha256": "dfe6b1fd2961e36aa157c8b0d791e77cc1d3827dcbc4e1953f5b66990ceeb2a8",
+    "features_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+    "rule": "For each outer fold, use only its existing fit-only28feature PMW MLP and normalization. Fully freeze weights, mean and std; cache original uncalibrated logits. Never use the ensemble or another fold's fitted model for that fold's heldout targets.",
+    "verify": "Record checkpoint hashes before/after all fits; require exact equality. Base logits added in float32 before any temperature."
+  },
+  "input": {
+    "bank": "Original shared107bank X.npy, same22 deterministic IR/geometry channels as core students",
+    "bank_sha256": "4e4d1918c288263f521f57781d88447d31c28a469a5dfbc81925820cd69bf8cc",
+    "crop": [22,520,520],
+    "no_pretrained_IR_model": true,
+    "no_full_B0_or_old_OOF_features": true,
+    "normalization": "Use existing deterministic input scaling; no new fitted IR normalization, no adaptation using calibration or heldout scenes. GroupNorm is per-scene and has no running population moments."
+  },
+  "architecture": {
+    "downsampling": [
+      {"conv":"Conv2d22to24,kernel4,stride2,padding1,bias=true","norm":"GroupNorm4groups24channels","activation":"GELU"},
+      {"conv":"Conv2d24to32,kernel4,stride2,padding1,bias=true","norm":"GroupNorm4groups32channels","activation":"GELU"},
+      {"conv":"Conv2d32to48,kernel4,stride2,padding1,bias=true","norm":"GroupNorm6groups48channels","activation":"GELU"}
+    ],
+    "output_grid": [65,65],
+    "alignment": "4x4/s2/p1 three times aligns first output center to the center of input8x8query block; no grid interpolation or resampling.",
+    "residual_blocks": [
+      {"depthwise":"Conv2d48to48,groups48,kernel3,stride1,dilation2,padding2,bias=true","sequence":"depthwise,GELU,pointwise1x1 48to48 bias=true,GroupNorm6,add original block input"},
+      {"depthwise":"Conv2d48to48,groups48,kernel3,stride1,dilation4,padding4,bias=true","sequence":"depthwise,GELU,pointwise1x1 48to48 bias=true,GroupNorm6,add original block input"}
+    ],
+    "local_head": "Conv1x1 48to4; all weights and bias initialized exactly zero",
+    "global_head": "Mean of final48features over all65x65spatial positions,Linear48to16,GELU,Linear16to4; last linear weights/bias exactly zero; broadcast to every cell",
+    "output": "local residual plus broadcast global residual; add to original PMW uncalibrated logits in float32",
+    "other_initialization": "Standard PyTorch layer defaults with fixed fold seed; no learned initialization, dropout or BatchNorm",
+    "GN_epsilon": 0.00001,
+    "GN_affine": true,
+    "GELU_approximate": "none",
+    "convolutional_path_receptive_field_input_pixels": 118,
+    "convolutional_path_receptive_field_km": 236,
+    "global_dependence": "Global head and GroupNorm spatial statistics additionally depend on the scene; finite architecture/calibration/distribution shift do not guarantee ideal conditional-expectation transfer."
+  },
+  "partition_and_support": {
+    "outer_folds": 5,
+    "partition": "Exactly existing base teacher fit_storms/calibration_storms/heldout_storms for each fold, including original order",
+    "residual_training": "FIT storms only, all fixed eligible D cells; per-pass mean soft CE to unchanged teacher_target, then equal storm/pass weighting",
+    "D_extension_target": "Bitwise unchanged from original teacher/PSEUDO.npz and FEATURES.npz; original feature_valid/classorder/pass/storm identities unchanged",
+    "fit_missingness": "No new support filtering, confidence screening, class balance, missingness-conditioned exclusion or target reconstruction",
+    "calibration": "Only original calibration storms, same D cells and equal storm/pass/cell weights; optimize scalar T in[0.5,5] using weighted softCE and bounded scipy minimize_scalar xatol1e-5",
+    "heldout": "Each storm's pseudo-target comes only from its outer-heldout base+residual+temperature; never from another fold or fivefold average."
+  },
+  "training": {
+    "epochs": 50,
+    "batch_passes": 4,
+    "precision": "BF16 autocast for residual CNN; base logits, sum and log_softmax/loss in float32",
+    "optimizer": "Fresh AdamW per fold; only trainable residual parameters",
+    "lr_start": 0.0003,
+    "lr_end": 0.00003,
+    "lr_schedule": "CosineAnnealingLR T_max50,step after each epoch",
+    "weight_decay": 0.001,
+    "gradient_norm_clip": 5,
+    "seed_formula": "2026112521+fold, applied to numpy shuffle/augmentation and torch CPU/CUDA initialization",
+    "augmentation": "Per minibatch one random rot90 k in0..3 and one random horizontal flip; use existing rotate_geometry for IR including vector channels, identically rotate/flip cached base-logit maps, D mask and target. No augmentation-dependent support change.",
+    "pass_weight": "For FIT storms: w_i=1/number_fit_passes_of_that_storm, rescale to mean1 across FIT passes. Loss=batchmean(w_i*mean_D softCE). No cell-count weighting between passes.",
+    "prediction_policy": "Identity/unaugmented teacher forward only for calibration, heldout outputs and teacher metrics. No teacher D4 TTA or checkpoint choice. Core/J student D4 inference remains unchanged.",
+    "checkpoint": "Final50epoch only. No early stopping or calibration/OOF selection of structure, epoch, optimizer or probability version."
+  },
+  "engineering_and_reporting": {
+    "before_fit": "Freeze source/contract/input/base hashes and parameter count. CPU shape/finite test may use fit-scene input only; zero residual logits equal cached base exactly, raw and original-T probabilities match original replay within2e-6 absolute on feature_valid cells, with maximum errors recorded.",
+    "probability_versions": ["PMW_raw","PMW_originalT","joint_raw","joint_originalT","joint_newT"],
+    "default_version": "joint_newT only; never choose versions by OOF scores",
+    "required_reports": "Same-D stormmacro G,MSE,softCE,class errors,calibration for all five versions; per-fold/per-storm metrics; residual magnitude and probability changes; D/extension composition/entropy/feature-shift; fitting/calibration times and total compute; retain Joint55 negative probe.",
+    "T_confound": "Report raw versus originalT versus newly fittedT separately; a recalibrated unchanged base is not evidence of spatial IR contribution.",
+    "OOF_scope": "Original107 OOF has been repeatedly used for teacher exploration. Strict target-storm fit/cal exclusion establishes pseudo-label cross-fitting, not fresh unbiased teacher architecture validation."
+  },
+  "budgets": {
+    "teacher_max_GPU_queue_wall_seconds": 3600,
+    "J_students_max_GPU_queue_wall_seconds": 3600,
+    "entire_exploration_max_GPU_queue_wall_seconds": 7200,
+    "accounting": "Sum active allocation wall time on the sole GPU queue, including associated training/calibration/inference while occupying the queue; do not count waiting behind core. Also report total elapsed and pure step time separately.",
+    "priority": "Execution-owned single GPU queue: core12fits/all27development predictions, then core blind inference, then already-authorized I reproduction, then spatial teacher, then J if triggered. No concurrent GPU job or preemption. Final reference unseal waits for the terminal exploration decision and required J predictions.",
+    "timeout": "Incomplete teacher/fold at cap is INCOMPLETE_BUDGET_FAILURE, not a50epoch result. Do not shorten epochs, substitute another checkpoint, exclude failedfold or revise architecture. No J on incomplete teacher.",
+    "science_stop_UTC": "2026-11-26T03:03:35Z",
+    "final_reserve_hours": 3
+  },
+  "J_trigger": {
+    "requires_complete_fivefold_teacher_and_frozen_core_selection": true,
+    "teacher_gate": "joint_newT OOF stormmacro G <= original PMW calibrated G+1e-8 AND joint_newT OOF MSE <= original PMW calibrated MSE+1e-8, on identical D/teacher_target support",
+    "development_gate": "Frozen core E development G >= frozen Bstar development G OR frozen development_guard_passed is false",
+    "conjunction": "Both gates required, with complete teacher; no other scientific condition, manual reselection, tie adjustment or post-result tolerance change",
+    "metric_authority": "Use frozen design/evaluation_core.py evaluate with canonicalized float64 probabilities and canonicalized float32-composition targets, equal passes then storms. Core development scores come unchanged from DEVELOPMENT_SELECTION.json candidate_score.G/baseline_score.G and development_guard_passed.",
+    "operational_failure": "Budget/time/integrity failure is reported separately from a false scientific trigger; never claim a gate failed merely because execution was unavailable.",
+    "decision_receipt": "Freeze SPATIAL_EXPLORATION_DECISION.json binding teacher artifacts, this protocol, both metric values, each Boolean, core selection hash and analysis code hashes before any J fit."
+  },
+  "J_if_triggered": {
+    "fits": 3,
+    "seeds": [2026111201,2026111211,2026111221],
+    "initialization": "Same original B0 full160 checkpoint per seed, never continued E/I checkpoint",
+    "epochs": 40,
+    "loss_optimizer_batches": "Exactly formal E training: original CE plus .25mean_D KD+.25mean_extension KD with same fallback, masks,pass weights,paired minibatches,D4,learning rate,optimizer and update count. Substitute only joint_newT OOF teacher probability.",
+    "checkpoint_policy": "Fixed40epoch,D4 student probability inference, equal three-seed probability ensemble; no20/40 selection",
+    "development_reporting": "Evaluate and report J40 on exposed20 after all three fits; do not select, stop or suppress J based on development scores",
+    "fresh_prediction": "All three J40 predictions required regardless of development rank; freeze with all planned primary and diagnostic predictions before reference unseal",
+    "role": "Exploratory secondary only; never in Bstar, never replaces E, never changes original Holm5 or adoption rule"
+  },
+  "artifact_interface": {
+    "directory": "execution/teacher_spatial_probe",
+    "training_lock": "TEACHER_TRAINING_LOCK.json, written before first fit; binds this protocol,code,original teacher lock,feature/input/support/target hashes,partitions,seeds,architecture and compute cap",
+    "perfold": "TEACHER_fold<0..4>.pt and matching JSON: residual weights,original base checkpoint identity/hash,new T,unchanged original T,fit/cal/heldout IDs,50epoch trace and completed status; base mean/std remain original and referenced",
+    "pseudo": "PSEUDO.npz with prob[N,4,65,65]=joint_newT; joint_raw_prob,joint_originalT_prob,pmw_raw_prob,pmw_originalT_prob and residual_logits same shape; D,extension,feature_valid,teacher_target,storm,pass_id,class_order identical to original PSEUDO. Invalid feature cells probability uniform and masksfalse as before; residual logit interpretation reported on valid support.",
+    "ready_lock": "PSEUDO_LOCK.json status READY_CROSSFITTED_SPATIAL_RESIDUAL plus file_sha256,training_lock_sha256,protocol_sha256,base_teacher_lock_sha256,all five model records,complete_folds5,epochs50,new_confirmation_labels_read=false",
+    "result": "RESULT.json contains all five probability-version metrics and resource/completeness diagnostics. Trigger uses independent design canonicalized metric recomputation, not a producer-selected score version.",
+    "decision": "design/SPATIAL_EXPLORATION_DECISION.json is written once after spatial teacher and DEVELOPMENT_SELECTION both complete; queue consumes its trigger_J Boolean only after checking bound hashes and completion status"
+  },
+  "new_confirmation_labels_read": false,
+  "frozen_primary_analysis_modified": false
+}

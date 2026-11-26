@@ -1,0 +1,13 @@
+{
+  "analysis_authorized": true,
+  "UTC": "2026-11-19T20:26:23.505592+00:00",
+  "controller_thread": "01a1ced0-2b64-7093-af9e-fa992e6682ba",
+  "predictions_lock_sha256": "b624f34f2fbdefd4edd97f9de814c898d2ac0980a2cc3bec38969e0bcf0cad47",
+  "selection_sha256": "0eb1ca037a178ef9dcf43f660c47fa93c2ed57d07dca0e3b0b21c9e735eff9bb",
+  "reference_sha256": "10a21637b77c1a2cfdc779d8b903e93e7f7b6dadfeb022dff1ba2e3b018980c1",
+  "input_ready_sha256": "7db6103aae2feef5e63909f51749b7b26b0d6e6c5696b16126a4f97443922b1a",
+  "reference_ready_sha256": "6443be2710972074550969d3790ac88b4b4f523422fd88e45364c580bb129036",
+  "model_selection_label_exposure_before_prediction_lock": false,
+  "acquisition_QC_label_access": true,
+  "scope": "One frozen main confirmation and prespecified descriptive strata, no new selection or model fitting."
+}

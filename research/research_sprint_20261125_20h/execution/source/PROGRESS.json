@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "stage": "sprint_20261125_fresh_confirmation",
+  "completed_storms": 38,
+  "completed_passes": 66,
+  "counts": {
+    "additional_development": {
+      "storms": 0,
+      "passes": 0,
+      "rows": 0
+    },
+    "sealed_external_test": {
+      "storms": 38,
+      "passes": 66,
+      "rows": 44834
+    }
+  },
+  "failures": 2,
+  "full_DPR_admitted_storms": 38
+}

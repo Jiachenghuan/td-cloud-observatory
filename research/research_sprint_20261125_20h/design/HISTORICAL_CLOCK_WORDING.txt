@@ -1,0 +1,27 @@
+可用于稿件的精确表述
+
+Historical supervised labels retained their original support and temporal pairing rules. For75training storms (121overpasses), label construction used the joint B08/B13/B15 support and required each of these three bands' source-derived approximate HSD row observation times to be within900s of the matched DPR scan time. The remaining32training storms (56overpasses) used B08/B10/B13/B15 with the corresponding four-band current-frame timing gate. The later addition of B10 and temporal input frames did not retroactively reconstruct the earlier three-band targets. Thus the107-storm training bank does not share an identical four-band reference-support operator with the new confirmation cohort.
+
+For new confirmation, retained reference queries require nearest-DPR-center distance<=4km, known type0/1/2/4, joint validity of the four current IR bands, and all four current source-derived approximate pixel times within900s of the matched DPR scan time. Cells require>=52/64 retained queries, with>=100eligible cells per pass and a retained-cell ratio>=0.8 relative to geometrically supported known-type cells. Past -20/-10minute inputs have separate coverage and temporal-order checks; the900s reference gate is for the current frame, not all three frames. HSD times are interpolated from source line-time records and should not be called exact detector instants.
+
+The PMW teacher uses a separate timing rule: both microwave swaths must be within900s of a nearest10-minute nominal AHI time, with additional<=180s microwave-to-DPR matching on supervised teacher support. This nominal proxy must not be conflated with the source-row-time gate used to construct reference labels.
+
+证据范围
+这是代码与已保留清单/元数据审计，不是重新提取全部历史像元时钟。未打开任何新参考标签/原始参考数组。所有bank来源177pass均在清单中逐项覆盖；来源hash及分组pass_id见HISTORICAL_CLOCK_PROVENANCE.json。
+
+细分
+原40storm：C原20/34pass + sprint3h原20/32pass，均3band标签。
+追加67storm：reused35/55pass为3band；v6新增development12/22pass + 当时external20/34pass为4band。
+合计3band75storm/121pass，4band32storm/56pass。
+
+关键依据（相对项目根目录）
+research/problem_research_20261029/execution/sprint5h_v1/C_spectral_data_v1/process_inputs.py:101,112,126-132（rowtime插值、3band、900s与QC）
+research/problem_research_20261029/execution/sprint3h_v2/independent_source_cohort_v1/process_inputs.py:99,113,127-133（同上）
+research/problem_research_20261029/execution/research_v3/independent_source_cohort_v1/process_inputs.py:102,116,130-136（reused35来源同为3band）
+research/problem_research_20261029/execution/research_v6_10h/acquire_pairs.py:107-118（v6四band规则）
+research/final_round_20261112/execution/build_exposed_bank.py:49-79（原Y/原joint支持继承与组成重建一致性）
+research/problem_research_20261029/control/research_v6_10h/build_profile_queries.py:24-28（原40query支持由旧joint恢复并与原Y一致）
+research/problem_research_20261029/control/research_v6_10h/build_reused_training.py:24-29（追加旧35继承旧joint/Y）
+research/problem_research_20261029/control/research_v5_temporal/build_wv_temporal.py:37-49（新增B10/valid mask作为输入，没有重建标签）
+research/research_sprint_20261125_20h/execution/source/acquire_pairs.py:108-110（新确认四band当前时刻/52/100/.8规则）
+research/research_sprint_20261125_20h/execution/build_teacher_features.py（PMW nominal900s与DPR180s分开实现）

@@ -1,0 +1,10 @@
+{
+  "UTC": "2026-11-25T10:22:17Z",
+  "reason": "S2 5km center gate geometrically incompatible with >=52/64 query requirement; firstpass 1091 geometric supported cells reduce to9 beforeeligible,5after; no teacher orKDfit begun",
+  "old_code_sha256": "5706074af5ea4f089bf38eb51ce9c289a2918346cf1e21d54cbf86abd3b8f846",
+  "new_code_sha256": "ae15dcfbb1c282ce1928e45b6a523198c039d1e7cdde5517b7e5eab5b0ad808b",
+  "old_radius_km": 5,
+  "new_radius_km": 8,
+  "original_known_query_intersection_enforced": true,
+  "authorization": "controller+design20261125"
+}

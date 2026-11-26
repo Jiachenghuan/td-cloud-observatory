@@ -1,0 +1,27 @@
+{
+  "status": "PASS_SYNTHETIC_MONTE_CARLO_AND_BOOTSTRAP",
+  "numpy_version": "1.26.4",
+  "rows": [
+    {
+      "n": 31,
+      "CI95": [
+        -0.0020241935483870967,
+        0.0015241935483870964
+      ],
+      "one_sided_p": 0.3965036034963965,
+      "two_sided_p": 0.7914692085307915
+    },
+    {
+      "n": 40,
+      "CI95": [
+        -0.0019500000000000003,
+        0.0011499999999999998
+      ],
+      "one_sided_p": 0.3111636888363112,
+      "two_sided_p": 0.6224693775306225
+    }
+  ],
+  "new_reference_read": false,
+  "replay_code_sha256": "cf0b4b0d6c46d2919f9c21cb4a4a50f3640bc85a4efe5c4bbba43d36f7701017",
+  "frozen_evaluator_sha256": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7"
+}

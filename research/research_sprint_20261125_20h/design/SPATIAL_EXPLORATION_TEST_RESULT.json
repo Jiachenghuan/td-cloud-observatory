@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "UTC": "2026-11-25T11:27:03.311880+00:00",
+  "checks": [
+    "Exact trigger conjunction and1e-8boundary including MSE guard",
+    "All five teacher versions and identical-support/split/hash audit",
+    "Complete teacher trigger and immutable decision replay",
+    "Untriggered companion freeze and zero reference IO",
+    "Unauthorized secondary rejected before reference IO",
+    "Changed teacher artifacts rejected",
+    "Descriptive pairedCI without p-values or adoption flags",
+    "Triggered three-seed J development, companion lock, hash-authorized fresh synthetic analysis and replay"
+  ],
+  "new_confirmation_labels_read": false,
+  "all_confirmation_fixtures_synthetic": true,
+  "code_sha256": "43b0ea2aaa907ff1cc642aa504a25d3d723b96d4dfd3a5bb547729ff3bc63d82",
+  "protocol_hashes": {
+    "SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94",
+    "SPATIAL_EXPLORATION_ANALYSIS_PROTOCOL.json": "2169061d62743cb87e8fa46ec5b6666ce091de94b49f31c0b4d7ebdef82905ce"
+  },
+  "test_code_sha256": "3b7e201c9b6af2aea8c3d6409dbd12dcfa59c60c25fa4a6f278064182ed3f52c"
+}

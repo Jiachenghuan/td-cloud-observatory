@@ -1,0 +1,23 @@
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: downloading balance.sty
+warning: supplement.tex:63: Underfull \hbox (badness 6125) in paragraph at lines 62--63
+warning: supplement.tex:85: Underfull \hbox (badness 2261) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 4205) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 5077) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 4072) in paragraph at lines 84--85
+note: Running BibTeX on supplement.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: supplement.tex:63: Underfull \hbox (badness 6125) in paragraph at lines 62--63
+warning: supplement.tex:85: Underfull \hbox (badness 2261) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 4205) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 5077) in paragraph at lines 84--85
+warning: supplement.tex:85: Underfull \hbox (badness 4072) in paragraph at lines 84--85
+note: Running xdvipdfmx ...
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Writing `supplement.bbl` (2.201171875 KiB)
+note: Writing `supplement.log` (16.5947265625 KiB)
+note: Writing `supplement.aux` (5.443359375 KiB)
+note: Writing `supplement.out` (3.2041015625 KiB)
+note: Writing `supplement.blg` (385 B)
+note: Writing `supplement.pdf` (133.8330078125 KiB)

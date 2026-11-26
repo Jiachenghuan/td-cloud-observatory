@@ -1,0 +1,481 @@
+{
+  "status": "COMPLETE_IR_ONLY_NO_NEW_REFERENCE_READ",
+  "records": [
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820",
+      "storm": "WP222016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820.npz",
+      "sha256": "6d047eb9652a5684270394cc3d6e80202baf3d3701340cb8f2a66cef748fd867",
+      "ir_scene_sha256": "d813ef80333f09c163e553aaf0df79e2465d34b784388bdb7c97eef6823b173c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647",
+      "storm": "WP222016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647.npz",
+      "sha256": "ba2008cb9369c3c333cfcbb72b82abbc41c20351bca3f2160daa881153b11dbd",
+      "ir_scene_sha256": "86edf1f0ca642c59664f8e22bde9ff945d3e25b6509fd12180851f6cc4641d47"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122017_GMI_GPM_019400_20170728162254",
+      "storm": "WP122017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122017_GMI_GPM_019400_20170728162254.npz",
+      "sha256": "a48d71d268fa6631c56c5918fe0d766fb8c6cb79e7d318ddb8d5ab4d7f53852a",
+      "ir_scene_sha256": "3e59467e979e0aa8669e0449cd75df89bd52fd15e3477abc4453f45a1012049e"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122017_GMI_GPM_019409_20170729054036",
+      "storm": "WP122017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122017_GMI_GPM_019409_20170729054036.npz",
+      "sha256": "b44abbb4e7e93064fd19642187bb2477ee1113241fcab1f00418da9e8e7c11d4",
+      "ir_scene_sha256": "e3842b862e56d61c1f1c8a1061322276dea40afb701a8cb31f7cec8d75e06d0f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP042018_GMI_GPM_023864_20180511151633",
+      "storm": "WP042018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP042018_GMI_GPM_023864_20180511151633.npz",
+      "sha256": "c750f3d8dfd7232ad1cf0c696cb433d3fac05074a1d3692c9263b931f20ec3cc",
+      "ir_scene_sha256": "ad11e58d01cf061c72c8942cd36693cc28b9181c80ce51bb9727346942c58420"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP042018_GMI_GPM_023886_20180513014755",
+      "storm": "WP042018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP042018_GMI_GPM_023886_20180513014755.npz",
+      "sha256": "e50073ac64f28868907c165d6a189655cdc19dac3dd6eb32e329a456318593c9",
+      "ir_scene_sha256": "92b34f465e36560c1883782ab16d26287d29a81f34a381cded22f2f46af9502b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262019_GMI_GPM_032408_20191111213839",
+      "storm": "WP262019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP262019_GMI_GPM_032408_20191111213839.npz",
+      "sha256": "f624c906638a078433cc0c002b3a765abdabfa3d83356eb48df68aa8737d6a83",
+      "ir_scene_sha256": "faa1341d83f277f1638df4363f940c4738376f31a44c6564b38e0ef9ac7cfd32"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262019_GMI_GPM_032415_20191112090351",
+      "storm": "WP262019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP262019_GMI_GPM_032415_20191112090351.npz",
+      "sha256": "5e28b7b8c9905993a9b05dc6b581f604fa2e3b468ccd5f94b8d05ea6c11bc97b",
+      "ir_scene_sha256": "daeae1e8eb0ed8da6cd42e10fd153f5bf7d1660f47eca1572c8c6054a2961f22"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182020_GMI_GPM_037620_20201011230240",
+      "storm": "WP182020",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP182020_GMI_GPM_037620_20201011230240.npz",
+      "sha256": "c225f993dfaba6bce2f60d129fe5af90abe8c570a413ad1f366b78f4dba0c450",
+      "ir_scene_sha256": "8cf94b95482ae584768e30c8ce15b4fa0fae1718d669989ee9061922a0571a47"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182020_GMI_GPM_037651_20201013225230",
+      "storm": "WP182020",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP182020_GMI_GPM_037651_20201013225230.npz",
+      "sha256": "d1da82167a22e806c955718ee1c87014f9fd3ceab9e5b408c0f2f0db08f093c5",
+      "ir_scene_sha256": "b3d506805423188aa18f0696a7720f42a464629b4227604c1a36efed58e3ec2b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152021_GMI_GPM_042245_20210805062813",
+      "storm": "WP152021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP152021_GMI_GPM_042245_20210805062813.npz",
+      "sha256": "fe3ab4bce8d49ee8ef6602198cef6f2c056de1ecca50ac323c5ba19ccf27cd88",
+      "ir_scene_sha256": "905073c024ee21e843aed2c69f0cdd85f4a505502c2f569d746ac9b20c52bfe7"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152021_GMI_GPM_042251_20210805161102",
+      "storm": "WP152021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP152021_GMI_GPM_042251_20210805161102.npz",
+      "sha256": "73e06a0188a7fb72a5c07e838ec2500abb167caea57ced1546f1a14484f5d2a7",
+      "ir_scene_sha256": "bada2804ab59c9f648a53d4c40b4cd1bc398e619c2a471fa4057004fa8368cb2"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423",
+      "storm": "WP142022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423.npz",
+      "sha256": "e0710f88bcb940581bf843df9ddc01b8bfee6e3318a5ae7ad7c8d43f9cee47f2",
+      "ir_scene_sha256": "b9f17b75dac156d055766de9fb90d7c201aa4bbe561a7edf1ba0cb98bfa83c28"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142022_GMI_GPM_048415_20220905210156",
+      "storm": "WP142022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP142022_GMI_GPM_048415_20220905210156.npz",
+      "sha256": "34e15bf754a885b1b34bab9ab0181748318931113e014d49cdef2df465fe8764",
+      "ir_scene_sha256": "8067fe9501820798b6b105badbb3f2e4c4293224f5148ab3ba796b8cd7549c45"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092016_GMI_GPM_013959_20160812213244",
+      "storm": "WP092016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092016_GMI_GPM_013959_20160812213244.npz",
+      "sha256": "6d8f905efbef342b7e357eb0360e6ce56d3e40aaf5dafe32992d700a4601f78a",
+      "ir_scene_sha256": "19f9cef0358161c97040ca81bc98e9315ea107c1d225e4c5627b72e213c8cd7b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092016_GMI_GPM_013974_20160813204032",
+      "storm": "WP092016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092016_GMI_GPM_013974_20160813204032.npz",
+      "sha256": "2a485c4035797da2bac60bed2c17607a299f88ccf2ab44333e0a96c4f79dd23f",
+      "ir_scene_sha256": "119bdd8278e23ea4db554a5bdb22810717dc7cf0238211a76c98760585bdbd9c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818",
+      "storm": "WP132018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818.npz",
+      "sha256": "e724602dcf755af68795065becca607dafcd8d85b9cdb48d73678b1988fedbd2",
+      "ir_scene_sha256": "0ac712d6594d40d98095effb94141e0d74ac97e34d6b131def0036677ee2942d"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227",
+      "storm": "WP022020",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227.npz",
+      "sha256": "6abdfd49211e091eea1b6c3056d5a9174cefea7cd5e57f52bdab91cbe0533c71",
+      "ir_scene_sha256": "f60f5cbd96a5fa6dc27c14f8e6c44722fe8837a7e5c4ea1769cb1d10710ea31b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102",
+      "storm": "WP022020",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102.npz",
+      "sha256": "b79083197184d60902259577439ca69d9533a0c8c26fd150eda5963fc3b8e5d4",
+      "ir_scene_sha256": "c8d33e702d3373ed239d2562a642c8623cf86f2b6a89b2ebb0b99083593f5a22"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052021_GMI_GPM_041401_20210612002031",
+      "storm": "WP052021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP052021_GMI_GPM_041401_20210612002031.npz",
+      "sha256": "32bcedb482d81d7e7d10a61308f49e5fa108675e2f01fe23865c8ed48544a33d",
+      "ir_scene_sha256": "729d3b59df509659816328faac150c9c075e97a2da4adb695a81d2f29a9b4806"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092022_GMI_GPM_048025_20220811185644",
+      "storm": "WP092022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092022_GMI_GPM_048025_20220811185644.npz",
+      "sha256": "49b31cdb64935b2ac85fc34d59dcaea4632d7ba2d197241c92f1e7e7a328883e",
+      "ir_scene_sha256": "e8f927233cce12c793f7416fbd15e00a34e942c1190dab3ea387be87345fe4c2"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092022_GMI_GPM_048031_20220812044120",
+      "storm": "WP092022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092022_GMI_GPM_048031_20220812044120.npz",
+      "sha256": "62ed59326a328e472b57b54bd852e505b2ad776bb0f8fce5f963a553b4625b5c",
+      "ir_scene_sha256": "f32d4f6b4d271079ec30ba565e9b5143cf24f810602908326ab2e4655502681b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132016_GMI_GPM_014081_20160820174037",
+      "storm": "WP132016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP132016_GMI_GPM_014081_20160820174037.npz",
+      "sha256": "6755f98d1693dfb353a5884c95434f52491093873a76be7f7a7cf408e0f07356",
+      "ir_scene_sha256": "bc542ec73903cacbbf09664a2f75cc560c5a74c426dabc239b61e81c338295cf"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132016_GMI_GPM_014091_20160821084255",
+      "storm": "WP132016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP132016_GMI_GPM_014091_20160821084255.npz",
+      "sha256": "a656950bd66d1920c2ed182612e2335ece0afd85069aeb0098627d327f5190be",
+      "ir_scene_sha256": "1a2af28911927f912a159e903a1aac870fd7bf6aa0beaaea5516f1f1cca67159"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152017_GMI_GPM_019762_20170820221751",
+      "storm": "WP152017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP152017_GMI_GPM_019762_20170820221751.npz",
+      "sha256": "75488bfd93e483a8bc42529f668eee36b4bcf36340e6afc3e925ac6aa536bc25",
+      "ir_scene_sha256": "600054c4e2cad9b3736eb1359038f2b88bf13ea666e7af6faadaa1b1a2047081"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152017_GMI_GPM_019809_20170823224847",
+      "storm": "WP152017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP152017_GMI_GPM_019809_20170823224847.npz",
+      "sha256": "4cf485811b2f9ce8d81b88ba3241f65d69ea3021a3ede6bc16c09b159eb3f2c8",
+      "ir_scene_sha256": "77d53cf0d977373343e62702cb128f3483cecd574208b095b973cabcdae0f73a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP112018_GMI_GPM_024848_20180713213815",
+      "storm": "WP112018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP112018_GMI_GPM_024848_20180713213815.npz",
+      "sha256": "18962657f82c09421c86983d891a9e89c7b493abfa2b71a4dbae9259789f6557",
+      "ir_scene_sha256": "83459d0297ffed3f637443b8b2469e8a30de8b0686c247b096541b8cb09d71c9"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP112018_GMI_GPM_024864_20180714221930",
+      "storm": "WP112018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP112018_GMI_GPM_024864_20180714221930.npz",
+      "sha256": "1b8603d0082461a45ae89c6b5b0a091c4f04e51085c77c6b8c9c229e89562b71",
+      "ir_scene_sha256": "7342e4d314b193f2f62ddd5060d82ae76e3d7178ae3bb1e9caba25890ca8273a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519",
+      "storm": "WP022019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519.npz",
+      "sha256": "46c01adea577540d46c284d3c9af191b89ef88de5470ec5c6af958fba885f819",
+      "ir_scene_sha256": "0d7ab927d952ca91238175f125ac85a6e56a2ba9f08bab0555107c8165e0bba1"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032022_GMI_GPM_046103_20220410063418",
+      "storm": "WP032022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP032022_GMI_GPM_046103_20220410063418.npz",
+      "sha256": "ff825dae1b5e358e90b2f7d07d49de44e95f63f3c29ce9ada20a57493c677ec5",
+      "ir_scene_sha256": "c71ea7661e1a68ffdb4df6dee4c57582614a2547cfaf7679198d30ee3d4c31cd"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207",
+      "storm": "WP032022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207.npz",
+      "sha256": "1d7b39c564ea1626c55592ab7390c0dd5b689526c5957b3a962627f4426cd7d4",
+      "ir_scene_sha256": "e25a3b3043b3988c00f4ffd2a0ae0decbe349bf312bf3c02194866212599b4ec"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242017_GMI_GPM_020583_20171012174014",
+      "storm": "WP242017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP242017_GMI_GPM_020583_20171012174014.npz",
+      "sha256": "7983315d26d27ee7cb54f9864dc61608239bd0bfcc819e07e4bdb9477d09c411",
+      "ir_scene_sha256": "dbdd8b3bcb9165e0d4a5a498e7157fce3558b16c06c9117055fedeb50b471b8c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242017_GMI_GPM_020592_20171013065739",
+      "storm": "WP242017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP242017_GMI_GPM_020592_20171013065739.npz",
+      "sha256": "9e3207a801ebdaa20de6732eaedc5c4ed01e87aa32a53cdf048f840bf7d40d49",
+      "ir_scene_sha256": "18c9727d8d008a2dc4ceb5f5b20723526d5279166880c20e0c09c3ed2d73d904"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947",
+      "storm": "WP242018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947.npz",
+      "sha256": "5149cb23eec800b49872b0e55e21a1d02cde23d79811558df103c60162c4df69",
+      "ir_scene_sha256": "9f46a9091b8bf4a527868173e0d88fca480008807ed39bbeb6072b1574247222"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242018_GMI_GPM_025479_20180823111012",
+      "storm": "WP242018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP242018_GMI_GPM_025479_20180823111012.npz",
+      "sha256": "261a657d698673f85f0d984aee6367d4612ea322cd6b66948b09545c43306c87",
+      "ir_scene_sha256": "730348d2deb3a07ec4d176ac73af7a9c1961048612b17a57762418efc9499653"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222019_GMI_GPM_032031_20191018163558",
+      "storm": "WP222019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP222019_GMI_GPM_032031_20191018163558.npz",
+      "sha256": "b547c7d6192a3ae1c7dc564ebd1abe6cf547f4a24e030350c54f9b74085845f5",
+      "ir_scene_sha256": "223a232bd81c2369d4b70764d344299a6e3eaa8d9c3326a3ea3d20dfcf4c6752"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132021_GMI_GPM_042222_20210803193009",
+      "storm": "WP132021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP132021_GMI_GPM_042222_20210803193009.npz",
+      "sha256": "d634254dc44721c501268a63486aa86ac7fc57a6c927b11377a00e5768735632",
+      "ir_scene_sha256": "0acfc948bfadec93326f4155bd69394c70f1ef399ec5f83f455b526bb74d6327"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132021_GMI_GPM_042231_20210804084941",
+      "storm": "WP132021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP132021_GMI_GPM_042231_20210804084941.npz",
+      "sha256": "80a23e826496e609887870de936b13f0ec530fd5034c6f33fa22590cdae89fa8",
+      "ir_scene_sha256": "fa9f2846d19103c3f54b05f573a7d5900f4d1345bf201ec1e440dd2fad5be890"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122022_GMI_GPM_048270_20220827124833",
+      "storm": "WP122022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122022_GMI_GPM_048270_20220827124833.npz",
+      "sha256": "6c666491c60458a33189218e21b5fa7f71e4e1ab65dc44e4d37027cc79f45117",
+      "ir_scene_sha256": "dc7aa0ce60ccd87ea5f999084d2a8c620eb14f9f1db3369cd834ea4f5b6897b4"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442",
+      "storm": "WP122016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442.npz",
+      "sha256": "1f3cc6a89b42bebf5cebe6fe39a0c40821bc4cdded9e15b8774b90bcd0ee4702",
+      "ir_scene_sha256": "63f5d6e4a7a18877d14d11b2b0cdbde7af8ac4d6403c18a2ec09c1732d7dcf49"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122016_GMI_GPM_014060_20160819085013",
+      "storm": "WP122016",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122016_GMI_GPM_014060_20160819085013.npz",
+      "sha256": "347b3cc96d3f522509cf52bc5d74bd83fbdf5103c9dbf235cc49dfc8284aae96",
+      "ir_scene_sha256": "095d4375d57ac0754ea371e191c064b0b2a09d155d1be5627ea35bf07d9cc2ee"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248",
+      "storm": "WP262017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248.npz",
+      "sha256": "43384e51e84eca1b38baed890b935a79924a368556c03fa19aad2df3ee85de04",
+      "ir_scene_sha256": "81b296debc69580ba8d5252adc837091979c7c7226127939b063ee681b764edc"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149",
+      "storm": "WP082019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149.npz",
+      "sha256": "ddaefc2354ff6aa9c030aa7a260a22cde57e60b2494051bf08fb524c2b574738",
+      "ir_scene_sha256": "6c94b85c89442402c78a211d02f3433f3c7d63492f7dfde9d9481aebab0531bb"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP082019_GMI_GPM_030812_20190801071807",
+      "storm": "WP082019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP082019_GMI_GPM_030812_20190801071807.npz",
+      "sha256": "db74d0203408e32dca2afc96baa98dea3d9e9144548b784842d91ff1e6646ad7",
+      "ir_scene_sha256": "5cfc71f8d559c27c6cec8a242aa5804745d79eeede31d6861001f1bdc5033f5b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028",
+      "storm": "WP242021",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028.npz",
+      "sha256": "2d00fe7217d567df83dd36a64d2952fb8264f951fdc96a7a6a03e160e5d09340",
+      "ir_scene_sha256": "159d9f0d3d96b7dc5be204ef648a3dbe3a8fbed9d402b03c354892616e5bc4d5"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259",
+      "storm": "WP222022",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259.npz",
+      "sha256": "10689df2ceec96816778f3b1677cce4ca5f870a125c8b97185c6ac04439f6bed",
+      "ir_scene_sha256": "ee0f51ab07b2b06b6a3c81b243a593eec9fdb4fbe166c8d2ae55dbff9ce7e281"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP102017_GMI_GPM_019292_20170721174333",
+      "storm": "WP102017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019292_20170721174333.npz",
+      "sha256": "a621e8bdedbda42ecd74a9c615861062e6e1241e5f63949634cd515c2f36dda7",
+      "ir_scene_sha256": "69421a52aee52228832e287734b099c837b34f9b4c426d5335de7eb1194a74fc"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415",
+      "storm": "WP102017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415.npz",
+      "sha256": "e9ec08082511f763ca70a8668f6e2a50de1708aafc40b854e346524f05f8e0c8",
+      "ir_scene_sha256": "b4cc17deb251232bbb32dd59632511ea07342b66dc73ccd93ad6e3cf71426f06"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227",
+      "storm": "WP272018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227.npz",
+      "sha256": "e8515a8b72fd2547e3e20c992f38436599b87df74e8a5731e77c01f5acdc9e06",
+      "ir_scene_sha256": "55a693dbfa661821a66243b01b4c26b171170ea0591c215b43b29b8efcfe331d"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120",
+      "storm": "WP272018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120.npz",
+      "sha256": "e7ca434e2b9e12fbc2eac9bc63bfc756fcf0c05b46ac3499d03745132459e4e3",
+      "ir_scene_sha256": "91be5a31ff4b0b0b098da276aec4919274459cee3e5ba4ef8e174b8671365d03"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538",
+      "storm": "WP032019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538.npz",
+      "sha256": "b1049cd61c98e9b41df34786fcf1a7e179b6b6bb8dbcb71da361a8f204b0a6c4",
+      "ir_scene_sha256": "2294a8e097ed9615ca0b474e8706fd531594983c691d230044d643469cb27828"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537",
+      "storm": "WP032019",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537.npz",
+      "sha256": "04cfe5d029f490b2749bfd87d1d0522e3acfc15fa2fc6e0a778e82ac26feb485",
+      "ir_scene_sha256": "c634f6cc0ab91b338b113c155d22ddcb58f329dc648e2742f935dd4141465168"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136",
+      "storm": "WP092017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136.npz",
+      "sha256": "eb50dbe4932379b2e8fbbf03154337bbfc8618b4eeae9c60fdbea0a96993e087",
+      "ir_scene_sha256": "bfaf5ee12dd27afcff3de8324002fb0a5567b7540bd150679ced1a4735cd08b9"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505",
+      "storm": "WP092017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505.npz",
+      "sha256": "d3ec94d09d141c0f5f7ebc85cfabe58c0a1b65dbc27d7ad2f83bc847bf0d6190",
+      "ir_scene_sha256": "b545a20dc70ae7de34651d17b285873c37e722252e3c9b43f12997d546bff611"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052018_GMI_GPM_024219_20180603110409",
+      "storm": "WP052018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP052018_GMI_GPM_024219_20180603110409.npz",
+      "sha256": "bd4e527bc9d881e3b522fbbada3b60c45db7f5d1e7630017c897e648d4fa1cf2",
+      "ir_scene_sha256": "945bb931a80757e149be137944786d546a6111275f7ecefd2c2643f089671c55"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052018_GMI_GPM_024226_20180603222938",
+      "storm": "WP052018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP052018_GMI_GPM_024226_20180603222938.npz",
+      "sha256": "493576a1d4ca73ce9cb73387fac9a829eedad5631dcdad6d308afd14b2c581cb",
+      "ir_scene_sha256": "eafa3ccf8a8a7e75bb2c66bae94db49e0f56f80a1187bce88fcb3af2c6e945b5"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP192017_GMI_GPM_019999_20170905043021",
+      "storm": "WP192017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP192017_GMI_GPM_019999_20170905043021.npz",
+      "sha256": "edf70baafde218eb3a5428e5cd8a499e6491a7e24f8c29311f636726a69a74af",
+      "ir_scene_sha256": "dd149d9e3fde8be9e3cc0badcee92bb466b59cb1c457d7714c5b6c8b47362d8b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP192017_GMI_GPM_020008_20170905174855",
+      "storm": "WP192017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP192017_GMI_GPM_020008_20170905174855.npz",
+      "sha256": "2c550d204eafb8a15275a8ec948f134252b249e1bc13408d4ea6c38692f45d6e",
+      "ir_scene_sha256": "6ba8f23afe9ad3baa443223c2237afa22c5d11ac5c75b72a1ab6f2cf03eafa23"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP162018_GMI_GPM_025109_20180730162015",
+      "storm": "WP162018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP162018_GMI_GPM_025109_20180730162015.npz",
+      "sha256": "9add7960decdbc1681a1553232ae7311eed56599d4f5e1a747524c088765b044",
+      "ir_scene_sha256": "dbb63c68eb4c2cf70fe2319617bcab1e98f15e29db19d6feaba11e75d8e3daa2"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP162018_GMI_GPM_025115_20180731020428",
+      "storm": "WP162018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP162018_GMI_GPM_025115_20180731020428.npz",
+      "sha256": "b8c5f0e7976864595f5644cf1a0697203cd185744f1f6c32fae11277c107de9d",
+      "ir_scene_sha256": "2ec385b57a61899051770ab043c5486cf95bcaa522e4b08a6bf46303d1b00ec4"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142017_GMI_GPM_019613_20170811090248",
+      "storm": "WP142017",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP142017_GMI_GPM_019613_20170811090248.npz",
+      "sha256": "c2da8ac00794c1c7ce6dcd4ea2212ffe04b8ab8f220ff1078b616ac4fa4730e6",
+      "ir_scene_sha256": "76df7fc4e2003a9cb2a5e97fa4f4b530cf915fa5560f835df19ca05161623547"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417",
+      "storm": "WP062018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417.npz",
+      "sha256": "156ff17db7e3e104f47b30df4ddcf05ba3c6582820b3dd7b0e619ea6d2a93d87",
+      "ir_scene_sha256": "feeecb90b5ab8c10fd334057e08a1718b7bcdea29d09f327f3e3e4d554336da5"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025239_20180808012357",
+      "storm": "WP182018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP182018_GMI_GPM_025239_20180808012357.npz",
+      "sha256": "ca436cf491940ab40e36a6bc52c11839ad2ada246a58c231b7b5b2bb9c37ad2e",
+      "ir_scene_sha256": "149cab83d23092aa3489a10a50dd35954c03f46b37f54fb125c044fd93341e57"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025270_20180810011251",
+      "storm": "WP182018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP182018_GMI_GPM_025270_20180810011251.npz",
+      "sha256": "3fb3c5d00e4ff5008fdd1edf687ca80c6a090c0206768a1215e82bf06dcb2fec",
+      "ir_scene_sha256": "ac9411844da8b032c9e7c331c98808a5733cc2dd3e62d9196a42cf9883f73a76"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122018_GMI_GPM_024947_20180720065546",
+      "storm": "WP122018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122018_GMI_GPM_024947_20180720065546.npz",
+      "sha256": "4790ac7020bb0afa2400d9ec7fdd24b2acb034e1b10acbd3cb2451250a188e99",
+      "ir_scene_sha256": "c259139f93abc80fb326c8dab37a7cc9a2373a2ce8bc2c4570928b7fe27d17c5"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122018_GMI_GPM_025003_20180723205056",
+      "storm": "WP122018",
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\confirmation_inputs\\TCPRIMED_v01r01-final_WP122018_GMI_GPM_025003_20180723205056.npz",
+      "sha256": "d78ac25b55e5c6e35736dbdafd204a2d8346255c2019d01f75360c256bdda701",
+      "ir_scene_sha256": "6afb172e6a3b8b15deb92c15e2447b0c2bf0f5a790ba080e557c017b86a07ed8"
+    }
+  ],
+  "passes": 66,
+  "storms": 38,
+  "source_manifest_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "converter_equivalence_sha256": "57634dae180abccdcce3460097af4f743f5c7d99cfba6b51f68707254385ca83",
+  "converter_dependencies": {
+    "research\\final_round_20261112\\execution\\build_confirmation_inputs.py": "81fd4803648f756ebe06786dd29d85e36ab14d20aecedc9d575f5c8c5eb7f9b1",
+    "research\\problem_research_20261029\\control\\research_v5_temporal\\build_temporal.py": "aaf5601af1dd877f575dba9415ad3e125b55ef7057919676f34b8679ba21e83e",
+    "research\\problem_research_20261029\\control\\research_v5_temporal\\build_wv_temporal.py": "b90df776d9898c7547fce7f1de0c373adefa735f46afb124893df957602e2af4",
+    "research\\problem_research_20261029\\control\\research_v4_benchmarks\\train_scene_unet.py": "e0129226d7f8b284cfab0184e74c54b82a7254d3327c8d1e0e0dc67efdee8c3e",
+    "research\\problem_research_20261029\\control\\research_v6_10h\\build_parallax_geometry.py": "ab57b11f0cf7a24479c6170e0dfb39d3efe87a56279bbf405f00870bc0b56c88"
+  },
+  "builder_sha256": "1e0455c3fac5e8d45870a78432b94087127d652f12f928ec129d95c5b8547d15",
+  "target_labels_or_masks_read": false,
+  "seconds": 3.749686300288886
+}

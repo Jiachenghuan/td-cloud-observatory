@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE_METADATA_ONLY_THREE_COHORT_MEMBERSHIP_SUMMARY",
+  "UTC": "2026-11-25T12:24:02.838797+00:00",
+  "cohorts": {
+    "training": {
+      "storms": 107,
+      "passes": 177,
+      "support_cells": 124105,
+      "year_counts": {
+        "2016": 12,
+        "2017": 24,
+        "2018": 23,
+        "2019": 25,
+        "2020": 24,
+        "2021": 26,
+        "2022": 18,
+        "2023": 25
+      },
+      "passes_per_storm_counts": {
+        "1": 42,
+        "2": 60,
+        "3": 5
+      },
+      "source_ready_sha256": "96f5b04ed3120d090cb334ef39715f21056a7aa5b5989634109c6e43b7c7dba4",
+      "source_path": "research/final_round_20261112/execution/bank_local/READY.json"
+    },
+    "development": {
+      "storms": 20,
+      "passes": 35,
+      "support_cells": 24334,
+      "year_counts": {
+        "2016": 6,
+        "2017": 3,
+        "2018": 2,
+        "2019": 6,
+        "2020": 6,
+        "2021": 5,
+        "2022": 7
+      },
+      "passes_per_storm_counts": {
+        "1": 5,
+        "2": 15
+      },
+      "source_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+      "source_path": "research/research_sprint_20261125_20h/execution/development_bank/READY.json"
+    },
+    "confirmation": {
+      "storms": 38,
+      "passes": 66,
+      "support_cells": null,
+      "year_counts": {
+        "2016": 8,
+        "2017": 14,
+        "2018": 18,
+        "2019": 8,
+        "2020": 4,
+        "2021": 6,
+        "2022": 8
+      },
+      "passes_per_storm_counts": {
+        "1": 10,
+        "2": 28
+      },
+      "source_ready_sha256": "a7552c213fad480b6a42ae3612c6c09230eddcb9e4c5277ffa139516a9ad3c00",
+      "source_path": "research/research_sprint_20261125_20h/execution/confirmation_inputs/READY.json"
+    }
+  },
+  "pairwise_storm_overlap": false,
+  "temporal_holdout_claimed": false,
+  "new_confirmation_labels_read": false,
+  "year_basis": "Year from fixed satellite overpass identifier; counts are passes, not storms."
+}

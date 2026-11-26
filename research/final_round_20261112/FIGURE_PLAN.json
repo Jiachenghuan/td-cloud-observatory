@@ -1,0 +1,27 @@
+{
+  "status": "FIXED_BEFORE_FRESH_CONFIRMATION_OUTCOME_ACCESS",
+  "purpose": "Final explanatory HTML, without additional training or model selection",
+  "figures": [
+    {
+      "name": "all_storm_primary_differences",
+      "population": "Every new confirmation storm; no outcome-based exclusion",
+      "quantity": "Candidate3seed ensemble minus B_star3seed ensemble historical G in percentage points",
+      "uncertainty": "Only the preregistered paired-storm mean bootstrap CI; no independent-cell CI",
+      "order": "Storm ID order"
+    },
+    {
+      "name": "composition_calibration",
+      "quantity": "The preregistered fixed10bin storm/pass/cell-weighted soft-composition calibration, all four classes",
+      "interpretation": "Fraction calibration diagnostic, not event-label reliability or a replacement primary metric"
+    },
+    {
+      "name": "two_fixed_scene_examples",
+      "selection": "First available pass from each of the first two READY storms in the frozen confirmation acquisition order; select without reference values or model errors",
+      "panels": "Current B13 if its input channel is verified, reference16km convection fraction, B_star prediction, candidate prediction",
+      "display_support": "Same eligible reference cells for all composition panels; unobserved area grey; ring contours and km axes",
+      "interpretation": "Illustrations chosen before outcomes; not independent2km truth or validation of unobserved full-ring area"
+    }
+  ],
+  "outcome_access": "Only after all required predictions freeze and the one authorized unseal",
+  "no_change_to_scientific_matrix_statistics_or_adoption_rule": true
+}

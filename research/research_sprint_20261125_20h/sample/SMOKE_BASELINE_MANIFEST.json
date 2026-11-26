@@ -1,0 +1,16 @@
+{
+  "status": "BASELINE_INTERFACE_SMOKE_ONLY_NOT_FINAL_MODEL",
+  "choice": {
+    "tta": "tta",
+    "config": "B0",
+    "epoch": 160
+  },
+  "models": [
+    {
+      "checkpoint_relative": "research\\research_sprint_20261125_20h\\execution\\checkpoints\\B0_seed2026111201_epoch160.pt",
+      "checkpoint_sha256": "1e761bdb1f6cd67eee0b9afb687f36af36b25ac65a86b3361e9306110655862e",
+      "seed": 2026111201,
+      "weight": 1.0
+    }
+  ]
+}

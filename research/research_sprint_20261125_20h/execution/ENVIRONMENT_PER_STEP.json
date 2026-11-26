@@ -1,0 +1,30 @@
+{
+  "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "executable": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\.venv-sam31\\Scripts\\python.exe",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "h5py": "3.15.1",
+  "GPU": "NVIDIA GeForce RTX 5070",
+  "GPU_total_bytes": 12792037376,
+  "package_provenance": {
+    "h5py": "prior preserved optional_environment_probe_v1/deps readonly",
+    "torch_numpy_scipy": "See per-step environment entries: acquisition/feature import prioritizes preserved deps; student/teacherfit uses venv directly"
+  },
+  "new_packages_installed": false,
+  "training_and_teacher_fit_environment": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "torch": "2.10.0+cu128",
+    "numpy_path": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\.venv-sam31\\Lib\\site-packages\\numpy\\__init__.py",
+    "scipy_path": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\.venv-sam31\\Lib\\site-packages\\scipy\\__init__.py"
+  },
+  "feature_and_acquisition_environment": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "h5py": "3.15.1",
+    "import_precedence": "optional_environment_probe_v1/deps before environment packages"
+  }
+}

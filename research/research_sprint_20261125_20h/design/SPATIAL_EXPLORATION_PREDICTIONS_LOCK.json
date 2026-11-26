@@ -1,0 +1,16 @@
+{
+  "status": "NOT_TRIGGERED_FROZEN",
+  "UTC": "2026-11-25T12:59:44.586868+00:00",
+  "core_predictions_lock_sha256": "1a11a26a4dc0c662fd91039ed848efc7584272e122ffd9abbf5e728be3143dc4",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "decision_sha256": "c3a43c1a04aca83fa5292a4b94d9884c72d6a186af42b05ee738588dfa45de78",
+  "implementation_lock_sha256": "ef0be4db508fe2c62e939668623405fd8e56bde1bd3273fcc3086d957f8a22b8",
+  "protocol_hashes": {
+    "SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94",
+    "SPATIAL_EXPLORATION_ANALYSIS_PROTOCOL.json": "2169061d62743cb87e8fa46ec5b6666ce091de94b49f31c0b4d7ebdef82905ce"
+  },
+  "trigger_J": false,
+  "decision_status": "COMPLETE_SPATIAL_TRIGGER_EVALUATION",
+  "predictions": [],
+  "new_confirmation_labels_read": false
+}

@@ -1,0 +1,85 @@
+{
+  "key": "v01r01/final/2018/WP/24/TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947.nc",
+  "size": 15576262,
+  "ETag": "\"1f7aa414c0292e73de4880a286bebf7c-2\"",
+  "prefix_file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\prefix_1795604885204553700.bin",
+  "prefix_bytes": 0,
+  "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "chunks": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\0_1048575.part"
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\1048576_2097151.part"
+    },
+    {
+      "start": 2097152,
+      "end": 3145727,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\2097152_3145727.part"
+    },
+    {
+      "start": 3145728,
+      "end": 4194303,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\3145728_4194303.part"
+    },
+    {
+      "start": 4194304,
+      "end": 5242879,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\4194304_5242879.part"
+    },
+    {
+      "start": 5242880,
+      "end": 6291455,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\5242880_6291455.part"
+    },
+    {
+      "start": 6291456,
+      "end": 7340031,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\6291456_7340031.part"
+    },
+    {
+      "start": 7340032,
+      "end": 8388607,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\7340032_8388607.part"
+    },
+    {
+      "start": 8388608,
+      "end": 9437183,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\8388608_9437183.part"
+    },
+    {
+      "start": 9437184,
+      "end": 10485759,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\9437184_10485759.part"
+    },
+    {
+      "start": 10485760,
+      "end": 11534335,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\10485760_11534335.part"
+    },
+    {
+      "start": 11534336,
+      "end": 12582911,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\11534336_12582911.part"
+    },
+    {
+      "start": 12582912,
+      "end": 13631487,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\12582912_13631487.part"
+    },
+    {
+      "start": 13631488,
+      "end": 14680063,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\13631488_14680063.part"
+    },
+    {
+      "start": 14680064,
+      "end": 15576261,
+      "file": "C:\\Users\\Chenghuan Jia\\Desktop\\随机信号分析Project\\research\\research_sprint_20261125_20h\\execution\\source\\transport_range_cache_v7\\6b7c6a020d051c161054\\14680064_15576261.part"
+    }
+  ]
+}

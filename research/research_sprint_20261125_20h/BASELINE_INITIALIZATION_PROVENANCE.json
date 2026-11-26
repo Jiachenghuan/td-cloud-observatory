@@ -1,0 +1,32 @@
+{
+  "status": "READ_ONLY_BASELINE_INITIALIZATION_SOURCE_AUDIT",
+  "sources": [
+    {
+      "path": "research/final_round_20261112/execution/full_fits.py",
+      "sha256": "9de225d32cb72bef708417cec056011c316b75fe86ac371c4835eada0f658d94",
+      "definition": "train_full",
+      "line": 14,
+      "end_line": 42,
+      "external_weight_load_in_definition": false
+    },
+    {
+      "path": "research/final_round_20261112/execution/train_round.py",
+      "sha256": "8229ef250a8e594d235c05536fdbcef7c294156783f30b474f869b4a20c414f7",
+      "definition": "train_one",
+      "line": 111,
+      "end_line": 138,
+      "external_weight_load_in_definition": false
+    },
+    {
+      "path": "research/problem_research_20261029/control/research_v6_10h/gprof_backbone.py",
+      "sha256": "f0075e42b0e704b901f0ebb5645e22a881f6f1de795d6039f54f8d30ce240b0a",
+      "definition": "GprofComposition",
+      "line": 33,
+      "end_line": 48,
+      "external_weight_load_in_definition": false
+    }
+  ],
+  "finding": "Retained original full/fold trainer seeds new SharedGprof constructors and sets class-prior head bias from its own training subset. GprofComposition constructs modules from pinned TOML without loading published retrieval weights. Present continuation starts from the provided project-trained B0 checkpoints.",
+  "scope": "Source/provenance audit; does not rerun the historical160epoch training or establish new numerical equivalence.",
+  "new_confirmation_labels_read": false
+}

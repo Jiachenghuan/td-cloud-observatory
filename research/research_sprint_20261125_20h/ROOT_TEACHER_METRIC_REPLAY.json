@@ -1,0 +1,18 @@
+{
+  "status": "INDEPENDENT_ROOT_RECALCULATION",
+  "PMW": {
+    "G": 0.014178190380334854,
+    "MSE": 0.00793989934027195,
+    "storms": 107,
+    "passes": 177
+  },
+  "IR": {
+    "G": 0.035893525928258896,
+    "MSE": 0.027736278250813484,
+    "storms": 107,
+    "passes": 177
+  },
+  "target": "Teacher intersection composition on D, pass then storm equal weighting",
+  "code_independent_of_design_evaluation": true,
+  "new_reference_read": false
+}

@@ -1,0 +1,70 @@
+{
+  "status": "VERIFIED_ONCE_FROZEN_DEVELOPMENT_SELECTION_SUMMARY",
+  "UTC": "2026-11-25T12:38:44.286442+00:00",
+  "selection_sha256": "2f844019a0c3c6a775d61ab581ab23985fb5ec4a44b60273d1886c0644b204ef",
+  "baseline": {
+    "config": "D",
+    "epoch": 40,
+    "tta": "tta"
+  },
+  "candidate": {
+    "config": "E",
+    "epoch": 40,
+    "tta": "tta"
+  },
+  "baseline_score": {
+    "config": "D",
+    "epoch": 40,
+    "tta": "tta",
+    "G": 0.031830380507237674,
+    "MSE": 0.02687341871438963,
+    "observed_G": 0.03183296309413369
+  },
+  "candidate_score": {
+    "config": "E",
+    "epoch": 40,
+    "tta": "tta",
+    "G": 0.03112440730531573,
+    "MSE": 0.026011246497815062,
+    "observed_G": 0.031126018344053274
+  },
+  "relative_G_reduction": 0.02217922596814126,
+  "MSE_ratio": 0.9679172856368695,
+  "development_guard_passed": true,
+  "paired_seed_diagnostics": [
+    {
+      "seed": 2026111201,
+      "E_G": 0.03292357651452216,
+      "D_G": 0.03384643792771894,
+      "G_difference": -0.0009228614131967863,
+      "E_MSE": 0.02808926140438995,
+      "D_MSE": 0.029261683723888366,
+      "MSE_difference": -0.0011724223194984167
+    },
+    {
+      "seed": 2026111211,
+      "E_G": 0.03057630777810526,
+      "D_G": 0.030637202738214207,
+      "G_difference": -6.0894960108946045e-05,
+      "E_MSE": 0.02678309260448619,
+      "D_MSE": 0.02782873695702942,
+      "MSE_difference": -0.001045644352543229
+    },
+    {
+      "seed": 2026111221,
+      "E_G": 0.0326835781495214,
+      "D_G": 0.03417665100520168,
+      "G_difference": -0.0014930728556802816,
+      "E_MSE": 0.027396393267573087,
+      "D_MSE": 0.028845765511937543,
+      "MSE_difference": -0.0014493722443644566
+    }
+  ],
+  "required_blind_predictions": 15,
+  "all27_prediction_inputs_reverified_by_original_frozen_selection_loader": true,
+  "primary_numerical_code_unchanged": true,
+  "spatial_J_development_gate": false,
+  "J_interpretation": "Development half of exact J trigger is false. Formal exploration decision still waits for terminal spatial teacher; no relabeling of this rule as5percent or CI significance.",
+  "scope": "Previously exposed20storms, selection/development evidence only; no new confirmation conclusions or score-based sample changes.",
+  "new_confirmation_labels_read": false
+}

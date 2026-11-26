@@ -1,0 +1,5 @@
+# Verified numerical environment: Python 3.12.14.
+# The measured GPU runtime used torch 2.10.0+cu128; choose an appropriate
+# PyTorch build for your machine. CPU inference is supported.
+numpy==1.26.4
+torch==2.10.0

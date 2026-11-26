@@ -1,0 +1,127 @@
+{
+  "status": "FROZEN_CORE_IMPLEMENTATION_BEFORE_FORMAL_NEW_STUDENT_OUTCOMES",
+  "version": "sprint_core_v1",
+  "date": "2026-11-25",
+  "deadline_UTC": "2026-11-26T06:03:35Z",
+  "science_stop_UTC": "2026-11-26T03:03:35Z",
+  "confirmation_acquisition_cutoff_UTC": "2026-11-25T22:03:35Z",
+  "ownership": "Execution owns one GPU queue; design writes only design directory; all new files on C; old round evidence immutable.",
+  "cohorts": {
+    "student_training": "Original107storms/177passes only. B0 full160 already trained on these; no warm-start107CV is independent validation.",
+    "development": "Old exposed20storms/35passes; used for one student policy selection, never promoted to fresh confirmation. No teacher fit/calibration or student update.",
+    "confirmation": "First40 mechanically eligible newstorms in pre-frozen44-candidate order; stop at40, exhaustion, or12h cutoff. No label distribution/model-score stopping; report actual N and shortfall below20."
+  },
+  "models": {
+    "B0": "Original3seed full160, zero additional updates.",
+    "C": "Continuation of B0 with original supervised fullcell CE.",
+    "D": "Same continuation plus calibrated cross-fitted KD on DPR-supported cells.",
+    "E": "Same continuation plus redistribution of half KD budget onto all valid strictly outside-DPR microwave cells; fixed primary candidate."
+  },
+  "student": {
+    "seeds": [
+      2026111201,
+      2026111211,
+      2026111221
+    ],
+    "backbone": "Unchanged shared GPROF,22IR/geometry channels, no GMI or label-support input.",
+    "epochs": 40,
+    "checkpoints": [
+      20,
+      40
+    ],
+    "batch_size": 2,
+    "precision": "BF16 as verified by execution",
+    "optimizer": "Fresh AdamW for every config, no inherited moments",
+    "lr": 0.00003,
+    "lr_end": 0.000003,
+    "lr_schedule": "cosine over40epochs",
+    "weight_decay": 0.001,
+    "gradient_clip": 5,
+    "pairing": "Within each seed, same B0 checkpoint SHA, batch order, per-pass stormweights, optimizer-update count, D4 transforms. Apply same spatial transform to Y, teacher probabilities and KD masks. No method-specific early stopping.",
+    "inference": "D4 probability mean only; same three seeds averaged in probability space. No identity/TTA search or individual-seed selection."
+  },
+  "grid": {
+    "cells": "65x65 square, original3069 circle cells",
+    "cell_spacing_km": 16,
+    "queries_per_cell": 64,
+    "query_spacing_km": 2,
+    "interpretation": "Numerical support integration only; no independent2km ground truth or resolution claim."
+  },
+  "microwave_features": {
+    "channels_S1": [
+      "TB_10.65H",
+      "TB_10.65V",
+      "TB_18.7H",
+      "TB_18.7V",
+      "TB_23.8V",
+      "TB_36.64H",
+      "TB_36.64V",
+      "TB_89.0H",
+      "TB_89.0V"
+    ],
+    "channels_S2": [
+      "TB_166.0H",
+      "TB_166.0V",
+      "TB_183.31_3.0V",
+      "TB_183.31_7.0V"
+    ],
+    "mapping": "Each swath uses its own latitude/longitude/ScanTime. Nearest geolocated center; S1<=8km,S2<=5km. These are center-association tolerances, not sensor IFOV.",
+    "validity": "All13channels finite and inside declared valid_range with fill/missing removed; no GPROF/CORRA retrieval variables.",
+    "S1_S2_max_time_difference_seconds": 180,
+    "AHI_matching": "Unified nearest10minute nominal current AHI UTC for all177passes; each S1/S2 mapped ScanTime within900s. Nominal timing proxy, not HSD pixel/line clock.",
+    "teacher_DPR_matching": "Both mapped S1/S2 ScanTime separately within180s of matched DPR ScanTime for each supervised query.60s rejected by engineering evidence64–70s conical/along-track offset.",
+    "minimum_valid_queries_per_cell": 52,
+    "feature_vector": "For each of13TBs, mean and population std(ddof0) over common valid microwave queries; fixed order13means+13stds+x/500+y/500=28.",
+    "normalization": "Weighted feature mean/std fitted on teacher-fit storms only, floorstd1e-6. Freeze and apply to calibration/heldout/extension.",
+    "target": "Four-class soft composition on original known DPR queries intersected with microwave/time validity, >=52queries. Class codes[0,1,2,4]. Record deviation from original Y. Original student CE target Y and eligible mask unchanged."
+  },
+  "support": {
+    "D": "Original eligible DPR cell AND teacherjoint>=52 AND microwavefeaturevalid.",
+    "extension": "Microwavefeaturevalid AND zero of64queries has any valid DPR geolocation center within4km (irrespective precipitation class); strict geometric outside support. Do not turn unknown/other classes into extension.",
+    "boundary": "Partially radar-covered noneligible cells are not KD extension. No support mask enters inference input.",
+    "minimum_D_cells": 10,
+    "minimum_extension_cells": 10
+  },
+  "teacher": {
+    "architecture": "MLP28->64ReLU->64ReLU->4 logits",
+    "epochs": 200,
+    "batch_size": 4096,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "Soft target CE, storm/pass/cell equal nested weights",
+    "seed": 2026112501,
+    "crossfit": "Reuse original5stormfold assignment. For each heldout fold, partition other storms by SHA256('2026112501|outer<fold>|<storm>'); lowest ceil(.2*n) independent calibration storms, remaining fit. Fit, calibration, heldout storm sets disjoint. Fit preprocessing only fit subset. Every training storm receives only its outerheldout teacher prediction.",
+    "calibration": "One scalar temperature T in[.5,5], scipy bounded minimization of storm/pass/cell weighted softCE on calibration storms only. q=softmax(logits/T). No pseudo-target storm labels in calibration.",
+    "teacher_pseudo_targets": "Each original training pass gets fixed float32 q[4,65,65] from its sole outerheldout teacher+temperature; invalid cells uniform but all KD masksFalse. Teacher training does not use old20 or newconfirmation.",
+    "diagnostics": "Crossfitted teacher Brier/softCE/G and fixed10bin calibration onD only; uncalibrated-vs-calibrated descriptive. Extension feature/entropy/support shift quantified without claiming known off-swath accuracy."
+  },
+  "loss": {
+    "supervised": "Original fullcell CE pass loss and original storm/pass weighting.",
+    "KD": "CE(q_teacher,p_student_full16), KD temperature1 and noT^2 factor; KL has same student gradients if preferred but report exact objective.",
+    "C": "CE",
+    "D": "CE+.5*mean_D(KD)",
+    "E": "CE+.25*mean_D(KD)+.25*mean_extension(KD)",
+    "fallback": "If D>=10 but extension<10, D andE both CE+.5mean_D(KD). If D<10, D andE both CE. Every pass processed in all configs. Log fallback counts; never increase KD total with cell count.",
+    "claim": "E−D tests supervision-budget redistribution from radar support to broader PMW support, not pure addition while original-support contribution stays unchanged."
+  },
+  "artifact_interface": {
+    "perpass_NPZ": [
+      "q_teacher float32[4,65,65]",
+      "mask_dpr bool[65,65]",
+      "mask_ext bool[65,65]",
+      "feature_valid bool[65,65]",
+      "teacher_target float32[4,65,65] onlyDvalid",
+      "pass_id",
+      "storm",
+      "class_order=[0,1,2,4]"
+    ],
+    "JSON": "Store matched-query counts, clock/distance quantiles, cell counts, feature/teacher/checkpoint/source hashes, outerfold, fit/calibration/heldout storm IDs, normalization and T; prove targetstorm excluded from fit/calibration. Preserve masks and pseudo-targets immutable after READY."
+  },
+  "reference_provenance": {
+    "corrected": "Precipitation type is DPR/radar-derived, stored in TC PRIMED combined-product group. Product location does not imply GMI-derived type target.",
+    "scope": "Satellite retrieval type reference, not independently validated ground truth; instruments co-orbit and observations share scene/time. No direct target circularity asserted from group name.",
+    "source": "https://rammb-data.cira.colostate.edu/tcprimed/documentation.html"
+  },
+  "amendments": "Core numbers are fixed now. Necessary implementation repairs or at most one controller-authorized development-guided exploration require dated before/after hashes and disclosure before any fresh outcome access; original core remains complete and reported."
+}

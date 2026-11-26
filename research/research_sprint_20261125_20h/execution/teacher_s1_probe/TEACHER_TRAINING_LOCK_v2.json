@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_DESCRIPTIVE_S1_PROBE",
+  "protocol_sha256": "c2c8820b52efa87be6647bc5d1889599300a0a23e59fe9429a6b48b29dec5a08",
+  "contract_sha256": "54acd83a71a685c838eabbd8a353ef78a913ed5274674f0eac6e38a5fea0ff55",
+  "feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+  "supplement_sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e",
+  "feature_lock_sha256": "799f63d9043fd8bd82cab9d975427a9fce172361443237e54c2d1f37bf439d7b",
+  "teacher_code_sha256": "a3a029074643c94070f5109c933fd54aa208850e7ce0ee3cadaf65286e9ffcd3",
+  "feature_code_sha256": "ae15dcfbb1c282ce1928e45b6a523198c039d1e7cdde5517b7e5eab5b0ad808b",
+  "folds_sha256": "d736b8e5ea9da321ed254bdf8d7de6d844693c31229efdc779e357d8d2d14b27",
+  "epochs": 200,
+  "batch": 4096,
+  "seed": 2026112501
+}

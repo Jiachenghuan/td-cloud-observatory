@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN_BEFORE_SPATIAL_GPU_FIT",
+  "UTC": "2026-11-25T11:40:13Z",
+  "protocol_sha256": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94",
+  "secondary_protocol_sha256": "2169061d62743cb87e8fa46ec5b6666ce091de94b49f31c0b4d7ebdef82905ce",
+  "secondary_implementation_lock_sha256": "ef0be4db508fe2c62e939668623405fd8e56bde1bd3273fcc3086d957f8a22b8",
+  "code_hashes": {
+    "spatial_teacher_model.py": "f54f9e22574391c28c3861b5380384bfd786623bdda7fd0be379046f4d524dd2",
+    "check_spatial_teacher_cpu.py": "3b34b626060b490c1d13b98a3d583bcf2b339eb56788fdea33d296dc24a8bafb",
+    "fit_spatial_teacher.py": "e71e5d421ba7e5626fd79ba36e64adf7960504f65f0d8234478476644565cebd",
+    "train_student_J.py": "5b72e3d87dcfd383f4e1f6e3f070268d9ad998d70117127227b9655e5200a476",
+    "run_spatial_exploration_queue.py": "025f0e8bcd785721fc0c2ab69135be50689a8007015cdcc40700c1c3476bd526",
+    "predict_development.py": "0c0895f7a0b20f445ab38dc5e233e7511dafa45d7145b64cc29cf7ede175fb24",
+    "predict_confirmation_blind.py": "be82107e539cdfd8252b52b3eae9d7584cf006d2a48f63027e8f6bfc5b50f122"
+  },
+  "CPU_engineering_check_sha256": "8a621e13b46db477a96f8a30b1fe580a0ed4defc0bdf5a3364fa0955a34479bd",
+  "evaluation_core_sha256": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7",
+  "teacher_parameters": 52528,
+  "original_core_files_changed": false,
+  "queue_order": [
+    "core",
+    "coreblind",
+    "Ireproduction",
+    "spatialteacher",
+    "conditionalJ"
+  ],
+  "new_reference_extractor": "unseal_confirmation_reference_v2.py",
+  "new_reference_extractor_sha256": "24a63da549f8d9a43e03a7b30349848ce5a8a5b94072a0bd6391868bfdf234e3",
+  "new_reference_extractor_executed": false,
+  "revision_UTC": "2026-11-25T11:44:22Z",
+  "prior_code_lock_sha256": "aa3508ee93d6292f2f23ced0184904bbf415606486b6ccc99514113a23b8ee76",
+  "engineering_repair": "Before any GPUfit: prevent a duplicate invocation from overwriting an already committed RESULT/PSEUDO_LOCK. Scientific computation unchanged; archived previous producer."
+}

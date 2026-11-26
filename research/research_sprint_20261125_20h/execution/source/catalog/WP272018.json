@@ -1,0 +1,47 @@
+{
+  "year": 2018,
+  "ATCF_ID": "WP272018",
+  "prefix": "v01r01/final/2018/WP/27/",
+  "hash": "d34552c5b50eda2eac95ff7c59612ec1a8ba6bfb9dba9fe1964e3d6acb22e3e5",
+  "original_rank_1based": 221,
+  "new_candidate_index": 145,
+  "v6_candidate_rank": 98,
+  "allocation": "sealed_external_test",
+  "final_round_rank": 66,
+  "sprint_rank": 34,
+  "files": [
+    {
+      "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025740_20180909055150.nc",
+      "bytes": 18040835,
+      "UTC": "20180909055150",
+      "ETag": "\"69108947b5013d0f02b19f64aa2ad827-3\""
+    },
+    {
+      "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227.nc",
+      "bytes": 18425275,
+      "UTC": "20180910162227",
+      "ETag": "\"6d9116205afa61be175917e0e4a1b114-3\""
+    },
+    {
+      "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120.nc",
+      "bytes": 17344243,
+      "UTC": "20180911054120",
+      "ETag": "\"b054f8078a9e5e67bdaabc6b34bd8246-3\""
+    },
+    {
+      "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025793_20180912161150.nc",
+      "bytes": 15499108,
+      "UTC": "20180912161150",
+      "ETag": "\"0c328a09bd49b58f28528d58225fafba-2\""
+    },
+    {
+      "key": "v01r01/final/2018/WP/27/TCPRIMED_v01r01-final_WP272018_GMI_GPM_025802_20180913053023.nc",
+      "bytes": 14963479,
+      "UTC": "20180913053023",
+      "ETag": "\"9569329b3bae448a657939be229249bf-2\""
+    }
+  ],
+  "catalog_URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/?list-type=2&prefix=v01r01%2Ffinal%2F2018%2FWP%2F27%2F&max-keys=1000",
+  "listing_sha256": "3c4a98a7793609c95bfb850ed48350f5841fd9b227dff0163c9c73f7eb4c6448",
+  "class_statistics": "NOT_READ"
+}

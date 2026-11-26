@@ -1,0 +1,37 @@
+{
+  "status": "B0_FIVE_FOLD_OOF_HASH_AND_RESOURCE_CHECK_PASS",
+  "UTC": "2026-11-18T13:11:07.520350+00:00",
+  "B0_oof_sha256": "cf31e01ba1cf58415be6fbcd29d1e1a34e98f720cb32a2bbacf17899a689e939",
+  "B0_oof_result_sha256": "48cd64f8ff5f0e6783ce6e21e17127bf27553601825fce1d3ffa2863d53f313b",
+  "B0_rows": 124105,
+  "B0_policy_records": 6,
+  "completed_CV_fits": 10,
+  "GPU_completed_phase_seconds_including_failed_attempts": 24234.61656809412,
+  "GPU_reserved_active_phase_seconds": 120,
+  "GPU_charged_plus_reserved_hours": 6.765171268915033,
+  "GPU_hard_budget_hours": 40,
+  "GPU_hard_budget_remaining_hours": 33.23482873108497,
+  "B0_fold_training_seconds": [
+    2120.2019120994955,
+    3856.652573402971,
+    2293.395433001686,
+    2072.150176994968,
+    2056.037131098099
+  ],
+  "recent_fold4_last40_epoch_mean_seconds": 12.597822365001775,
+  "recent_fold4_last10_epoch_mean_seconds": 12.631852490082384,
+  "new_combined_storage_bytes": 10804700976,
+  "new_F_storage_bytes": {
+    "new_confirmation": 4209265445,
+    "shared_bank": 2430700430,
+    "models": 1733981969,
+    "confirmation_inputs": 0,
+    "confirmation_predictions": 0,
+    "confirmation_reference": 0
+  },
+  "active_C_bank_bytes": 2430753132,
+  "C_free_bytes": 72004464640,
+  "F_free_bytes": 37580505088,
+  "selection_lock_exists": false,
+  "new_confirmation_labels_unsealed": false
+}

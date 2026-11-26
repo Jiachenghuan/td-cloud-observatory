@@ -1,0 +1,16 @@
+{
+  "status": "TESTED_FROZEN_EXPLORATORY_IMPLEMENTATION",
+  "UTC": "2026-11-25T11:28:02.930296+00:00",
+  "code_sha256": "43b0ea2aaa907ff1cc642aa504a25d3d723b96d4dfd3a5bb547729ff3bc63d82",
+  "protocol_hashes": {
+    "SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94",
+    "SPATIAL_EXPLORATION_ANALYSIS_PROTOCOL.json": "2169061d62743cb87e8fa46ec5b6666ce091de94b49f31c0b4d7ebdef82905ce"
+  },
+  "primary_implementation_lock_sha256": "3a62ba4dcf43af5952aa5e77a03273dd871eca6476b061b0c860a2d30f583e59",
+  "test_result_sha256": "9c6b78fc2f5f46bf59dc7112149285da92022832b95902f247bd1403039a7cd1",
+  "test_code_sha256": "3b7e201c9b6af2aea8c3d6409dbd12dcfa59c60c25fa4a6f278064182ed3f52c",
+  "primary_numerical_scripts_unchanged": true,
+  "trigger": "Exact predeclared conjunction, teacher G/MSE tolerance1e-8, no other scientific condition",
+  "secondary": "J40−E40 and J40−frozenBstar, paired descriptive CIs only, no p-values or adoption/reselection",
+  "new_confirmation_labels_read": false
+}

@@ -1,0 +1,45 @@
+{
+  "status": "FROZEN_BEFORE_FIRST_FORMAL_CONTINUATION",
+  "seeds": [
+    2026111201,
+    2026111211,
+    2026111221
+  ],
+  "configs": [
+    "C",
+    "D",
+    "E",
+    "I"
+  ],
+  "epochs": 40,
+  "checkpoints": [
+    20,
+    40
+  ],
+  "batch": 2,
+  "lr_start": 3e-05,
+  "lr_end": 3e-06,
+  "weight_decay": 0.001,
+  "gradient_clip": 5,
+  "bank_hashes": {
+    "X.npy": "4e4d1918c288263f521f57781d88447d31c28a469a5dfbc81925820cd69bf8cc",
+    "Y.npy": "6982512a930bba34480d0944e52bb3d010e5e2debea4d9b52050138a6545cd4f",
+    "M.npy": "5a18ed26ed62dac4bd6b292af89ced3f452202213b0b7523cf0f83a9bc43ddb8",
+    "NC.npy": "3cd94d820b8aba3db91bcd3f7984f11bee16a663579e52435c329b7656709e2e",
+    "NID.npy": "55dfcc6cb6660c3c0d14a17794c1c7274e54c7300fe1b93645f682798e238c4b",
+    "ROWS.npz": "4afe16e3c38cc1e1de04d86d7ed33387fa51d9436fefd4ecc66a7fee2b70ad50"
+  },
+  "trainer_sha256": "bb08cb6d5ca18fd3d67bc0be1d75fe762d06009560a08c168720113b3997fde0",
+  "initial_checkpoints": {
+    "2026111201": "1e761bdb1f6cd67eee0b9afb687f36af36b25ac65a86b3361e9306110655862e",
+    "2026111211": "cf3ad3cccd96d9c8ace4023a02c07f1999541b10c13b16fd553813ae4622a018",
+    "2026111221": "d9d1528872f62522f1ad6682f34c163a863a0476f8b671a177c061aedfb1a9f1"
+  },
+  "same_batch_order_and_D4_across_configs": true,
+  "teacher_contract": "13TB mean/std + xy; storm crossfit; independent calibration; scalarT; C0/D.5D/E.25D+.25extension; fixed per-pass KD mass",
+  "new_confirmation_labels_read": false,
+  "parent_lock_sha256": "e57496c7337dc1bf94efdb53e31b6d9cf8bf4c70dfdf5e9d924f264f90190dbf",
+  "supplement_sha256": "0013d66e45a2a9d4486ce78cb3bc5e5f28e403e9ba9fc125db0b0e5a139cef3e",
+  "IR_teacher_probability_sha256": "a72af7a76f2d50246db459e3db3d0d047a729faf4810449fa264fe5848da6574",
+  "revision": "Add strict OOF IRteacher I only; originalC/D/E math unchanged; C originaltrainer retained"
+}

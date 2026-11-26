@@ -1,0 +1,95 @@
+{
+  "status": "VERIFIED_SPATIAL_REPRODUCTION_PLAN",
+  "stage": "teacher",
+  "work_units": "Five fixed 50-epoch residual teachers, original partitions and independent calibration",
+  "dependencies": [
+    {
+      "path": "research/research_sprint_20261125_20h/execution/spatial_teacher_model.py",
+      "sha256": "f54f9e22574391c28c3861b5380384bfd786623bdda7fd0be379046f4d524dd2"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/check_spatial_teacher_cpu.py",
+      "sha256": "3b34b626060b490c1d13b98a3d583bcf2b339eb56788fdea33d296dc24a8bafb"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/fit_spatial_teacher.py",
+      "sha256": "e71e5d421ba7e5626fd79ba36e64adf7960504f65f0d8234478476644565cebd"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/train_student_J.py",
+      "sha256": "5b72e3d87dcfd383f4e1f6e3f070268d9ad998d70117127227b9655e5200a476"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/run_spatial_exploration_queue.py",
+      "sha256": "025f0e8bcd785721fc0c2ab69135be50689a8007015cdcc40700c1c3476bd526"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/predict_development.py",
+      "sha256": "0c0895f7a0b20f445ab38dc5e233e7511dafa45d7145b64cc29cf7ede175fb24"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/predict_confirmation_blind.py",
+      "sha256": "be82107e539cdfd8252b52b3eae9d7584cf006d2a48f63027e8f6bfc5b50f122"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/design/SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json",
+      "sha256": "92654f2ea3f24a0601b84d7c07f7b537c9f62e0a70faebd1f38809c2b4202d94"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/design/evaluation_core.py",
+      "sha256": "20f9604616db8f4d0e110e8752aa9f40461207380af5fc5b6010800d9fa65ea7"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher_spatial_probe/CPU_ENGINEERING_CHECK.json",
+      "sha256": "8a621e13b46db477a96f8a30b1fe580a0ed4defc0bdf5a3364fa0955a34479bd"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/FEATURES.npz",
+      "sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/PSEUDO.npz",
+      "sha256": "dfe6b1fd2961e36aa157c8b0d791e77cc1d3827dcbc4e1953f5b66990ceeb2a8"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/PSEUDO_LOCK.json",
+      "sha256": "59fa63b008aab452953da190508fe6d8433e9d78f5575fb039e582045b6a0dac"
+    },
+    {
+      "path": "research/final_round_20261112/execution/bank_local/X.npy",
+      "sha256": "4e4d1918c288263f521f57781d88447d31c28a469a5dfbc81925820cd69bf8cc"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/TEACHER_fold0.pt",
+      "sha256": "f67262a363cd199ea037fa13003b2d3f2f69e214ee5bbcd1872fb70e0c00a7ae"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/TEACHER_fold1.pt",
+      "sha256": "a9babf931b26ce724b11c8699c4f8902fb2478563e357b8349c1be8425134696"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/TEACHER_fold2.pt",
+      "sha256": "28dd2b2ce61b3af452a17803b8a6998c1d2ae27deef4b31de37b8bd07f754eeb"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/TEACHER_fold3.pt",
+      "sha256": "94d6e3e94b1e37aef0465c7db0489131e7fa9074569b8289fdb33495fdbbf987"
+    },
+    {
+      "path": "research/research_sprint_20261125_20h/execution/teacher/TEACHER_fold4.pt",
+      "sha256": "6c5d971d8557dc67edd0997af4828c0746bd04a228442c0a8ba2084ffdcf4293"
+    }
+  ],
+  "output": "C:\\Users\\Chenghuan Jia\\Desktop\\\u968f\u673a\u4fe1\u53f7\u5206\u6790Project\\reproductions\\spatial_dry_plan_v2",
+  "adapter_sha256": "b0875bc300ad01d09cada1ab0ab90f50a72b9f90c4d5c7db85bc39338f9f9c28",
+  "scientific_changes": false,
+  "operational_changes": [
+    "New output directory",
+    "Expired calendar cutoff removed",
+    "Free-space floor 5 GiB"
+  ],
+  "allocation_cap_seconds": 3600,
+  "original_artifacts_overwritten": false,
+  "will_train": false,
+  "requires_GPU_for_actual_fit": true
+}

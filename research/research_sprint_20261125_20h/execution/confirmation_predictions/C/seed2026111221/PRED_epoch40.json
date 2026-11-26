@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE_BLIND_IR_ONLY_PREDICTION",
+  "config": "C",
+  "seed": 2026111221,
+  "epoch": 40,
+  "passes": 66,
+  "storms": 38,
+  "checkpoint_sha256": "7ebe355f17e57121e54b0e54e0a18b09b10ac461440edc07aa7a57f650ed0ba4",
+  "input_ready_sha256": "a7552c213fad480b6a42ae3612c6c09230eddcb9e4c5277ffa139516a9ad3c00",
+  "prediction_sha256": "94925b078fa6607a10d80a9c62ded74f9ff02fe5a872d9b14f69397f1e35a893",
+  "predictor_sha256": "be82107e539cdfd8252b52b3eae9d7584cf006d2a48f63027e8f6bfc5b50f122",
+  "seconds": 20.53086580010131,
+  "D4_transforms": 8,
+  "new_reference_or_support_read": false,
+  "only_inference_input": "22channel IR/geometry X"
+}

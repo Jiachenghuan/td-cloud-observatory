@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{All Fixed Methods on Confirmation Storms}
+\label{tab:policies}\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Method & Radial $G$ & Cell MSE \\
+\midrule
+Original IR (B0) & 0.035855 & 0.029358 \\
+CE continuation (C) & 0.035443 & 0.029260 \\
+Overlap PMW (D) & 0.034990 & 0.028911 \\
+IR self-teacher (I) & 0.034603 & 0.028099 \\
+Expanded PMW (E) & \textbf{0.032977} & \textbf{0.027646} \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{.97\columnwidth}{\scriptsize B0 uses the original 160-epoch checkpoints. The other methods use 40 continuation epochs. All predictions average three seeds and eight geometric transforms. Lower is better.}
+\end{table}

@@ -1,0 +1,39 @@
+{
+  "status": "SAME_SEED_CHECKPOINT_COMPARISON",
+  "scope": "Development only; interrupted attempt excluded from selection.",
+  "config": "S",
+  "fold": 0,
+  "seed": 2026111201,
+  "epoch": 40,
+  "plan_values_identical": true,
+  "prediction_identity_arrays_equal": true,
+  "probability_differences": {
+    "identity_full": {
+      "mean_absolute": 0.017787769735968836,
+      "max_absolute": 0.44225896894931793
+    },
+    "identity_observed": {
+      "mean_absolute": 0.01778733708306863,
+      "max_absolute": 0.43734511733055115
+    },
+    "tta_full": {
+      "mean_absolute": 0.01519411518155391,
+      "max_absolute": 0.39674487709999084
+    },
+    "tta_observed": {
+      "mean_absolute": 0.015194669134133495,
+      "max_absolute": 0.39674466848373413
+    }
+  },
+  "prediction_files": [
+    {
+      "path": "research\\final_round_20261112\\execution\\models\\_interrupted\\S_seed2026111201_fold0_20261112T192348\\PRED_epoch40.npz",
+      "sha256": "ddfbfb056e0f95f268f932037c9f129bf1d26b05b7baa8c28b2318a23e2101f8"
+    },
+    {
+      "path": "research\\final_round_20261112\\execution\\models\\S\\seed2026111201\\fold0\\PRED_epoch40.npz",
+      "sha256": "1d69316215301cab192007c2adb9cd8d0e02a9c9907186771b3a3239fcba43cc"
+    }
+  ],
+  "interpretation": "The resumed run and interrupted run used the same training plan, storm membership, seed and frozen code. Their epoch-40 probabilities differ. The training procedure did not require bit-for-bit replay; the exact cause of the difference has not been established. The single scheduled full rerun is the designated result regardless of its score."
+}

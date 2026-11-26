@@ -1,0 +1,83 @@
+{
+  "year": 2022,
+  "ATCF_ID": "WP142022",
+  "prefix": "v01r01/final/2022/WP/14/",
+  "hash": "b58c8d553cf924ada77c6152ab3c34f4dd6a509a8783a8692ab5fdea46fc0030",
+  "original_rank_1based": 193,
+  "new_candidate_index": 118,
+  "v6_candidate_rank": 71,
+  "allocation": "sealed_external_test",
+  "final_round_rank": 39,
+  "sprint_rank": 7,
+  "files": [
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423.nc",
+      "bytes": 13759255,
+      "UTC": "20220905111423",
+      "ETag": "\"50cc7d88c2d6f556336b1f9c1a5f4a29-2\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048415_20220905210156.nc",
+      "bytes": 15414272,
+      "UTC": "20220905210156",
+      "ETag": "\"da5c0721653b5cdaa543ebf593f4d30c-2\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048424_20220906102113.nc",
+      "bytes": 17403357,
+      "UTC": "20220906102113",
+      "ETag": "\"811992cbf2fac540e508a740d478d62a-3\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048455_20220908101102.nc",
+      "bytes": 15893843,
+      "UTC": "20220908101102",
+      "ETag": "\"54cb03dc134647271854ad0361e937c8-2\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048477_20220909204306.nc",
+      "bytes": 12536946,
+      "UTC": "20220909204306",
+      "ETag": "\"199c98f8d4bf9795777df3c04be34184-2\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048486_20220910100145.nc",
+      "bytes": 12887358,
+      "UTC": "20220910100145",
+      "ETag": "\"41eaa1e081057df325b37062556fb46c-2\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048508_20220911203155.nc",
+      "bytes": 19833029,
+      "UTC": "20220911203155",
+      "ETag": "\"bcfb68e66224c67a9b595046cbab70a5-3\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048517_20220912095253.nc",
+      "bytes": 17057137,
+      "UTC": "20220912095253",
+      "ETag": "\"7a9b4d54ad4e3abc17f5f9ff75d6e593-3\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048548_20220914094401.nc",
+      "bytes": 19608488,
+      "UTC": "20220914094401",
+      "ETag": "\"d1f58b5f64e12fe9f82015e46f5ce224-3\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048554_20220914192801.nc",
+      "bytes": 19259587,
+      "UTC": "20220914192801",
+      "ETag": "\"9427f13bf2d356d12b7da5709cdf5625-3\""
+    },
+    {
+      "key": "v01r01/final/2022/WP/14/TCPRIMED_v01r01-final_WP142022_GMI_GPM_048579_20220916093646.nc",
+      "bytes": 18149917,
+      "UTC": "20220916093646",
+      "ETag": "\"5e707ce15d0d2f5186330c0ea650e507-3\""
+    }
+  ],
+  "catalog_URL": "https://noaa-nesdis-tcprimed-pds.s3.amazonaws.com/?list-type=2&prefix=v01r01%2Ffinal%2F2022%2FWP%2F14%2F&max-keys=1000",
+  "listing_sha256": "ef38637a039e5e634de0d205022cef1f711c2cc0ac8814f10da7d9c4de37b355",
+  "class_statistics": "NOT_READ"
+}

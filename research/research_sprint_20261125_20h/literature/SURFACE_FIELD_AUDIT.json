@@ -1,0 +1,498 @@
+{
+  "scope": "Three previously exposed development passes; native cropped-swath counts, not eligible-grid or all-107 coverage. No new sprint raw/labels read.",
+  "records": [
+    {
+      "path": "research\\problem_research_20261029\\execution\\research_v6_10h\\additional_development\\raw_GMI\\TCPRIMED_v01r01-final_WP072019_GMI_GPM_030719_20190726075226.nc",
+      "sha256": "7e724ac0a40cb217a271be015100c9df7e462a4d0e3a819842b160d315843ab7",
+      "fields": {
+        "passive_microwave/S1/surface_type": {
+          "shape": [
+            138,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[4, 5]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "4"
+          },
+          "counts": {
+            "0": 27744,
+            "1": 2754
+          }
+        },
+        "passive_microwave/S2/surface_type": {
+          "shape": [
+            137,
+            175
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[6, 7]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "6"
+          },
+          "counts": {
+            "0": 21638,
+            "1": 2337
+          }
+        },
+        "radar_radiometer/KuGMI/surfaceType": {
+          "shape": [
+            363,
+            49
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[13, 14]",
+            "long_name": "Type of surface in precipitation radar field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "valid_range": "[0, 399]",
+            "type_index": "0_to_99 100_to_199 200_to_299 300_to_399",
+            "index_meanings": "ocean land coast inland_water",
+            "scan_type": "cross-track",
+            "nadir_along_track_IFOV": "5.04 km",
+            "nadir_across_track_IFOV": "5.04 km",
+            "edge_along_track_IFOV": "5.04 km",
+            "edge_across_track_IFOV": "5.57 km",
+            "_FillValue": "[-9999]",
+            "missing_value": "[-9999]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "13"
+          },
+          "counts": {
+            "0": 17164,
+            "101": 33,
+            "102": 2,
+            "103": 29,
+            "105": 12,
+            "106": 3,
+            "108": 103,
+            "110": 3,
+            "113": 1,
+            "114": 56,
+            "115": 203,
+            "200": 8,
+            "201": 29,
+            "202": 1,
+            "203": 34,
+            "205": 6,
+            "206": 1,
+            "208": 35,
+            "210": 2,
+            "214": 21,
+            "215": 38,
+            "219": 2,
+            "303": 1
+          }
+        },
+        "GPROF/S1/surfaceTypeIndex": {
+          "shape": [
+            138,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[9, 10]",
+            "long_name": "Type of surface in GPROF field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "nadir_along_track_IFOV": "18.1 km",
+            "nadir_across_track_IFOV": "10.9 km",
+            "edge_along_track_IFOV": "18.1 km",
+            "edge_across_track_IFOV": "10.9 km",
+            "valid_range": "[1, 99]",
+            "type_index": "1 2 3_to_7 8_to_11 12 13 14 15 16 17 18",
+            "index_meanings": "ocean sea-ice decreasing_vegetation decreasing_snow_cover standing_water ocean_or_water_coast mixed_land/ocean_or_water_coast land_coast sea-ice_edge mountain_rain mountain_snow",
+            "_FillValue": "[-99.0]",
+            "missing_value": "[-99.0]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "9"
+          },
+          "counts": {
+            "1.0": 26214,
+            "3.0": 39,
+            "4.0": 4,
+            "5.0": 1,
+            "6.0": 14,
+            "12.0": 557,
+            "13.0": 881,
+            "14.0": 1207,
+            "15.0": 610,
+            "17.0": 969,
+            "18.0": 2
+          }
+        },
+        "overpass_storm_metadata/distance_to_land": {
+          "shape": [
+            1
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[1]",
+            "long_name": "Distance to nearest major land mass at the passive microwave observation time; Negative values overland",
+            "units": "km",
+            "coverage_content_type": "physicalMeasurement",
+            "_Netcdf4Dimid": "1"
+          },
+          "counts": {
+            "251.76": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "research\\problem_research_20261029\\execution\\research_v6_10h\\additional_development\\raw_GMI\\TCPRIMED_v01r01-final_WP072019_GMI_GPM_030725_20190726173543.nc",
+      "sha256": "2c7ccb06961c7ec05aed2b50dacea5542ffc545fd73d2a73668e776beac11a26",
+      "fields": {
+        "passive_microwave/S1/surface_type": {
+          "shape": [
+            149,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[4, 5]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "4"
+          },
+          "counts": {
+            "0": 27622,
+            "1": 5307
+          }
+        },
+        "passive_microwave/S2/surface_type": {
+          "shape": [
+            149,
+            175
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[6, 7]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "6"
+          },
+          "counts": {
+            "0": 22743,
+            "1": 3332
+          }
+        },
+        "radar_radiometer/KuGMI/surfaceType": {
+          "shape": [
+            376,
+            49
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[13, 14]",
+            "long_name": "Type of surface in precipitation radar field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "valid_range": "[0, 399]",
+            "type_index": "0_to_99 100_to_199 200_to_299 300_to_399",
+            "index_meanings": "ocean land coast inland_water",
+            "scan_type": "cross-track",
+            "nadir_along_track_IFOV": "5.04 km",
+            "nadir_across_track_IFOV": "5.04 km",
+            "edge_along_track_IFOV": "5.04 km",
+            "edge_across_track_IFOV": "5.57 km",
+            "_FillValue": "[-9999]",
+            "missing_value": "[-9999]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "13"
+          },
+          "counts": {
+            "0": 16462,
+            "101": 29,
+            "102": 15,
+            "103": 151,
+            "105": 78,
+            "106": 223,
+            "108": 102,
+            "110": 122,
+            "113": 9,
+            "114": 10,
+            "115": 881,
+            "199": 1,
+            "200": 22,
+            "201": 32,
+            "202": 10,
+            "203": 51,
+            "205": 31,
+            "206": 29,
+            "207": 2,
+            "208": 37,
+            "210": 17,
+            "213": 5,
+            "214": 3,
+            "215": 85,
+            "300": 14,
+            "303": 3
+          }
+        },
+        "GPROF/S1/surfaceTypeIndex": {
+          "shape": [
+            149,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[9, 10]",
+            "long_name": "Type of surface in GPROF field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "nadir_along_track_IFOV": "18.1 km",
+            "nadir_across_track_IFOV": "10.9 km",
+            "edge_along_track_IFOV": "18.1 km",
+            "edge_across_track_IFOV": "10.9 km",
+            "valid_range": "[1, 99]",
+            "type_index": "1 2 3_to_7 8_to_11 12 13 14 15 16 17 18",
+            "index_meanings": "ocean sea-ice decreasing_vegetation decreasing_snow_cover standing_water ocean_or_water_coast mixed_land/ocean_or_water_coast land_coast sea-ice_edge mountain_rain mountain_snow",
+            "_FillValue": "[-99.0]",
+            "missing_value": "[-99.0]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "9"
+          },
+          "counts": {
+            "1.0": 25024,
+            "3.0": 39,
+            "4.0": 6,
+            "6.0": 21,
+            "12.0": 876,
+            "13.0": 1463,
+            "14.0": 2178,
+            "15.0": 1085,
+            "17.0": 2236,
+            "18.0": 1
+          }
+        },
+        "overpass_storm_metadata/distance_to_land": {
+          "shape": [
+            1
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[1]",
+            "long_name": "Distance to nearest major land mass at the passive microwave observation time; Negative values overland",
+            "units": "km",
+            "coverage_content_type": "physicalMeasurement",
+            "_Netcdf4Dimid": "1"
+          },
+          "counts": {
+            "36.88": 1
+          }
+        }
+      }
+    },
+    {
+      "path": "research\\problem_research_20261029\\execution\\research_v6_10h\\additional_development\\raw_GMI\\TCPRIMED_v01r01-final_WP082020_GMI_GPM_036766_20200818020037.nc",
+      "sha256": "75cdba4d07a91a667e488c4a2a84b4e6f88a0b2d587163a594760a6bfe476540",
+      "fields": {
+        "passive_microwave/S1/surface_type": {
+          "shape": [
+            172,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[4, 5]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "4"
+          },
+          "counts": {
+            "0": 22980,
+            "1": 15032
+          }
+        },
+        "passive_microwave/S2/surface_type": {
+          "shape": [
+            160,
+            175
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[6, 7]",
+            "long_name": "Surface type for the the center of the IFOV at the altitude of the Earth ellipsoid",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "valid_range": "[0, 1]",
+            "type_index": "0 1",
+            "index_meanings": "ocean_or_lake land",
+            "_FillValue": "[-99]",
+            "missing_value": "[-99]",
+            "coverage_content_type": "auxiliaryInformation",
+            "comment": "Obtained from the Julia GeoDatasets package version 0.1.8, at full resolution and grid of 5 arc minutes",
+            "references": "https://github.com/JuliaGeo/GeoDatasets.jl",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "6"
+          },
+          "counts": {
+            "0": 17270,
+            "1": 10730
+          }
+        },
+        "radar_radiometer/KuGMI/surfaceType": {
+          "shape": [
+            357,
+            49
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[13, 14]",
+            "long_name": "Type of surface in precipitation radar field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "valid_range": "[0, 399]",
+            "type_index": "0_to_99 100_to_199 200_to_299 300_to_399",
+            "index_meanings": "ocean land coast inland_water",
+            "scan_type": "cross-track",
+            "nadir_along_track_IFOV": "5.04 km",
+            "nadir_across_track_IFOV": "5.04 km",
+            "edge_along_track_IFOV": "5.04 km",
+            "edge_across_track_IFOV": "5.57 km",
+            "_FillValue": "[-9999]",
+            "missing_value": "[-9999]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "13"
+          },
+          "counts": {
+            "0": 10849,
+            "101": 4,
+            "102": 348,
+            "103": 2288,
+            "105": 1317,
+            "106": 34,
+            "107": 55,
+            "108": 19,
+            "110": 1472,
+            "111": 20,
+            "114": 237,
+            "115": 85,
+            "117": 4,
+            "119": 1,
+            "200": 52,
+            "201": 6,
+            "202": 53,
+            "203": 350,
+            "205": 152,
+            "206": 2,
+            "207": 62,
+            "208": 31,
+            "210": 27,
+            "211": 1,
+            "214": 12,
+            "215": 2,
+            "219": 9,
+            "222": 1
+          }
+        },
+        "GPROF/S1/surfaceTypeIndex": {
+          "shape": [
+            172,
+            221
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[9, 10]",
+            "long_name": "Type of surface in GPROF field-of-view",
+            "standard_name": "area_type",
+            "units": "1",
+            "scan_type": "conical",
+            "nadir_along_track_IFOV": "18.1 km",
+            "nadir_across_track_IFOV": "10.9 km",
+            "edge_along_track_IFOV": "18.1 km",
+            "edge_across_track_IFOV": "10.9 km",
+            "valid_range": "[1, 99]",
+            "type_index": "1 2 3_to_7 8_to_11 12 13 14 15 16 17 18",
+            "index_meanings": "ocean sea-ice decreasing_vegetation decreasing_snow_cover standing_water ocean_or_water_coast mixed_land/ocean_or_water_coast land_coast sea-ice_edge mountain_rain mountain_snow",
+            "_FillValue": "[-99.0]",
+            "missing_value": "[-99.0]",
+            "coverage_content_type": "auxiliaryInformation",
+            "coordinates": "latitude longitude",
+            "_Netcdf4Dimid": "9"
+          },
+          "counts": {
+            "1.0": 19876,
+            "3.0": 48,
+            "4.0": 14,
+            "12.0": 9067,
+            "13.0": 1829,
+            "14.0": 2439,
+            "15.0": 1307,
+            "17.0": 3432
+          }
+        },
+        "overpass_storm_metadata/distance_to_land": {
+          "shape": [
+            1
+          ],
+          "attributes": {
+            "_Netcdf4Coordinates": "[1]",
+            "long_name": "Distance to nearest major land mass at the passive microwave observation time; Negative values overland",
+            "units": "km",
+            "coverage_content_type": "physicalMeasurement",
+            "_Netcdf4Dimid": "1"
+          },
+          "counts": {
+            "265.01": 1
+          }
+        }
+      }
+    }
+  ]
+}

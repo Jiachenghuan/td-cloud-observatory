@@ -1,0 +1,34 @@
+{
+  "status": "PREDECLARED_EXPLORATORY_SECONDARY_ANALYSIS_BEFORE_SPATIAL_TEACHER_FIT",
+  "primary_invariance": "IMPLEMENTATION_CONTRACT,VALIDATION_PROTOCOL,CORE_SUPPLEMENT_V2,ANALYSIS_IMPLEMENTATION_LOCK and four frozen numerical scripts remain byte-exact. E primary, Bstar poolB0/C/D/I and original Holm5 unchanged.",
+  "trigger_authority": "Exact conjunction in SPATIAL_RESIDUAL_TEACHER_PROTOCOL.json; no J if fivefold teacher incomplete. A deterministic receipt is produced even when trigger false or exploration incomplete.",
+  "student_policy": "J40,D4,equal probability mean of all three original seeds; no checkpoint or seed selection",
+  "new_data_role": "Same frozen independent new-storm cohort, same reference operators and eligible support; no sample extension, score-based stopping or separate favorable subset for J",
+  "comparisons": [
+    {"candidate":"J40_three_seed_ensemble","comparator":"E40_three_seed_ensemble","purpose":"Explore changing teacher package at fixed student training/support budget"},
+    {"candidate":"J40_three_seed_ensemble","comparator":"Frozen_Bstar_selected_policy_three_seed_ensemble","purpose":"Explore performance relative to the stronger development-selected comparator"}
+  ],
+  "statistics": {
+    "G": "Frozen fullcell stormmacro radial class1/2 absolute error on original reference-eligible cells; same cells but not necessarily same within-cell queries as reference",
+    "delta": "J minus comparator; lower is better",
+    "paired_CI": "100000 paired-storm percentile bootstrap draws,95percent,seed2026112505; descriptive marginal intervals, not simultaneous and not selection-adjusted",
+    "metrics": "G,cellMSE,softCE,relativeG change,MSEratio,each classMSE/MAE/radialMAE,centered radial shape and amplitude,10-bin composition calibration,observed-query-support check",
+    "seeds": "Report each paired training seed descriptively; never treat seed replicates as extra storms",
+    "no_pvalues": true,
+    "no_Holm_addition": true,
+    "no_adoption_or_statistical_superiority_flag": true,
+    "interpretation": "A secondary hypothesis-generating comparison after architecture exploration; a favorable marginal CI does not replace the primary E test or establish multiplicity-adjusted superiority."
+  },
+  "blind_artifacts": {
+    "core_lock": "design/CONFIRMATION_PREDICTIONS_LOCK.json retains exactly the required core predictions; do not insert J into frozen core analysis entries",
+    "companion_lock": "design/SPATIAL_EXPLORATION_PREDICTIONS_LOCK.json binds core lock hash,selection hash,trigger receipt hash,teacher/protocol/supplement hashes and all three J40 model/input/predictor/prediction hashes",
+    "inference_schema": "J uses the existing blind NPZ schema fine_prob[P,4,260,260],full_prob[P,4,65,65],storm/pass_id,class_order; never reads reference support before prediction freeze",
+    "false_trigger": "Companion decision/lock declares NOT_TRIGGERED with exact gate values; no J artifacts or new-data results are invented",
+    "incomplete": "Record budget/integrity failures and which J artifacts are missing. Do not analyze an incomplete subset of seeds as the planned ensemble.",
+    "unseal_order": "Controller must wait for a terminal exploration decision, and if triggered all required J predictions, before authorizing reference extraction. Companion lock hash is bound in the extraction/analysis authorization alongside the unchanged core lock.",
+    "authorized_secondary_runner": "A separate wrapper/script verifies the companion-lock binding before reading reference arrays and writes SPATIAL_EXPLORATION_STATISTICS.json. It does not edit FINAL_STATISTICS.json or frozen core numerical code."
+  },
+  "reporting": "Report all teacher probability versions, failed Joint55 and spatial results, trigger decision, J development and fresh results if run, extra fitting/inference compute and exact timing. No outcome-dependent omission. Same new storm results remain invisible until all primary and exploratory predictions are locked.",
+  "scope_limits": "Pseudo-targets remain target-storm-excluded from fit and calibration, but teacher OOF architecture diagnostics reuse exposed original107 labels. Full IR/global context and residual initialization do not guarantee ideal conditional posterior estimation or transport to microwave-only extension support.",
+  "new_confirmation_labels_read": false
+}

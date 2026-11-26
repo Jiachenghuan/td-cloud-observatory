@@ -1,0 +1,20 @@
+{
+  "status": "ROOT_INDEPENDENT_TEACHER_SUPPORT_AUDIT",
+  "feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+  "D_cells": 124091,
+  "extension_cells": 227145,
+  "total_supervision_cells": 351236,
+  "D_extension_overlap": 0,
+  "supervision_over_D": 2.8304711864679954,
+  "extension_current_IR_less52": 1,
+  "D_current_IR_less52": 0,
+  "min_current_IR_queries_on_extension": 50,
+  "teacher_target_vs_original_Y_abs_quantiles": [
+    0.0,
+    0.0,
+    0.0,
+    0.05872845649719238
+  ],
+  "D_prob_sum_max_deviation": 1.1920928955078125e-07,
+  "new_confirmation_reference_read": false
+}

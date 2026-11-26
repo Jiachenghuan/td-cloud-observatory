@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_GEOMETRY_PROBE",
+  "UTC": "2026-11-25T12:17:45.244914+00:00",
+  "feature_columns": [
+    26,
+    27
+  ],
+  "feature_order": "x/500,y/500 only",
+  "source_feature_sha256": "3db13316b1e5385284cb57ee8e25191c768cce068eca744f3fc062023ce85c47",
+  "formal_pseudo_sha256": "dfe6b1fd2961e36aa157c8b0d791e77cc1d3827dcbc4e1953f5b66990ceeb2a8",
+  "formal_teacher_lock_sha256": "59fa63b008aab452953da190508fe6d8433e9d78f5575fb039e582045b6a0dac",
+  "code_sha256": "bb2af7eb2ef0060cd434371edb57ffe0187c79e9dbdbeb18af9fecf2b0cadf98",
+  "architecture": "2->64ReLU->64ReLU->4",
+  "epochs": 200,
+  "batch": 4096,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 2026112501,
+  "temperature_bounds": [
+    0.5,
+    5
+  ],
+  "same_D_extension_targets_and_splits": true,
+  "normalization": "Only fold-fit cells, original storm/pass/cell weights",
+  "CPU_threads": 2,
+  "wall_limit_seconds": 300,
+  "CPU_limit_seconds": 300,
+  "additional_coverage_tested": false,
+  "formal_pseudo_replaced": false,
+  "student_candidate_or_spatial_trigger": false,
+  "comparison": "Descriptive OOF G/MSE/CE/class/perstorm metrics. Fixed coordinate baseline, not strongest radial prior or pure modality causal effect. Keep every result; no student, core policy, spatial/J trigger, or testing-family change.",
+  "parameter_count": 4612,
+  "formal13_parameter_count": 6276,
+  "derived_from_s1_probe_code_sha256": "a3a029074643c94070f5109c933fd54aa208850e7ce0ee3cadaf65286e9ffcd3"
+}

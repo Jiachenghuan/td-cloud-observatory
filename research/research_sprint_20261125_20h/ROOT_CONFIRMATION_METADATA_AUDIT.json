@@ -1,0 +1,621 @@
+{
+  "status": "PASS_INDEPENDENT_JSON_ONLY_SOURCE_AND_MEMBERSHIP_AUDIT",
+  "UTC": "2026-11-25T12:01:55.708238+00:00",
+  "storms": 38,
+  "passes": 66,
+  "eligible_cells_attested": 44834,
+  "distinct_new_orbits": 66,
+  "distinct_new_HSD_objects": 984,
+  "excluded_storms": 187,
+  "training_storms": 107,
+  "exposed_development_storms": 20,
+  "prior_orbits": 271,
+  "prior_HSD_objects": 4888,
+  "target_storms": 40,
+  "below20_storms": false,
+  "stop_reason": "ALL_44_CANDIDATES_EXHAUSTED",
+  "candidate_accounting": [
+    {
+      "storm": "WP222016",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "1beeae6cf03386b56e43b2ec75a3e1c810f9d912d285d9bd0804569b60c2255f"
+    },
+    {
+      "storm": "WP122017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "c00d2be5f0ae95fe5a3b0c3e34339f3892a2b49707fab88952473dd2d7b00c50"
+    },
+    {
+      "storm": "WP042018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "439cd126f6818c9f6ae643b2ce5501cca934973d4d8aee314f925f0e6832832d"
+    },
+    {
+      "storm": "WP262019",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "6c2c4447b519dd422fb249500bfd4c5cdb91c23cd82c4e201074468256f8321f"
+    },
+    {
+      "storm": "WP182020",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "0a0f80ec7d387f388ff70a3083418d40442b5021ab4780498abba3009e968d99"
+    },
+    {
+      "storm": "WP152021",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "a6b68e888c20da7b99df39142baf0690592269ef3f357688dbd586d30c8a9ca3"
+    },
+    {
+      "storm": "WP142022",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "eadcc401f17f37f9efa7a8e956654c2d9f901e6341f465d2f415787baff2e6cf"
+    },
+    {
+      "storm": "WP092016",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "65e5ebd21769fbeaacf6a6961edc17528e72e7adcc960ec169f2c9ee4ac8aa2f"
+    },
+    {
+      "storm": "WP112017",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "5e26eccacb1bfb27e5a3ba7fef2d5c64a99f8b361a057c1bba994eaa4ec3ceb9"
+    },
+    {
+      "storm": "WP132018",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "27529772e30b8f4206be51b1e137491861051d93612ac84bb9b127bb3d56fbf0"
+    },
+    {
+      "storm": "WP242019",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "6edb886e7df7377c829c0701ad5a50d3da6dc54640cddc224fdc0e5dde1969e2"
+    },
+    {
+      "storm": "WP022020",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "91afb3a1e68188fbcde0b67528a6451b2219205c922e0e41a34feb497985a688"
+    },
+    {
+      "storm": "WP052021",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "137df184fb63058b0d638ca473404e626e318d40d044c1d0c401997330679ea7"
+    },
+    {
+      "storm": "WP092022",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "df3434e780b60b04da6a00cad5e5692afad5bc2c045cca8b5c71b857f0cd8d63"
+    },
+    {
+      "storm": "WP132016",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "d42b4ff72878f636d614f5a6ab2204ff2d57689052c5514796b3c0294d8f8774"
+    },
+    {
+      "storm": "WP152017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "bd8b769e095a8827f286b9cac61f6db45d45b35427a41b5efae847578897fac0"
+    },
+    {
+      "storm": "WP112018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "566d858cbc80fac905499a9c4bbc60902e772291ed1b0e748baef92774408ac5"
+    },
+    {
+      "storm": "WP022019",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "d592f9b7f2d562631dbc1d254eda0cbcface3c8ba75cd8ea10f832d4baf9b28a"
+    },
+    {
+      "storm": "WP072021",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "6bc71b21d90176cfedf916a8ecf287ad2e0b8684e2330e03767fb37eeb6d3c4d"
+    },
+    {
+      "storm": "WP032022",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "2e323b129260c90c0dbd0fc87483ddc61a5ddd699e11759b5cce95ee6f16243a"
+    },
+    {
+      "storm": "WP112016",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "e5c42e7b501dbccde90aee3f3448b10c38382ac0adf0e916f9d3fae84127b24e"
+    },
+    {
+      "storm": "WP242017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "8013ad7db18fc5d32a7fad780fa0594d3d820bd692540ba59d7430fdcca406d5"
+    },
+    {
+      "storm": "WP242018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "77d89d32b4e73eabf64fdbc5a3826353118397a9267bb945a4630824edd854a2"
+    },
+    {
+      "storm": "WP222019",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "82573dbf54dad20ebd0ff7fb815813a2731c70a2d0565f6fe577f68888390eef"
+    },
+    {
+      "storm": "WP132021",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "5a31d877545195e8e5fdba1421b7292c5d0dd77c6df4bdc2cb60bfddfdf2c0b7"
+    },
+    {
+      "storm": "WP122022",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "4ce0aac6008ed27cd5ada0d636aa8c36e9faab02aea0f5ab5357e430217789eb"
+    },
+    {
+      "storm": "WP122016",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "ffb4c1f8b10d96ce320c85e503862ea8a3744c0a7eac4913736cf026c81df2ae"
+    },
+    {
+      "storm": "WP262017",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "9d3e31cf1f7a86a550d618f9c4f397d945519bd41e6f750ded9fa2cc4bc9292d"
+    },
+    {
+      "storm": "WP082019",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "f92644825a3287b4929b60d604c7680528fb772a39bc46605fa0da5255981e4e"
+    },
+    {
+      "storm": "WP242021",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "41b813c7a98dbe6c74808b586a7977334b7d695ddb0e160c381b65a45cc0bc93"
+    },
+    {
+      "storm": "WP222022",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "4e20815cc8b784b2120bd0103d78432da97a810b763f3050bc22c3eb27cac7e7"
+    },
+    {
+      "storm": "WP192016",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "c55be4f5d896bce60a6afd3a3eae9ab2586ebd03eab27af2d6c93684f2603fdd"
+    },
+    {
+      "storm": "WP102017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "b71077f19d0e6b16c63a749484a2e2b053df8cb68f7147013115db9275cbb29f"
+    },
+    {
+      "storm": "WP272018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "3fa217eee78dc213d722c29091780feba8a3497fef4d9a075fc8beb1890de37d"
+    },
+    {
+      "storm": "WP032019",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "463a08b543766addc7f7c32e8fe96b2e0aee58456eabe0370848953fe3e482d5"
+    },
+    {
+      "storm": "WP092017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "ebb8ab3f11242c50a69044ad9a465d07cf6b2c12cb881b89b3b57960c3b21281"
+    },
+    {
+      "storm": "WP052018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "856f98453485e2e8f8b12713c271f9f64b62492068edd470355efa52abc8d037"
+    },
+    {
+      "storm": "WP192017",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "cee5cedcb8cd31373c081ef5a46e0a15c9b7a29cd0eef4aa702232e87633529d"
+    },
+    {
+      "storm": "WP162018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "68cf59437afd604012b65966943ace799ea439e98ca923e5ee08ad6af7aa11c4"
+    },
+    {
+      "storm": "WP142017",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "087576041ab60016ddeb44dbc20e48e31729f731033b48f27bca2e810e7e53a3"
+    },
+    {
+      "storm": "WP062018",
+      "status": "READY",
+      "passes": 1,
+      "issues": 0,
+      "receipt_sha256": "49fc8a5cb9b906195384ed9c4a6288b3afca827408b5bab6d0e7fcd8954e740f"
+    },
+    {
+      "storm": "WP182018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 2,
+      "receipt_sha256": "cd811db4d8c884e2fa73da97bff4400dd097acf182ad45a9484d152d1a801d4c"
+    },
+    {
+      "storm": "WP252018",
+      "status": "NO_ELIGIBLE_SOURCE",
+      "passes": 0,
+      "issues": 0,
+      "receipt_sha256": "2b4c232f64908787b7eb317b55c520c0f5ab0c23ff7a7063dc28f6b079060619"
+    },
+    {
+      "storm": "WP122018",
+      "status": "READY",
+      "passes": 2,
+      "issues": 0,
+      "receipt_sha256": "830c5e7e6bc69a3f9d077c9df8e582c8dc55aed3cd9e5fdac40a06cba0aa0f3e"
+    }
+  ],
+  "candidate_status_counts": {
+    "READY": 38,
+    "NO_ELIGIBLE_SOURCE": 6
+  },
+  "selected_overpass_wind_kt_min": 23.0,
+  "selected_overpass_wind_kt_max": 45.0,
+  "selected_overpass_development_levels": {
+    "TS": 33,
+    "TD": 33
+  },
+  "selected_overpass_year_counts": {
+    "2016": 8,
+    "2017": 14,
+    "2018": 18,
+    "2019": 8,
+    "2020": 4,
+    "2021": 6,
+    "2022": 8
+  },
+  "source_manifest_sha256": "28cc82aaf447f1c800bab9e3f9346ec07428f133dc88cbf3514f61d8da5e7cec",
+  "candidate_plan_sha256": "0339a3e1601b988f5c56506cb7f16502ffc557d6dfb6f9b18fe400afcc0bd510",
+  "training_ready_sha256": "96f5b04ed3120d090cb334ef39715f21056a7aa5b5989634109c6e43b7c7dba4",
+  "development_ready_sha256": "877551cbb76b7a51b2c124aed1e9432652cdca6b5b3f6168d6d0e15ee342bfde",
+  "source_receipts": [
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222016_GMI_GPM_014805_20161006064820",
+      "source_receipt_sha256": "9cb807b5ab0922ace6e85c5a8af32cc697962a01249c84475fb908ad4f0624f8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222016_GMI_GPM_014814_20161006200647",
+      "source_receipt_sha256": "30d844764f789ab140a1cfffa316f6bf0b0deb73c6dd3be5b2cb1380bb0c9f1f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122017_GMI_GPM_019400_20170728162254",
+      "source_receipt_sha256": "4424f8ce4cb5aaf956eb100d3c7abda02aa4f351ef975ff60d9d53d0efe7d4ac"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122017_GMI_GPM_019409_20170729054036",
+      "source_receipt_sha256": "a5fe31ea1a9f38d3ec950e261a88603dc4b5a24792ed46e26934c282d7750884"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP042018_GMI_GPM_023864_20180511151633",
+      "source_receipt_sha256": "c54bc12e5f31ad4c93ecc7edb1f68c1780a059b54fc5efb327c63484cabe8ba9"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP042018_GMI_GPM_023886_20180513014755",
+      "source_receipt_sha256": "b5c0d1de8efe31a62825f3b6d679b60e7ca6c9562a234aa913b628e4ab44dd5c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262019_GMI_GPM_032408_20191111213839",
+      "source_receipt_sha256": "38f9f26fd7a8837752f19de17fe25c4385c3d506e4f91e5bb0e70ce871b746eb"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262019_GMI_GPM_032415_20191112090351",
+      "source_receipt_sha256": "ec9577a64df1626fe07c58cdb48ad7ad93b8735351e63093dbfb411567dae57b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182020_GMI_GPM_037620_20201011230240",
+      "source_receipt_sha256": "6616428f8e8c09fb759627bdd61760f847c64ee191d40c915716d8cdd65377fc"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182020_GMI_GPM_037651_20201013225230",
+      "source_receipt_sha256": "18e1f5138aad6fa602c72f40ac1d42ba0cc73ed613ac0fd25130e4273d32be60"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152021_GMI_GPM_042245_20210805062813",
+      "source_receipt_sha256": "697141819a6d8f2512670a3da34b004bb98434207085dd739fbc760a63b5ac69"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152021_GMI_GPM_042251_20210805161102",
+      "source_receipt_sha256": "81d2b96f2155cf3561457bf22f9961c4517e063a594c7082ee3f99110ed84dd8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142022_GMI_GPM_048409_20220905111423",
+      "source_receipt_sha256": "af6f12ef84a0ffef76b78cf4c17a2d0a9579bc671e026cb660824c42df8ab380"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142022_GMI_GPM_048415_20220905210156",
+      "source_receipt_sha256": "a2629602964ba3cd1de018d3be5d6320b3bc4d0dbdb1da7de156416f1b3260b6"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092016_GMI_GPM_013959_20160812213244",
+      "source_receipt_sha256": "d5a3b5f9e06c2ccdc432748a6d3775dfd77e6255433e9892b5355f2e613dcf54"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092016_GMI_GPM_013974_20160813204032",
+      "source_receipt_sha256": "235ee6e4fabb5d911df4bee4cac4341f7f7a79ea919acfc69a96ece93067fa2d"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132018_GMI_GPM_024963_20180721073818",
+      "source_receipt_sha256": "62fe641115ece53d11dbd61eb38ff591fa09382d4f5262363a0c5f3ed97fd49f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035721_20200611214227",
+      "source_receipt_sha256": "09e01aa8b994e8c9c811a91170d773830d20442848fc3c4b12ee54e5294fdc2a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022020_GMI_GPM_035752_20200613213102",
+      "source_receipt_sha256": "a62640d42935c8eac1b956cfae4710f9c7672872845800da829f7bb8d7691ab8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052021_GMI_GPM_041401_20210612002031",
+      "source_receipt_sha256": "23836a1b73eab906eb0440b974af567daf8cfe2e66a86cc72054177053c3f09a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092022_GMI_GPM_048025_20220811185644",
+      "source_receipt_sha256": "4ed8a3003ebbe638dbc25e1853218314780cd663f0ceee66129e88b7f1b6d48e"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092022_GMI_GPM_048031_20220812044120",
+      "source_receipt_sha256": "3e3be1c663abbe0ef5412855f37acacbd608925349b1991caded1042b33603c1"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132016_GMI_GPM_014081_20160820174037",
+      "source_receipt_sha256": "b1b7a747073cf644a8f662e544158ace8b2222b0d04ca66a5c551eb33b700cb4"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132016_GMI_GPM_014091_20160821084255",
+      "source_receipt_sha256": "06bd64d6a852db59e36349a573fc2436141ff4a1c9f2f08ad1e44712162d304b"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152017_GMI_GPM_019762_20170820221751",
+      "source_receipt_sha256": "0654fab250d080dc6d1dc53400f410263541cc0dc319eaa2c3ffecd67a4cd28f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP152017_GMI_GPM_019809_20170823224847",
+      "source_receipt_sha256": "96120f72cca5c8d405d93a45ff226ff4cb6906720489cfe59d3ab842bf56755c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP112018_GMI_GPM_024848_20180713213815",
+      "source_receipt_sha256": "c854a0c307b02f9a959d004c7d1be5d5cd9cca93f03704369c2dc0f92c5af977"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP112018_GMI_GPM_024864_20180714221930",
+      "source_receipt_sha256": "2392dd0dabcbbb08962cd1e3ce5fdddae2df7adf8193481fab5433bd917030e4"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP022019_GMI_GPM_028274_20190219032519",
+      "source_receipt_sha256": "08a5832a6b0a791bd89d068d6708fc933e93cc178628da439f3d7b036012e3a6"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032022_GMI_GPM_046103_20220410063418",
+      "source_receipt_sha256": "72273348d22dd7ec13a1ca1bf3a09e2b0e49f5f3d0a5ddfac49848c8b5f65ca8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032022_GMI_GPM_046110_20220410180207",
+      "source_receipt_sha256": "55a5b85fcdae25774649010b29f57168e7d877fffd6395908b8c7a1efede10e8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242017_GMI_GPM_020583_20171012174014",
+      "source_receipt_sha256": "16a2ca2d74432175ce1fe10cc4398388593ad4ffd9847b5d4bccdf6522f7daaf"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242017_GMI_GPM_020592_20171013065739",
+      "source_receipt_sha256": "655de62d9fd56c7033dff72a1981f3e590ef6fcd57a071107add1b2b516dfa36"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242018_GMI_GPM_025470_20180822214947",
+      "source_receipt_sha256": "d54af2df3db116c24335fa868925cfaa73eb0cf08da854a3fb5f372074ab9e68"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242018_GMI_GPM_025479_20180823111012",
+      "source_receipt_sha256": "5a677d947e612ff49606dd8d4a707e85e80595027abe7a4b402b7947da90556e"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222019_GMI_GPM_032031_20191018163558",
+      "source_receipt_sha256": "75635f8f9776d8c09c5cdc40896b464cd09f98aa4ea3bb30fd99b633a2abbb1a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132021_GMI_GPM_042222_20210803193009",
+      "source_receipt_sha256": "5a5f4d1b0a0e101b3f55d48ae8424b495b59987918e3aafdba7510b83808ef9f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP132021_GMI_GPM_042231_20210804084941",
+      "source_receipt_sha256": "8939db2c875f4bd92a3c2545ddedee65143169b3a292b308dc8d395d7f260820"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122022_GMI_GPM_048270_20220827124833",
+      "source_receipt_sha256": "933f15f399dfa0d78c7228a087b51cfece30f55879f7d5d63b4e9f27f9218677"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122016_GMI_GPM_014035_20160817184442",
+      "source_receipt_sha256": "024a64350049bfd1622dcdeb722eb301bd1bfc8e74af90ac29127e29822481f9"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122016_GMI_GPM_014060_20160819085013",
+      "source_receipt_sha256": "16da0ff3592db06b34ff03b48b26fe50296169a62fc1a0d5e0e8a0dc55353933"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP262017_GMI_GPM_020684_20171019045248",
+      "source_receipt_sha256": "06fc5495fcc3929c493bf740d1838e8a5274423c9d82c55b20c8223a545f4b36"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP082019_GMI_GPM_030788_20190730185149",
+      "source_receipt_sha256": "71084dccdd92b3580aa23f39a9ed8ec16e0a5dc0dc15b2b6cd84251337e02ce8"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP082019_GMI_GPM_030812_20190801071807",
+      "source_receipt_sha256": "6bdf210d1ce2600d579d44281fa35ac4a2558f42049cfcdb2dc29380d6969b0a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP242021_GMI_GPM_043322_20211013121028",
+      "source_receipt_sha256": "4cc9197c8432fe878c6d35559e3f27c4a2735cab38668fc43a38f633b07ee0f2"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP222022_GMI_GPM_049016_20221014121259",
+      "source_receipt_sha256": "b9475ef87a1f6e2cc73d15b3125014c004aa77005283e0951b46db8f7a8e0741"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP102017_GMI_GPM_019292_20170721174333",
+      "source_receipt_sha256": "73fd063670cbc2477367ca06eb91f69fa114817b4652a6fee73e6b7934e897cc"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP102017_GMI_GPM_019308_20170722182415",
+      "source_receipt_sha256": "9ca3a495ce4c52a659c3d11352911bf329c23c7854e77098bf18b2a428c8956a"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP272018_GMI_GPM_025762_20180910162227",
+      "source_receipt_sha256": "123b6f09736a849b164c556d619de337f8f280b6b34eb06649558b85d8102e8c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP272018_GMI_GPM_025771_20180911054120",
+      "source_receipt_sha256": "0e7cdd2582a87edcf865660a3684332e0929d4e2a307675d6f41189a7b491683"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028659_20190315212538",
+      "source_receipt_sha256": "5b269a909e3d60d9a6a8e75d0b09b22e73e5008a6e409f3f8410961443226433"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP032019_GMI_GPM_028666_20190316085537",
+      "source_receipt_sha256": "e68f747b3d6957ff1b7c2e3397b95b4a85a21767359e660d0d661bea7c753720"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019315_20170723044136",
+      "source_receipt_sha256": "406f0deb8b970d8dbf27160968c1c220bfc3346096fcc7a3b8f4a5efc7e509b1"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP092017_GMI_GPM_019321_20170723142505",
+      "source_receipt_sha256": "797df8e2416cfd738a6fddc5053fdee92f19d891f502042b37b4cbc26b5ab1fd"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052018_GMI_GPM_024219_20180603110409",
+      "source_receipt_sha256": "3ec1e151afb56481aaa69f4e6af4b9dfc4a96eb7b7016f7c9ca96a7d7b532394"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP052018_GMI_GPM_024226_20180603222938",
+      "source_receipt_sha256": "82f9ba8c096f0a5cb6771d5100c3d636a6112cd6e2b6b39ad8d7838e96d9757c"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP192017_GMI_GPM_019999_20170905043021",
+      "source_receipt_sha256": "189b82554261d80994e453216b05d7e046c4636d283f72049239fe8d6787d917"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP192017_GMI_GPM_020008_20170905174855",
+      "source_receipt_sha256": "7b60efcfad1eda332fc7a0de03a2b9e7d94fd1dd95e4106f990599c408cbc27f"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP162018_GMI_GPM_025109_20180730162015",
+      "source_receipt_sha256": "0f19bf24b3f43cfa388432b75a5789f26fb8b67544c5cc927d415ec5dd502583"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP162018_GMI_GPM_025115_20180731020428",
+      "source_receipt_sha256": "c2a47c83f91718e6e6bd7f169d6ab40b34f7223df7644a17b618b92093cfde39"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP142017_GMI_GPM_019613_20170811090248",
+      "source_receipt_sha256": "594a0422cfc89d92f83dd2ff97e5b84bbddc400a7dd4255bb7f5daf7e05ddc86"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP062018_GMI_GPM_024341_20180611072417",
+      "source_receipt_sha256": "62896f6ff7c198c0459c6b228a5d24a080832553576b771885e4f2a0e20ce867"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025239_20180808012357",
+      "source_receipt_sha256": "bf0ad5a76967d0b03f7606b8572dce71a452bf705128ddbf0f2435a5b68947c1"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP182018_GMI_GPM_025270_20180810011251",
+      "source_receipt_sha256": "ed85dbfe2d8226ef73ef6b1bf4fc66045216867601382bd7fdd6c7a047253240"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122018_GMI_GPM_024947_20180720065546",
+      "source_receipt_sha256": "4ecf86af4d98fa8871f5d4caf65f74d96ab0952cfd84dc75bd074833a1b598b7"
+    },
+    {
+      "pass_id": "TCPRIMED_v01r01-final_WP122018_GMI_GPM_025003_20180723205056",
+      "source_receipt_sha256": "d980a41c00d9193983434d6f51cc071bad33a2f9433be0e615d3cf2f988c254e"
+    }
+  ],
+  "audit_code_sha256": "745e34e4cb7870176de2b41c2243557c53df1388288df48aa2d40f21d5b3ca55",
+  "raw_or_label_payloads_opened": false,
+  "target_payload_hashes_independently_recomputed": false,
+  "nominal_time_note": "Nearest600s nominal-frame proxy; this check does not inspect pixel or radar ScanTime.",
+  "remaining_integrity_check": "Verify sealed producer target hashes before the separately authorized one-time reference decode."
+}
