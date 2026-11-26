@@ -14,7 +14,7 @@
 
 ## 获取完整复现内容
 
-Git 仓库保留可审阅的源码、配置、统计和论文。数据、教师与学生权重、全部冻结预测及参考随对应 Release 发布。两份分卷总计 3,477,569,074 字节，还原后原研究包约 5.26 GiB；另需空间存放下载缓存与 Python 环境。
+Git 仓库保留可审阅的源码、配置、统计和论文。数据、教师与学生权重、全部冻结预测及参考随对应 Release 发布。52 个分卷（每块最多 64 MiB）总计 3,477,569,074 字节，还原后原研究包约 5.26 GiB；另需空间存放下载缓存与 Python 环境。
 
 使用 Python **3.12**。当前研究的下载与还原仅依赖 Python 标准库。旧版检测项目使用 Git LFS；只复现当前研究时，可跳过旧权重自动下载：
 
@@ -29,7 +29,7 @@ Remove-Item Env:GIT_LFS_SKIP_SMUDGE
 python scripts/restore_research_release.py
 ```
 
-仓库若为私有，需要被授予仓库访问权限；先执行 `gh auth login`，再使用 `python scripts/restore_research_release.py --use-gh`。也可以手动下载 [research-2026-11-26 Release](https://github.com/Jiachenghuan/td-cloud-observatory/releases/tag/research-2026-11-26) 的两个分卷，使用 `--assets-dir 分卷所在目录` 离线还原。分卷无需自行改名或解压。
+仓库若为私有，需要被授予仓库访问权限；先执行 `gh auth login`，再使用 `python scripts/restore_research_release.py --use-gh`。也可以手动下载 [research-2026-11-26 Release](https://github.com/Jiachenghuan/td-cloud-observatory/releases/tag/research-2026-11-26) 的全部 52 个分卷，使用 `--assets-dir 分卷所在目录` 离线还原。分卷无需自行改名或解压。
 
 还原入口校验每个分卷、完整 ZIP、清单及 **10,978 个归档成员**的 SHA-256，拒绝覆盖已有目标目录。最新论文同时复制到还原项目的 `output/ieee_revision_20261126_v2/`。研究包中保留的原论文稿和新写作版具有独立版本身份。
 
@@ -69,3 +69,9 @@ python research/research_sprint_20261125_20h/reproduce_training.py --stage teach
 早期检测、勾画与发展预测阶段继续保留，阅读 [早期版本说明](README_BASELINE.md)。其完整课程数据和授权 SAM 权重仍按原说明单独获取，不将它们表述为当前 Release 已包含的数据。
 
 第三方模型、代码、数据各自沿用来源许可与使用条件，详见 [第三方来源](research/research_sprint_20261125_20h/THIRD_PARTY_SOURCES.txt) 和 [历史第三方说明](THIRD_PARTY_NOTICES.md)。
+
+## 网络不稳定时发布或恢复上传
+
+维护者使用 `scripts/publish_research_release.ps1 -AssetsDirectory 分卷目录` 发布。脚本仅在当前调用中沿用 Windows 已启用的系统代理，退出后恢复原环境变量；也可用 `-Proxy http://127.0.0.1:7897` 指定已运行的代理。
+
+上传串行进行，每块最多 64 MiB，每块最多重试 6 次。每次重试先读取服务端状态：已上传且 SHA-256 相同的块直接复用；仅清理当前草稿发行中对应名称的未完成占位对象；已完成但哈希不同的对象保留并报错。中断后重新运行相同命令即可从尚未完成的块继续。进度追加记录在分卷目录的 `UPLOAD_PROGRESS.log`。这是按块恢复，失败块会重新传输。

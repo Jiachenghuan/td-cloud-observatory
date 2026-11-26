@@ -1,0 +1,26 @@
+{
+  "status": "PASS_OFFLINE_TRANSPORT_TESTS",
+  "utc": "2026-11-26T15:14:52.391075+00:00",
+  "tests_passed": 5,
+  "cases": [
+    "disconnect and incomplete-placeholder cleanup",
+    "server success with lost response",
+    "preserve conflicting completed asset",
+    "API retry recovery",
+    "timeout after server success"
+  ],
+  "chunk_validation": {
+    "status": "PASS",
+    "parts": 52,
+    "max_chunk_bytes": 67108864,
+    "combined_bytes": 3477569074,
+    "combined_sha256": "1c598096550c199d2b5f32a3eb4c2394e9abece29fb54bd7a17a154ac9a3c20d",
+    "unchanged_original_archive": true
+  },
+  "remote_upload_verified": false,
+  "code_sha256": {
+    "upload_release_parts.py": "e3c484aeb9f974e28415702e1cbde4d8f7cab8665343bf2365c793a9c769f593",
+    "publish_research_release.ps1": "77c241bf1830cac6c64e034b3dcba3068a9a6b132cf6155732aacefbc9abf6d7",
+    "split_release_archive.py": "17d07b92da6e19f45cc878d09a5b2b631dafac62329ee26f934f130b33620be3"
+  }
+}
