@@ -4,13 +4,16 @@
 
 ## 阅读与汇报
 
+- [在线项目主页（无需登录）](https://jiachenghuan.github.io/td-cloud-observatory/)
+- [正式提交报告：正文与补充材料合并 PDF（在线阅读，13 页）](https://jiachenghuan.github.io/td-cloud-observatory/IEEE_Research_Paper_Combined.pdf)
 - [正文与补充材料合并 PDF（13 页）](docs/research_20261126/IEEE_Research_Paper_Combined.pdf)
-- [中文交互报告](docs/research_20261126/统一项目研究报告.html)（下载到本地浏览器打开）
-- [可编辑 LaTeX 源码包](docs/research_20261126/IEEE_LaTeX_Source.zip)
+- [中文交互报告](https://jiachenghuan.github.io/td-cloud-observatory/)（直接在浏览器打开）
 - [方法与结果图](docs/research_20261126/latex/figures) / [数值表格](docs/research_20261126/latex/tables)
 - [完整研究使用说明](research/research_sprint_20261125_20h/PROJECT_GUIDE.txt)
 - [冻结统计](research/research_sprint_20261125_20h/design/FINAL_STATISTICS.json)
 - [采用模型清单](research/research_sprint_20261125_20h/execution/ADOPTED_MODEL_MANIFEST.json)
+
+项目主页通过 GitHub Pages 的 `gh-pages` 分支发布，公开内容仅包含 HTML、正文、补充材料及合并 PDF。页面源码保存在 `site/`，可用 `python scripts/build_project_site.py` 从冻结中文报告重新生成；公开网页不包含 LaTeX 下载入口。研究仓库的访问权限与公开网页分开管理。
 
 ## 获取完整复现内容
 
