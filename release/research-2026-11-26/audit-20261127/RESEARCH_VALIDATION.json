@@ -1,0 +1,41 @@
+{
+  "status": "PASS_STANDALONE_REPRODUCTION",
+  "utc": "2026-11-27T06:57:41.073576+00:00",
+  "steps": [
+    {
+      "name": "model_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "confirmation_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "teacher_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "spatial_replay",
+      "exit_code": 0
+    },
+    {
+      "name": "student_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "teacher_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "spatial_inputs",
+      "exit_code": 0
+    },
+    {
+      "name": "cpu_inference",
+      "exit_code": 0
+    }
+  ],
+  "prediction_max_absolute_error": 0.0,
+  "original_workspace_reads_blocked": true,
+  "full_training_rerun": false
+}

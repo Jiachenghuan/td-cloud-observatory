@@ -21,7 +21,7 @@ Git 仓库保留可审阅的源码、配置、统计和论文。数据、教师�
 ```powershell
 # PowerShell；Linux/macOS 可用 GIT_LFS_SKIP_SMUDGE=1 git clone ...
 $env:GIT_LFS_SKIP_SMUDGE = '1'
-git clone https://github.com/Jiachenghuan/td-cloud-observatory.git
+git clone -c core.longpaths=true https://github.com/Jiachenghuan/td-cloud-observatory.git
 cd td-cloud-observatory
 Remove-Item Env:GIT_LFS_SKIP_SMUDGE
 
@@ -40,12 +40,16 @@ python scripts/restore_research_release.py
 ```powershell
 py -3.12 -m venv .venv-research
 & .venv-research/Scripts/python.exe -m pip install --upgrade pip
-& .venv-research/Scripts/python.exe -m pip install -r reproduced_project/Project/research/research_sprint_20261125_20h/requirements-research.txt
+& .venv-research/Scripts/python.exe -m pip install -r requirements-research-cpu-lock.txt
 
 & .venv-research/Scripts/python.exe -B scripts/verify_research_release.py --project reproduced_project/Project --output release_checks/first_run
 ```
 
 验证包含：全部冻结模型清单、确认集统计、教师统计、空间探索统计、学生/教师/空间教师训练依赖，以及真实样例 CPU 推理。输出写入新目录，每项日志和最终 `VERIFICATION.json` 均保留。参考数值环境为 Python 3.12.14、NumPy 1.26.4、PyTorch 2.10.0；原 GPU 实验为 CUDA 12.8。跨设备浮点结果可能有差异，CPU 样例校验使用绝对容差 2e-6。
+
+上述锁定文件安装 CPU 版 PyTorch，适合换机验收。实际 GPU 训练请另建环境，按还原包的 `requirements-research.txt` 与本机驱动安装 CUDA 版 PyTorch。Windows 克隆命令启用仓库级长路径支持，不修改系统或全局 Git 设置。
+
+完整复现范围、论文重建命令与本次独立验收见 [复现指南](docs/REPRODUCIBILITY.md)。
 
 ## 实际推理与重新训练
 

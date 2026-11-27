@@ -1,9 +1,28 @@
 """Re-score frozen detections and independently recount matched system results."""
 import argparse
+import math
 from datetime import datetime, timezone
 from .common import ROOT, manifest, read_json, save_json
 from .teacher_comparison import evaluate_curve, sha256
 from .verify_system_metrics import independent_counts
+
+
+def assert_scores_match(actual, expected, path='scores'):
+    """Keep counts/structure exact; allow only round-off in saved float metrics."""
+    if isinstance(expected, dict):
+        assert isinstance(actual, dict) and actual.keys() == expected.keys(), path
+        for key in expected:
+            assert_scores_match(actual[key], expected[key], path + '/' + key)
+    elif isinstance(expected, list):
+        assert isinstance(actual, list) and len(actual) == len(expected), path
+        for index, (left, right) in enumerate(zip(actual, expected)):
+            assert_scores_match(left, right, path + '/' + str(index))
+    elif isinstance(expected, float):
+        assert isinstance(actual, (int, float)) and not isinstance(actual, bool), path
+        assert math.isfinite(actual) and math.isfinite(expected), path
+        assert math.isclose(actual, expected, rel_tol=0, abs_tol=1e-12), (path, actual, expected)
+    else:
+        assert actual == expected and type(actual) is type(expected), (path, actual, expected)
 
 
 def main():
@@ -29,7 +48,7 @@ def main():
             assert sha256(path) == saved['source_sha256']
             predictions = read_json(path)['predictions']
             scores = evaluate_curve(predictions, samples, targets)
-            assert scores == saved['scores']['0.5'], (key, split)
+            assert_scores_match(scores, saved['scores']['0.5'], key + '/' + split)
             candidate_path = ROOT / f'runs/pre_reconstruction/evaluation/{detector}_finetuned_{split}_predictions.json'
             candidates = read_json(candidate_path)
             assert {p['sample_id'] for p in candidates} <= {s['id'] for s in samples}

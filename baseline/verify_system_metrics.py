@@ -4,7 +4,7 @@ import numpy as np
 from sklearn.metrics import average_precision_score,brier_score_loss,f1_score
 
 from .common import ROOT,read_json,save_json,manifest
-from .proposal_detector import file_sha256
+from .teacher_comparison import sha256 as file_sha256
 
 
 def independent_counts(predictions,samples,targets,detector_threshold,class_threshold):

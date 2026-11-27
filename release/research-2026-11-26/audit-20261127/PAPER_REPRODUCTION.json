@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "main",
+      "pages": 8,
+      "text_identical": true,
+      "rendered_pixels_identical": true
+    },
+    {
+      "name": "supplement",
+      "pages": 5,
+      "text_identical": true,
+      "rendered_pixels_identical": true
+    }
+  ],
+  "figure_pngs_identical": [
+    "fig01_method_overview.png",
+    "fig02_detection_tradeoff.png",
+    "fig04_confirmation_named.png",
+    "fig05_metric_tradeoffs.png",
+    "fig06_spatial_errors.png",
+    "figS01_cohort.png",
+    "figS02_teacher.png",
+    "figS03_fixed_radial.png"
+  ],
+  "tables_identical": [
+    "classes.tex",
+    "detection.tex",
+    "mechanisms.tex",
+    "policies.tex",
+    "radial_classes.tex"
+  ],
+  "generated_figures": 7,
+  "frozen_teacher_figure_copied": 1,
+  "chinese_report_byte_identical": true,
+  "report_sha256": "f52a1b76092874c5d906422306dea4997177db803d0c8a90baed72e313a454aa"
+}
